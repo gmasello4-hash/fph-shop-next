@@ -5,7 +5,7 @@ This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
 Queue 01-58 is the last known FPH - TO SCHEDULE order after the Nov 24, 2026
-(America/Chicago) screenshot cleanups (58 boards). 59-66 are the new approved
+(America/Chicago) screenshot cleanups (58 boards). 59-67 are the new approved
 boards prepared under /workspace/out/*-desktop/. Coming soon boards were on
 Gina's older site and still need posting.
 """
@@ -117,6 +117,10 @@ NEW_66 = [
     (66, "The Navy Edit", "the-navy-edit",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.png",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.txt",
+     None),
+    (67, "The Plum Edit", "the-plum-edit",
+     WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.png",
+     WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.txt",
      None),
 ]
 
@@ -311,7 +315,7 @@ def main() -> int:
             "story": story,
             "caption": cap,
             "postedKey": posted_key(slug, None),
-            "group": "New approved boards (59–66)",
+            "group": "New approved boards (59–67)",
             "notice": None,
         })
 

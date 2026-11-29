@@ -648,7 +648,7 @@ export const ready:ReadyCard[]=[
   "story": "/ready/cozy-gathering-edit-story.png",
   "caption": "A beautiful home is even more beautiful when it's filled with the people you love.\n\nWarm textures, glowing candlelight, rich autumn tones and a table made for gathering.\n\nHome is where the gratitude grows. 🤎\n\nWishing you a beautiful Thanksgiving filled with the people, traditions and little moments that make life so special.\n\nThanksgiving | The Cozy Gathering Edit\nShop this board: https://fph-shop-next.vercel.app/b/cozy-gathering-edit\n\n1. Chocolate Linen Napkins\n2. Pumpkin Dutch Oven\n3. Amber Goblets\n4. Rattan Tray\n5. Brass Candlesticks\n6. Rust & Cream Hydrangeas\n6b. Rustic Ceramic Vase\n7. Cable Knit Throw\n8. Walnut Serving Boards\n\n#FeelingPrettyHome #HappyThanksgiving #CozyGathering #ThanksgivingDecor #AmazonHome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-cozy-gathering-edit",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -659,7 +659,7 @@ export const ready:ReadyCard[]=[
   "story": "/ready/the-pink-edit-story.png",
   "caption": "The Pink Edit: 12 soft, pretty gifts for the girl who loves a little blush in everything. Think a silk sleep mask, glowy lip and cheek favorites, a cozy robe and the sweetest instant camera. Every piece feels like a treat she'd never buy herself.\n\nSave this for your gift list.\n\nThe Pink Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-pink-edit\n\n1. Fujifilm Instax Mini 12 Instant Camera, Blossom Pink (camera only)\n2. Richie House Women's Plush Soft Warm Fleece Bathrobe, Pink & White Striped (Large)\n3. Blissy Silk Sleep Mask, Pink\n4. Physicians Formula Rosé All Day Highlighter Blush, Pink Petal Glow\n5. Voluspa Rose Otto Classic Candle, 6.5 oz (boxed)\n6. LANEIGE Lip Glowy Balm, Berry\n7. sundae Whipped Shower Foam, Cherry on Top, 8.9 fl oz\n8. Touchland Pink Pop Set, Berry Bliss Hand Sanitizer Spray & Case\n9. medicube PDRN Pink Collagen Jelly Gel Mask, 4-pack\n10. Ariana Grande MOD Blush Eau de Parfum, 1 fl oz\n11. Benevolence LA Plush Velvet Large Makeup Bag, Dusty Pink\n12. Slip Silk Skinny Scrunchies, Sherbet, Set of 3\n\n#giftsforher #pinkaesthetic #holidaygiftguide #giftideas\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-pink-edit",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -670,7 +670,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "For the girl who loves a little drama and a lot of luxury.\n\nRich, romantic and perfectly moody.\n\nThe Burgundy Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-burgundy-edit-gifts\n\n1. TAKEASY Italian Suede Crescent Shoulder Bag, Burgundy\n2. MGGMOKAY Nappa Leather Gloves, Burgundy, Medium\n3. DW Home Studio Classics Cherry Vanilla, 15 oz\n4. essie Nail Polish, Bordeaux\n5. EmilyRose Couture Large Velvet Hair Bow, Wine Red\n6. STANLEY Quencher H2.0, 40 oz, Mahogany Gloss\n7. Fishers Finery 100% Cashmere Scarf, Cabernet\n8. Clinique Almost Lipstick, Black Honey\n\n#feelingprettyhome #burgundyedit #cherryaesthetic #quietluxury #giftsforher\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-burgundy-edit-gifts",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -681,7 +681,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "For the girl who says black is her favorite color… always.\n\nChic essentials, little luxuries and a touch of midnight magic.\n\nEverything looks better in black. 🖤\n\nThe Black Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-black-edit-gifts\n\n1. Victoria's Secret Satin Pajama Set, Black\n2. VLANDO 3-Drawer Jewelry Box, Black\n3. NEST New York Rose Noir & Oud Candle, 8.1 oz\n4. BAGSMART Puffy Quilted Makeup Bag, Black\n5. BrüMate Era 40 oz Tumbler, Matte Black\n6. Evshine Fuzzy Cross Band Slippers, Black, size 5–6.5\n7. Quay High Profile Sunglasses, Black/Gold\n8. ROSELYNBOUTIQUE Facial Roller & Gua Sha Set, Black\n\n#feelingprettyhome #theblackedit #moodyaesthetic #giftsforher #blackaesthetic\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-black-edit-gifts",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -692,7 +692,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "Designer taste without the designer price tag.\n\nWarm tones. Timeless style. Effortlessly expensive.\n\nThe Camel Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-camel-edit-gifts\n\n1. NATIVE ESSENCE Hand Woven Leather Crossbody, Cognac Tan Brown\n2. Fishers Finery 100% Cashmere Scarf, Camel\n3. NGVRC Genuine Leather Travel Jewelry Case, Camel Brown\n4. BOONJOVIA Genuine Suede Baseball Cap, Light Brown\n5. NEST New York Reed Diffuser, Moroccan Amber\n6. Leather Village Hanging Leather Toiletry Bag, Brown\n7. Fossil Harlow Watch, Gold/Brown Leather\n8. Bedsure Faux Fur Throw, Light Brown, 50x60\n\n#feelingprettyhome #cameledit #oldmoneyaesthetic #quietluxury #neutralfashion\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-camel-edit-gifts",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -703,7 +703,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "For the girl who loves earthy tones and slow mornings.\n\nCozy textures, understated luxury and little things that make staying home feel special.\n\nEarthy, cozy and a little indulgent. 🤎\n\nThe Olive Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-olive-edit\n\n1. BAGSMART Puffy Travel Makeup Bag, Olive Green\n2. Seyatoo Ribbed Ceramic Coffee Mugs, Green, 12 oz\n3. Hemlock Park Sandalwood Green Glass Candle, 8 oz\n4. Amazon Essentials Lightweight Waffle Bath Robe, Olive\n5. BAIMEI Jade Face Roller and Gua Sha Set\n6. EverGrace Organic Cotton Chunky Knit Throw, Olive Green, 50x60\n7. WENSHUO 5-Piece Matcha Whisk Set, Olive Green\n8. Hana Mia Large Acetate Claw Clip, Olive Green\n\n#feelingprettyhome #theoliveedit #olivegreen #moodyhome #organicmodern\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-olive-edit",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -714,7 +714,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "For the girl with expensive taste… 🤎\n\nRich browns, cozy textures and little everyday luxuries. Because pretty things don’t have to come with a designer price tag.\n\nSave this for the girl who loves all things neutral, cozy and luxurious.\n\nThe Espresso Edit ☕️\nShop this board: https://fph-shop-next.vercel.app/b/the-espresso-edit-gifts\n\n1. BEDELITE Ribbed Chocolate Brown Throw, 50x60\n2. KIDMI Genuine Suede Platform Slippers, Chestnut\n3. P.F. Candle Co. Piñon Candle, 7.2 oz amber jar\n4. Slip Silk Queen Pillowcase, Chocolate\n5. BAGSMART Quilted Travel Makeup Bag, Chocolate Brown\n6. TELETIES Large Classic Hair Clip, Tortoise\n7. e.l.f. Glow Reviver Lip Oil, Honey Talks\n8. HASENSE Fluted Ceramic Coffee Mugs, Creamy Beige, 16 oz\n\n#feelingprettyhome #espressoaesthetic #moodyfinds #chocolatebrown #cozyaesthetic\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-espresso-edit-gifts",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {
@@ -725,7 +725,18 @@ export const ready:ReadyCard[]=[
   "story": null,
   "caption": "For the girl who loves timeless luxury.\n\nA little midnight blue, a little gold and all the things that make everyday life feel prettier.\n\nA little luxury in shades of midnight. ✨\n\nThe Navy Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-navy-edit\n\n1. Ekouaer Satin Silk Pajama Set, Navy Blue 02\n2. Benevolence LA Velvet Travel Jewelry Box, Navy Blue\n3. Capri Blue Havana Vanilla Signature Jar Candle, 8 oz\n4. BAGSMART Quilted Weekender Duffel, Navy Blue\n5. Sweet Water Decor Navy & Green Plaid Mug with Gold Handle, 14 oz\n6. ZIMASILK Adjustable 3D 22 Momme Silk Sleep Mask, Navy Blue\n7. Exclusivo Mezcla Striped Fleece Throw, Navy Blue, 50x60\n8. SZZCX Navy Velvet Moon & Stars Makeup Bag\n9. LILYSILK Silk Hair Scrunchies, Navy Blue, 4PC\n10. LILYSILK 100% Mulberry Silk Heatless Curling Set 3pc, Navy Blue\n11. Fishers Finery 25mm Mulberry Silk Queen Pillowcase, Navy\n\n#feelingprettyhome #navyedit #quietluxury #moodyaesthetic #giftsforher\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-the-navy-edit",
-  "group": "New approved boards (59–66)",
+  "group": "New approved boards (59–67)",
+  "notice": null
+ },
+ {
+  "n": 67,
+  "slug": "the-plum-edit",
+  "title": "67 - The Plum Edit",
+  "feed": "/ready/the-plum-edit-post.png",
+  "story": null,
+  "caption": "Rich. Romantic. Refined.\n\nA little mysterious, effortlessly feminine and beautifully moody. Nine plum-colored finds that make everyday life feel a little more luxurious.\n\nThe Plum Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-plum-edit\n\n1. Michael Kors Nolita Large Hobo Shoulder Bag, Oxblood Nubuck, One Size\n2. Voluspa Forbidden Fig Large Jar Candle, 18 oz\n3. Wlz Quilted Velvet Makeup Bag, Wine Red\n4. Sol de Janeiro Cheirosa 59 Hair & Body Fragrance Mist, 8.1 fl oz\n5. Just Love Satin Pajama Set, Satin Wine, Large\n6. OPI Nail Lacquer, Lincoln Park After Dark, 0.5 fl oz\n7. NGVRC Genuine Leather Travel Jewelry Organizer Case, Burgundy\n8. NYX Professional Makeup Fat Oil Lip Drip, That's Chic (Deep Berry)\n9. Duralex Versailles Glass Coffee Mug, Plum, 8.75 oz, Set of 6\n\n#feelingprettyhome #theplumedit #moodyaesthetic #everydayluxury #plumaesthetic\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-plum-edit",
+  "group": "New approved boards (59–67)",
   "notice": null
  },
  {

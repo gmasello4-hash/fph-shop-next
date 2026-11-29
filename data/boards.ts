@@ -3,6 +3,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-plum-edit",
+    "title": "The Plum Edit",
+    "image": "/boards/the-plum-edit.png",
+    "items": [
+      {
+        "name": "Michael Kors Nolita Large Hobo Shoulder Bag, Oxblood Nubuck, One Size",
+        "url": "https://www.amazon.com/dp/B0FCK2KDH8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Voluspa Forbidden Fig Large Jar Candle, 18 oz",
+        "url": "https://www.amazon.com/dp/B09HBW95GW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Wlz Quilted Velvet Makeup Bag, Wine Red",
+        "url": "https://www.amazon.com/dp/B0DQWV9R18?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sol de Janeiro Cheirosa 59 Hair & Body Fragrance Mist, 8.1 fl oz",
+        "url": "https://www.amazon.com/dp/B0CN3TNZCV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Just Love Satin Pajama Set, Satin Wine, Large",
+        "url": "https://www.amazon.com/dp/B0HCR6DHLJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "OPI Nail Lacquer, Lincoln Park After Dark, 0.5 fl oz",
+        "url": "https://www.amazon.com/dp/B000NG46QU?tag=feelingpret0e-20"
+      },
+      {
+        "name": "NGVRC Genuine Leather Travel Jewelry Organizer Case, Burgundy",
+        "url": "https://www.amazon.com/dp/B0F2N5B1ZV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "NYX Professional Makeup Fat Oil Lip Drip, That's Chic (Deep Berry)",
+        "url": "https://www.amazon.com/dp/B0BL8HQNTP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Duralex Versailles Glass Coffee Mug, Plum, 8.75 oz, Set of 6",
+        "url": "https://www.amazon.com/dp/B0CT8KPN96?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-navy-edit",
     "title": "The Navy Edit",
     "image": "/boards/the-navy-edit.png",
