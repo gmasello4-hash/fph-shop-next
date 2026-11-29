@@ -9,7 +9,13 @@
 .rd-need{color:#a33;font-weight:600}.rd-url{word-break:break-all;font-size:.9rem;margin:0}
 .rd-btn{min-height:48px;font-size:1rem;border-radius:10px;border:0;background:#222;color:#fff;cursor:pointer}
 .rd-check{display:flex;align-items:center;gap:10px;min-height:48px;font-size:1.1rem}.rd-check input{width:26px;height:26px}
-.rd-wrap{display:flex;flex-direction:column}.rd-wrap>.rd-posted{order:10}
+
 
 .rd-group{font-size:1.05rem;margin:24px 0 12px;padding-top:8px;border-top:1px solid #ddd}
 .rd-flag{margin:0;color:#7a4b00;background:#f8efd8;padding:8px 10px;border-radius:8px;font-size:.92rem}
+
+.rd-wrap{display:flex;flex-direction:column}
+.rd-wrap>div:has(.rd-posted){order:20}
+.rd-wrap>div.rd-sched-wrap{order:10}
+.rd-scheduled{opacity:.45}
+.rd-when{margin:0;font-weight:600;font-size:.95rem}
