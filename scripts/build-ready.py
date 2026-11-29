@@ -1,3 +1,4 @@
+# DEPRECATED for /ready. Use scripts/build-ready-queue.py instead. This script pads every shop board into /ready and would overwrite the posting queue.
 import re,os,glob,json,subprocess
 from PIL import Image
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
