@@ -3,6 +3,201 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-moody-coffee-bar",
+    "title": "The Moody Coffee Bar",
+    "image": "/boards/the-moody-coffee-bar.png",
+    "items": [
+      {
+        "name": "CASABREWS CM5418 Compact Espresso Machine, Black",
+        "url": "https://www.amazon.com/dp/B0CD7HS2DT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "GYOSUGANG Amber Glass Coffee Syrup Dispensers, Brown, 4-piece",
+        "url": "https://www.amazon.com/dp/B0DF7LZBM2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "CACXKEP Handmade Checkered Ceramic Coffee Mug, Brown Checkered",
+        "url": "https://www.amazon.com/dp/B0H4Q6DBHD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "SARUFO Acacia Wood K-Cup Organizer Drawer",
+        "url": "https://www.amazon.com/dp/B0G6FXDKWB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "KEAWELL 5.1-Inch Espresso Spoon Set, Gold",
+        "url": "https://www.amazon.com/dp/B0BZCWP36F?tag=feelingpret0e-20"
+      },
+      {
+        "name": "OOBOOB Dark Brown Marble Tray Riser, Brown",
+        "url": "https://www.amazon.com/dp/B0HCN6J99N?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brighomrom 32 fl oz Ribbed Glass Coffee Canister",
+        "url": "https://www.amazon.com/dp/B0HBPTGZLS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Huogary Electric Milk Frother and Warmer, Black",
+        "url": "https://www.amazon.com/dp/B07J4T9LZT?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-cool-mom-starter-pack",
+    "title": "The Cool Mom Starter Pack",
+    "image": "/boards/the-cool-mom-starter-pack.png",
+    "items": [
+      {
+        "name": "Uselike Quilted Puffer Tote, Dark Brown",
+        "url": "https://www.amazon.com/dp/B0DTKJ1GQY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Dollger Square Oversized Sunglasses, Color A:black",
+        "url": "https://www.amazon.com/dp/B0C4X81J3K?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Owala SmoothSip Slider, 20 oz, Desert Smoke, No Handle",
+        "url": "https://www.amazon.com/dp/B0HBB7C72L?tag=feelingpret0e-20"
+      },
+      {
+        "name": "New Balance Women's 327, Linen/Angora, size 8 Medium",
+        "url": "https://www.amazon.com/dp/B0FY88CJ2F?tag=feelingpret0e-20"
+      },
+      {
+        "name": "PAVOI 14K Gold Plated Chunky Bubble Initial Necklace, Letter G, Yellow Gold",
+        "url": "https://www.amazon.com/dp/B0DP5DC8RT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "BAGSMART Small Leopard Makeup Bag, Leopard Print",
+        "url": "https://www.amazon.com/dp/B0FQTXJRJS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Summer Fridays Lip Butter Balm, Brown Sugar, 0.5 oz",
+        "url": "https://www.amazon.com/dp/B0BYP81HN8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "PRETTYGARDEN Women's Half Zip Oversized Sweatshirt, Coffee, Medium",
+        "url": "https://www.amazon.com/dp/B0DKDVQR4C?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-expensive-looking-kitchen",
+    "title": "The Expensive-Looking Kitchen",
+    "image": "/boards/the-expensive-looking-kitchen.png",
+    "items": [
+      {
+        "name": "ThermoMaven Electric Salt and Pepper Grinder Set, Black Walnut, Large",
+        "url": "https://www.amazon.com/dp/B0GTZPKS9M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marmor Krafts Handmade Marble Utensil Holder, Multi Brown",
+        "url": "https://www.amazon.com/dp/B0H279YRKG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "ROTHLEY 23.7 Inch Hanging Pot Rail, Antique Brass",
+        "url": "https://www.amazon.com/dp/B0F5PKBL61?tag=feelingpret0e-20"
+      },
+      {
+        "name": "AOZITA 17 oz Glass Olive Oil Dispenser, Dark Brown",
+        "url": "https://www.amazon.com/dp/B0773ZYNKQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "LINENVIBE Pure Linen Tea Towels, Brown French stripe, set of 2, 17×27",
+        "url": "https://www.amazon.com/dp/B09GVY55TB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ayiaren Acacia Wood Round Cutting Board with Handle, 16\"×12\"",
+        "url": "https://www.amazon.com/dp/B08SW8GMZT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Qualia Carousel Amber Ribbed Drinking Glasses, 11 oz, set of 4",
+        "url": "https://www.amazon.com/dp/B0C1DZCDJF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "HOME PALETTE Vintage Metal Cookbook Stand, 12.52\"",
+        "url": "https://www.amazon.com/dp/B0GYWJRXLK?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-off-duty-it-girl",
+    "title": "The Off-Duty It Girl",
+    "image": "/boards/the-off-duty-it-girl.png",
+    "items": [
+      {
+        "name": "Naturalizer Women's Cosmic Mary Jane Ballet Flat, Cranberry Red Suede, size 8",
+        "url": "https://www.amazon.com/dp/B0FFCF7MMG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "VAKAER Genuine Suede Leather Hobo Bag, Coffee",
+        "url": "https://www.amazon.com/dp/B0FSYBSJPS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "mosanana Oval Sunglasses MS52371, C2 Tortoise/Grey",
+        "url": "https://www.amazon.com/dp/B0CXPTWTSN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "GRACE KARIN Women's Cable Knit Cardigan, Cream, Medium",
+        "url": "https://www.amazon.com/dp/B0H8ZS6CY7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Casio Women's LTP-V007G-9B Rectangular Gold-Tone Watch",
+        "url": "https://www.amazon.com/dp/B087N9LLLV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "XQAGU Amber Leopard / Tortoiseshell Case for iPhone 16, Brown",
+        "url": "https://www.amazon.com/dp/B0DM6CB56L?tag=feelingpret0e-20"
+      },
+      {
+        "name": "RISANTRY Women's Leather Belt with Gold Buckle, Brown, Size L (35–39\")",
+        "url": "https://www.amazon.com/dp/B0CLTY94VW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "BOONJOVIA Women's Genuine Sheepskin Suede Baseball Cap, Brown, One Size",
+        "url": "https://www.amazon.com/dp/B0DDLFX6XC?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-expensive-looking-bathroom",
+    "title": "The Expensive-Looking Bathroom",
+    "image": "/boards/the-expensive-looking-bathroom.png",
+    "items": [
+      {
+        "name": "Vine Creations Amber Glass Soap Dispenser, 2-pack, Amber Bottle / Brushed Brass Pump",
+        "url": "https://www.amazon.com/dp/B08SV2F7X3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "TIDITA Acacia Wooden Tissue Box Holder, Square, Walnut Color, Small",
+        "url": "https://www.amazon.com/dp/B0FXLHVKMZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "YKAJO Dark Emperador Oval Marble Tray, 11.8\" × 5.9\"",
+        "url": "https://www.amazon.com/dp/B0H6HXD3HP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "O'Bright Seraph Mini Cordless LED Table Lamp, Antique Brass",
+        "url": "https://www.amazon.com/dp/B0D92XGHWV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "sea me at home Waffle Hand Towel, Beige, 16×28",
+        "url": "https://www.amazon.com/dp/B0BRB53YZ6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "rejomiik Glass Apothecary Jars with Lids, 2-pack, Gray",
+        "url": "https://www.amazon.com/dp/B0C648PJ4F?tag=feelingpret0e-20"
+      },
+      {
+        "name": "P.F. Candle Co. Classic Reed Diffuser, Sandalwood Rose, 3.5 fl oz",
+        "url": "https://www.amazon.com/dp/B07JJ87MHL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lauliven Shower Brush with Natural Bristle, Long Bamboo Handle",
+        "url": "https://www.amazon.com/dp/B07FFT78TB?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-plum-edit",
     "title": "The Plum Edit",
     "image": "/boards/the-plum-edit.png",

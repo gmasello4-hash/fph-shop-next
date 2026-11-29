@@ -19,3 +19,5 @@
 .rd-wrap>div.rd-sched-wrap{order:10}
 .rd-scheduled{opacity:.45}
 .rd-when{margin:0;font-weight:600;font-size:.95rem}
+.rd-badge{display:inline-block;margin:0;padding:4px 8px;border-radius:6px;background:#222;color:#fff;font-size:.75rem;letter-spacing:.06em;font-weight:700;width:max-content}
+.rd-imgs video{width:100%;height:auto;border-radius:8px;display:block;background:#111}

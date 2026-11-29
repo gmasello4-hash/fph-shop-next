@@ -102,6 +102,20 @@ NEW = [
      None),
 ]
 
+
+REELS = [
+    (46, "The Expensive-Looking Bathroom", "the-expensive-looking-bathroom",
+     Path("/workspace/out/reels-46-50-desktop/the-expensive-looking-bathroom/caption.txt")),
+    (47, "The Off-Duty It Girl", "the-off-duty-it-girl",
+     Path("/workspace/out/reels-46-50-desktop/the-off-duty-it-girl/caption.txt")),
+    (48, "The Expensive-Looking Kitchen", "the-expensive-looking-kitchen",
+     Path("/workspace/out/reels-46-50-desktop/the-expensive-looking-kitchen/caption.txt")),
+    (49, "The Cool Mom Starter Pack", "the-cool-mom-starter-pack",
+     Path("/workspace/out/reels-46-50-desktop/the-cool-mom-starter-pack/caption.txt")),
+    (50, "The Moody Coffee Bar", "the-moody-coffee-bar",
+     Path("/workspace/out/reels-46-50-desktop/the-moody-coffee-bar/caption.txt")),
+]
+
 COMING_SOON = [
     "bathroom-counter",
     "coffee-bar-edit",
@@ -344,7 +358,36 @@ def main() -> int:
             "notice": None,
         })
 
+
+    # --- Reels still to post (46-50) ---
+    for n, stem, slug, cap_path in REELS:
+        if slug not in boards:
+            raise SystemExit(f"reel slug missing from boards.ts: {slug}")
+        cover_pub = f"/ready/{slug}-cover.png"
+        reel_pub = f"/ready/{slug}-reel.mp4"
+        feed = cover_pub if public_exists(cover_pub) else (boards[slug]["image"] if public_exists(boards[slug]["image"]) else None)
+        reel = reel_pub if public_exists(reel_pub) else None
+        cap = read_caption(cap_path)
+        if not cap:
+            raise SystemExit(f"missing reel caption {cap_path}")
+        rows.append({
+            "n": n,
+            "slug": slug,
+            "title": f"{n:02d} - {stem} (REEL)",
+            "feed": feed,
+            "story": None,
+            "reel": reel,
+            "kind": "reel",
+            "caption": cap,
+            "postedKey": posted_key(slug, None),
+            "group": "Reels still to post (46–50)",
+            "when": None,
+            "scheduled": False,
+            "notice": None,
+        })
+
     # --- Coming soon ---
+
     for slug in COMING_SOON:
         if slug not in boards:
             raise SystemExit(f"coming soon missing from boards.ts: {slug}")
@@ -397,7 +440,7 @@ def main() -> int:
         "export type ReadyCard={"
         "slug:string;title:string;feed:string|null;story:string|null;"
         "caption:string|null;postedKey?:string;group?:string;"
-        "notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean};\n"
+        "notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null};\n"
     )
     # drop Nones that we want as null in JSON; keep fields
     (ROOT / "data" / "ready.ts").write_text(

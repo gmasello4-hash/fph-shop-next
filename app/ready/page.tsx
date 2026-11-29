@@ -16,7 +16,7 @@ export default function Ready(){
     return(
       <div key={key} className={wrap}>
         {showGroup?<h2 className="rd-group">{r.group}</h2>:null}
-        <ReadyCard slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled}/>
+        <ReadyCard slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind}/>
       </div>
     );
   })}
