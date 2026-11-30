@@ -9,11 +9,11 @@ function Btn({text,label}:{text:string;label:string}){const[d,setD]=useState(fal
   return <button type="button" className="rd-btn" onClick={async()=>{if(await copyText(text)){setD(true);setTimeout(()=>setD(false),2000)}}}>{d?"Copied!":label}</button>}
 export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,notice,when,scheduled,reel,kind}:{slug:string;title:string;feed:string|null;story:string|null;caption:string|null;url:string;postedKey?:string;notice?:string|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null}){
   const key=postedKey||`fph-posted-${slug}`;const[p,setP]=useState(false);
-  const isReel=kind==="reel";
+  const isReel=kind==="reel";const isPost=kind==="post";
   useEffect(()=>{if(!scheduled)setP(localStorage.getItem(key)==="1")},[key,scheduled]);
   return(<section className={`rd-card${p?" rd-posted":""}${scheduled?" rd-scheduled":""}`}>
     <h2 className="rd-title">{title}</h2>
-    {isReel?<p className="rd-badge">REEL</p>:null}
+    {isReel?<p className="rd-badge">REEL</p>:isPost?<p className="rd-badge">POST</p>:null}
     {when?<p className="rd-when">{when}</p>:null}
     {notice?<p className="rd-flag">{notice}</p>:null}
     <div className="rd-imgs">

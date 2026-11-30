@@ -116,6 +116,21 @@ REELS = [
      Path("/workspace/out/reels-46-50-desktop/the-moody-coffee-bar/caption.txt")),
 ]
 
+STILL_TO_POST = [
+    (51, "The Girl Who Loves Her Bed", "the-girl-who-loves-her-bed", "reel",
+     Path("/workspace/fph-desktop-queue/boards-51-56/51 The Girl Who Loves Her Bed - caption.txt")),
+    (52, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
+     Path("/workspace/fph-desktop-queue/boards-51-56/52 - The Soccer Mom Edit.txt")),
+    (53, "The Football Dad Edit", "the-football-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/boards-51-56/53 - The Football Dad Edit.txt")),
+    (54, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
+     Path("/workspace/fph-desktop-queue/boards-51-56/54 - The Volleyball Mom Edit.txt")),
+    (55, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/boards-51-56/55 - The Soccer Dad Edit.txt")),
+    (56, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/boards-51-56/56 - The Volleyball Dad Edit.txt")),
+]
+
 COMING_SOON = [
     "bathroom-counter",
     "coffee-bar-edit",
@@ -381,6 +396,40 @@ def main() -> int:
             "caption": cap,
             "postedKey": posted_key(slug, None),
             "group": "Reels still to post (46–50)",
+            "when": None,
+            "scheduled": False,
+            "notice": None,
+        })
+
+    # --- Still to post (51-56) ---
+    for n, stem, slug, kind, cap_path in STILL_TO_POST:
+        if slug not in boards:
+            raise SystemExit(f"still-to-post slug missing from boards.ts: {slug}")
+        cap = read_caption(cap_path)
+        if not cap:
+            raise SystemExit(f"missing still-to-post caption {cap_path}")
+        if kind == "reel":
+            cover_pub = f"/ready/{slug}-cover.png"
+            reel_pub = f"/ready/{slug}-reel.mp4"
+            feed = cover_pub if public_exists(cover_pub) else (boards[slug]["image"] if public_exists(boards[slug]["image"]) else None)
+            reel = reel_pub if public_exists(reel_pub) else None
+            title = f"{n:02d} - {stem} (REEL)"
+        else:
+            post_pub = f"/ready/{slug}-post.png"
+            feed = post_pub if public_exists(post_pub) else (boards[slug]["image"] if public_exists(boards[slug]["image"]) else None)
+            reel = None
+            title = f"{n:02d} - {stem} (POST)"
+        rows.append({
+            "n": n,
+            "slug": slug,
+            "title": title,
+            "feed": feed,
+            "story": None,
+            "reel": reel,
+            "kind": kind,
+            "caption": cap,
+            "postedKey": posted_key(slug, None),
+            "group": "Still to post (51–56)",
             "when": None,
             "scheduled": False,
             "notice": None,
