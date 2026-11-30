@@ -7,7 +7,7 @@ export default function Ready(){
   let lastGroup:string|null=null;
   return(<div className="rd-wrap">
   <h1 className="rd-h">Ready to Post</h1>
-  <p className="rd-sub">In posting order for the current TO SCHEDULE folder. Save the image, copy the caption and shop link, then tick Posted when you’ve scheduled it. Nothing here posts for you. Boards already on the Instagram schedule (including the Dec 6–12 week) are in the grey Scheduled section at the bottom.</p>
+  <p className="rd-sub">In posting order for the current TO SCHEDULE folder. Save the image, copy the caption and shop link, then tick Posted when you’ve scheduled it. Nothing here posts for you. Boards already on the Instagram schedule (including the Dec 6–14 week) are in the grey Scheduled section at the bottom.</p>
   {ready.map((r,i)=>{
     const showGroup=r.group && r.group!==lastGroup;
     lastGroup=r.group||lastGroup;
