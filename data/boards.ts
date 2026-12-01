@@ -3,6 +3,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "things-that-feel-like-a-luxury-hotel",
+    "title": "Things That Feel Like a Luxury Hotel",
+    "image": "/boards/things-that-feel-like-a-luxury-hotel.png",
+    "items": [
+      {
+        "name": "Boca Terry Women's Soft Waffle Robe, White, Large",
+        "url": "https://www.amazon.com/dp/B07RF9HJ8C?tag=feelingpret0e-20"
+      },
+      {
+        "name": "NoxLumina Waterless Diffuser Pro with 5 Scent Oils, Black",
+        "url": "https://www.amazon.com/dp/B0GGQ6ZPT9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "SONORO KATE 1000 Series 100% Egyptian Cotton Queen Duvet Cover Set, White, 3-Piece",
+        "url": "https://www.amazon.com/dp/B0F24K8BD5?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Blissy Silk Pillowcase, Champagne, Queen, 22 momme 6A",
+        "url": "https://www.amazon.com/dp/B0BPK4SMDW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Nine West Women's Scuff Extra Soft Slippers, Ivory, Size 7–8",
+        "url": "https://www.amazon.com/dp/B094RGD643?tag=feelingpret0e-20"
+      },
+      {
+        "name": "O'Bright Luma Cordless Glass Bedside Lamp, Antique Brass, 19.5-inch",
+        "url": "https://www.amazon.com/dp/B0GX7ZPFZS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "MAURA Ivory Extra Large Turkish Cotton Luxury Bath Towels, Set of 4, Cream",
+        "url": "https://www.amazon.com/dp/B074DBV6RP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Real Natural Marble Tray for Bathroom, Brown, 12\" x 8\" x 1.2\"",
+        "url": "https://www.amazon.com/dp/B0DL5KJ6LS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Thymes Home Fragrance Mist, Goldleaf, 3 oz",
+        "url": "https://www.amazon.com/dp/B074134LYW?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-bookish-girl",
     "title": "The Bookish Girl",
     "image": "/boards/the-bookish-girl.png",

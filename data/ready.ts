@@ -91,6 +91,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 7,
+  "slug": "things-that-feel-like-a-luxury-hotel",
+  "title": "07 - Things That Feel Like a Luxury Hotel (REEL)",
+  "feed": "/ready/things-that-feel-like-a-luxury-hotel-cover.png",
+  "story": null,
+  "reel": "/ready/things-that-feel-like-a-luxury-hotel-reel.mp4",
+  "kind": "reel",
+  "caption": "Your home deserves a five-star upgrade.\n\nThings That Feel Like a Luxury Hotel\nShop this board: https://fph-shop-next.vercel.app/b/things-that-feel-like-a-luxury-hotel\n\n1. Luxury hotel waffle bathrobe\n2. NoxLumina Waterless Diffuser Pro, Black\n3. Luxury white hotel bedding\n4. Champagne silk pillowcase\n5. Hotel-style plush slippers\n6. Antique brass cordless bedside lamp\n7. Luxury Turkish bath towels\n8. Brown marble bathroom tray\n9. Thymes Goldleaf home fragrance mist, 3 oz\n\nChecking into my own home. Little upgrades that make everyday living feel like a five-star getaway.\n\n#feelingprettyhome #luxuryhotel #amazonhome #quietluxury #moodyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-things-that-feel-like-a-luxury-hotel",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
