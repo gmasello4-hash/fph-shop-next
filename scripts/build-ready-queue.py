@@ -4,9 +4,10 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-19 is FPH - TO SCHEDULE after the Dec 12-14, Nov 29, 2026 (11:34 PM CT) cleanup;
-20-28 are the approved color-edit boards that were 37-45; reels 29-33 were 46-50;
-still-to-post 34-39 were 51-56 (those 29-39 files may still need to be copied to the Desktop).
+Queue 01-26 is FPH - TO SCHEDULE after the Nov 30, 2026 (10:18 PM CT) full-schedule cleanup.
+01-19 are the remaining square posts; 20-26 are The Girl Who Loves Her Bed (reel),
+the five sports posts, and The Bookish Girl (reel). Scheduled boards (including
+classic/arch and reels 29-33) are no longer on /ready — only still-to-post boards are listed.
 boards prepared under /workspace/out/*-desktop/. Coming soon boards were on
 Gina's older site and still need posting.
 """
@@ -25,16 +26,7 @@ SITE = "https://fph-shop-next.vercel.app"
 
 # Last known TO SCHEDULE stems after Dec 5-8 screenshot 2 cleanup (Nov 24).
 QUEUE = [
-    "Thank You for Hosting Gifts (classic)",
-    "The High School Guy Edit",
-    "The High School Girl Edit (classic)",
-    "Movie Night After Dark (arch)",
-    "The Off-Duty College Edit (classic)",
-    "The Midnight In Brrr Basket (arch)",
-    "After Dark Entertaining (arch)",
-    "After-Dinner Cozy (arch)",
     "Black Friday Preview (classic)",
-    "After-Dinner Cozy (classic)",
     "Black Friday Preview (arch)",
     "The Moody Thanksgiving Table (classic)",
     "The Pie & Dessert Bar (arch)",
@@ -48,39 +40,39 @@ QUEUE = [
 
 NEW = [
     # n, stem, slug, post png, caption txt, story png or None
-    (20, "The Cozy Gathering Edit", "cozy-gathering-edit",
+    (11, "The Cozy Gathering Edit", "cozy-gathering-edit",
      WORKOUT / "cozy-gathering-desktop" / "The Cozy Gathering Edit.png",
      WORKOUT / "cozy-gathering-desktop" / "The Cozy Gathering Edit.txt",
      WORKOUT / "cozy-gathering-desktop" / "the-cozy-gathering-edit-story.png"),
-    (21, "The Pink Edit", "the-pink-edit",
+    (12, "The Pink Edit", "the-pink-edit",
      WORKOUT / "pink-edit-desktop" / "60 - The Pink Edit.png",
      WORKOUT / "pink-edit-desktop" / "60 - The Pink Edit.txt",
      WORKOUT / "pink-edit-desktop" / "the-pink-edit-story.png"),
-    (22, "The Burgundy Edit", "the-burgundy-edit-gifts",
+    (13, "The Burgundy Edit", "the-burgundy-edit-gifts",
      WORKOUT / "burgundy-edit-desktop" / "61 - The Burgundy Edit.png",
      WORKOUT / "burgundy-edit-desktop" / "61 - The Burgundy Edit.txt",
      None),
-    (23, "The Black Edit", "the-black-edit-gifts",
+    (14, "The Black Edit", "the-black-edit-gifts",
      WORKOUT / "black-edit-desktop" / "62 - The Black Edit.png",
      WORKOUT / "black-edit-desktop" / "62 - The Black Edit.txt",
      None),
-    (24, "The Camel Edit", "the-camel-edit-gifts",
+    (15, "The Camel Edit", "the-camel-edit-gifts",
      WORKOUT / "camel-edit-desktop" / "63 - The Camel Edit.png",
      WORKOUT / "camel-edit-desktop" / "63 - The Camel Edit.txt",
      None),
-    (25, "The Olive Edit", "the-olive-edit",
+    (16, "The Olive Edit", "the-olive-edit",
      WORKOUT / "olive-edit-desktop" / "64 - The Olive Edit.png",
      WORKOUT / "olive-edit-desktop" / "64 - The Olive Edit.txt",
      None),
-    (26, "The Espresso Edit", "the-espresso-edit-gifts",
+    (17, "The Espresso Edit", "the-espresso-edit-gifts",
      WORKOUT / "espresso-edit-desktop" / "65 - The Espresso Edit.png",
      WORKOUT / "espresso-edit-desktop" / "65 - The Espresso Edit.txt",
      None),
-    (27, "The Navy Edit", "the-navy-edit",
+    (18, "The Navy Edit", "the-navy-edit",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.png",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.txt",
      None),
-    (28, "The Plum Edit", "the-plum-edit",
+    (19, "The Plum Edit", "the-plum-edit",
      WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.png",
      WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.txt",
      None),
@@ -88,33 +80,23 @@ NEW = [
 
 
 REELS = [
-    (29, "The Expensive-Looking Bathroom", "the-expensive-looking-bathroom",
-     Path("/workspace/out/reels-46-50-desktop/the-expensive-looking-bathroom/caption.txt")),
-    (30, "The Off-Duty It Girl", "the-off-duty-it-girl",
-     Path("/workspace/out/reels-46-50-desktop/the-off-duty-it-girl/caption.txt")),
-    (31, "The Expensive-Looking Kitchen", "the-expensive-looking-kitchen",
-     Path("/workspace/out/reels-46-50-desktop/the-expensive-looking-kitchen/caption.txt")),
-    (32, "The Cool Mom Starter Pack", "the-cool-mom-starter-pack",
-     Path("/workspace/out/reels-46-50-desktop/the-cool-mom-starter-pack/caption.txt")),
-    (33, "The Moody Coffee Bar", "the-moody-coffee-bar",
-     Path("/workspace/out/reels-46-50-desktop/the-moody-coffee-bar/caption.txt")),
 ]
 
 STILL_TO_POST = [
-    (34, "The Girl Who Loves Her Bed", "the-girl-who-loves-her-bed", "reel",
-     Path("/workspace/fph-desktop-queue/boards-51-56/51 The Girl Who Loves Her Bed - caption.txt")),
-    (35, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
-     Path("/workspace/fph-desktop-queue/boards-51-56/52 - The Soccer Mom Edit.txt")),
-    (36, "The Football Dad Edit", "the-football-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/boards-51-56/53 - The Football Dad Edit.txt")),
-    (37, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
-     Path("/workspace/fph-desktop-queue/boards-51-56/54 - The Volleyball Mom Edit.txt")),
-    (38, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/boards-51-56/55 - The Soccer Dad Edit.txt")),
-    (39, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/boards-51-56/56 - The Volleyball Dad Edit.txt")),
-    (40, "The Bookish Girl", "the-bookish-girl", "reel",
-     Path("/workspace/fph-desktop-queue/bookish-40/40 The Bookish Girl - caption.txt")),
+    (20, "The Girl Who Loves Her Bed", "the-girl-who-loves-her-bed", "reel",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/20 The Girl Who Loves Her Bed - caption.txt")),
+    (21, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/21 - The Soccer Mom Edit.txt")),
+    (22, "The Football Dad Edit", "the-football-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/22 - The Football Dad Edit.txt")),
+    (23, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/23 - The Volleyball Mom Edit.txt")),
+    (24, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/24 - The Soccer Dad Edit.txt")),
+    (25, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/25 - The Volleyball Dad Edit.txt")),
+    (26, "The Bookish Girl", "the-bookish-girl", "reel",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/26 The Bookish Girl - caption.txt")),
 ]
 
 COMING_SOON = [
@@ -136,63 +118,9 @@ COMING_SOON = [
 # Chronological Dec 6–14 scheduled posts (plus already-logged slots).
 # One card per board; both classic/arch were removed from the queue where they existed.
 SCHEDULED = [
-    ("Sun Dec 6, 8:47 AM CT", "Best Sellers, But Make It Moody", "best-sellers-but-make-it-moody",
-     "Already on the Nov 24 Dec 6–8 screenshot at this same slot."),
-    ("Sun Dec 6, 11:49 AM CT", "The Toasted Marshmallow Edit", "the-toasted-marshmallow-edit",
-     "Already on the Nov 24 Dec 6–8 screenshot at this same slot."),
-    ("Sun Dec 6, 5:00 PM CT", "The Espresso & Evergreen Brrr Basket", "espresso-and-evergreen-brrr-basket",
-     "Classic was already scheduled as Sun Dec 6, third post (Nov 24 screenshot). This is treated as the same booking now showing 5:00 PM, not a second post. The remaining arch was also removed from TO SCHEDULE."),
-    ("Mon Dec 7, 8:34 AM CT", "The Teen Car Edit", "the-teen-car-edit",
-     "Already logged (Nov 23 as Sun Dec 6 8:34 AM, then Nov 24 as Mon Dec 7 8:34 AM — a move, not a current double-book). Still Mon Dec 7 8:34 AM on this week’s screenshot."),
-    ("Mon Dec 7, 11:50 AM CT", "The Citrus & Bergamot Edit", "the-citrus-bergamot-edit",
-     "Already on the Nov 24 Dec 6–8 screenshot as Mon Dec 7 11:51 AM. One-minute difference; same slot."),
-    ("Mon Dec 7, 6:00 PM CT", "The Cozy Self-Care Gift Guide", "the-cozy-self-care-gift-guide",
-     "Already on the Nov 24 Dec 5–8 screenshot 2 as Mon Dec 7, third post. This screenshot gives the clock time as 6:00 PM."),
-    ("Tue Dec 8, 8:00 AM CT", "The After Dark Living Room", "the-after-dark-living-room",
-     "Already on the Nov 24 Dec 6–8 screenshot at this same slot. Earlier Tue Dec 1 / Sun Dec 6 appearances were treated as moves."),
-    ("Tue Dec 8, 11:51 AM CT", "The Dark Bloom Edit", "the-dark-bloom-edit",
-     "Already on the Nov 24 Dec 6–8 screenshot at this same slot."),
-    ("Tue Dec 8, 6:00 PM CT", "The Gift Closet", "the-gift-closet",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Wed Dec 9, 8:00 AM CT", "Gifts She'll Actually Love", "gifts-shell-actually-love", None),
-    ("Wed Dec 9, 11:30 AM CT", "The Winter Room Reset", "the-winter-room-reset", None),
-    ("Wed Dec 9, 3:00 PM CT", "The 20-Something Edit", "the-20-something-edit", None),
-    ("Wed Dec 9, 7:00 PM CT", "The Top Hits Beauty Edit", "the-top-hits-beauty-edit", None),
-    ("Thu Dec 10, 8:00 AM CT", "Gifts for the Girl Who Has Everything", "gifts-for-the-girl-who-has-everything", None),
-    ("Thu Dec 10, 11:00 AM CT", "The Ultimate Cozy Girl Christmas", "the-ultimate-cozy-girl-christmas", None),
-    ("Thu Dec 10, 3:00 PM CT", "The Room Upgrade Edit", "the-room-upgrade-edit",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Thu Dec 10, 7:00 PM CT", "The Holiday Baking Edit", "the-holiday-baking-edit", None),
-    ("Fri Dec 11, 8:00 AM CT", "The Hot Cocoa Night Edit", "the-hot-cocoa-night-edit", None),
-    ("Fri Dec 11, 11:00 AM CT", "Shelf After Dark", "shelf-after-dark",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Fri Dec 11, 3:00 PM CT", "The First Apartment Edit", "the-first-apartment-edit",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Sat Dec 12, 8:00 AM CT", "The Sunday Reset", "the-sunday-reset",
-     "Classic and arch were both removed from TO SCHEDULE. This is the-sunday-reset, not the older coming-soon sunday-reset board."),
-    ("Sat Dec 12, 11:00 AM CT", "The Smells Like Him Edit", "the-smells-like-him-edit", None),
-    ("Sat Dec 12, 3:00 PM CT", "The Vanilla Obsession", "the-vanilla-obsession",
-     "Only one version was in the TO SCHEDULE queue (no classic/arch in the filename). If a classic or arch variant is found on the Desktop, move it too. Gina noted Dec 12 is now full."),
-    ("Sat Dec 12, 7:00 PM CT", "The Game Day Edit", "the-game-day-edit",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Sun Dec 13, 7:00 AM CT", "Moody Just to Be Moody", "moody-just-to-be-moody",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Sun Dec 13, 11:00 AM CT", "Desk After Dark", "desk-after-dark",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Sun Dec 13, 3:00 PM CT", "Bedroom After Dark", "bedroom-after-dark",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Sun Dec 13, 7:00 PM CT", "The Moody Organized Home", "the-moody-organized-home",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Mon Dec 14, 7:00 AM CT", "The Cozy & Moody Brrr Basket", "cozy-and-moody-brrr-basket",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Mon Dec 14, 11:00 AM CT", "The Midnight Self-Care Edit", "the-midnight-self-care-edit",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Mon Dec 14, 3:00 PM CT", "The Dark & Dreamy Library Edit", "the-dark-and-dreamy-library-edit",
-     "Classic and arch were both removed from TO SCHEDULE."),
-    ("Mon Dec 14, 7:00 PM CT", "Wake Up Moody and Refreshed", "wake-up-moody-and-refreshed",
-     "Classic and arch were both removed from TO SCHEDULE."),
+    # Intentionally empty: Gina's Nov 30 full schedule is not listed on /ready.
+    # /ready shows only boards still to post.
 ]
-
 
 # Manual stem-base -> slug when title doesn't match boards.ts exactly
 SLUG_OVERRIDES = {
@@ -312,7 +240,7 @@ def main() -> int:
         return f"fph-posted-{slug}-{suffix}"
 
     # --- 01-58 ---
-    assert len(QUEUE) == 19
+    assert len(QUEUE) == 10
     for i, stem in enumerate(QUEUE, 1):
         slug = slug_for(stem, by_title)
         if slug not in boards:
@@ -341,7 +269,7 @@ def main() -> int:
             "story": story,
             "caption": cap,
             "postedKey": posted_key(slug, ver),
-            "group": "TO SCHEDULE (after the Dec 12–14 cleanup)",
+            "group": "Still to post",
             "when": None,
             "scheduled": False,
             "notice": notice,
@@ -371,14 +299,14 @@ def main() -> int:
             "story": story,
             "caption": cap,
             "postedKey": posted_key(slug, None),
-            "group": "TO SCHEDULE (after the Dec 12–14 cleanup)",
+            "group": "Still to post",
             "when": None,
             "scheduled": False,
             "notice": None,
         })
 
 
-    # --- Reels still to post (46-50) ---
+    # --- Reels (none currently; scheduled reels were removed from /ready) ---
     for n, stem, slug, cap_path in REELS:
         if slug not in boards:
             raise SystemExit(f"reel slug missing from boards.ts: {slug}")
@@ -399,13 +327,13 @@ def main() -> int:
             "kind": "reel",
             "caption": cap,
             "postedKey": posted_key(slug, None),
-            "group": "Reels still to post (29–33)",
+            "group": "Still to post",
             "when": None,
             "scheduled": False,
             "notice": None,
         })
 
-    # --- Still to post (51-56) ---
+    # --- Still to post (20-26 reels and sports) ---
     for n, stem, slug, kind, cap_path in STILL_TO_POST:
         if slug not in boards:
             raise SystemExit(f"still-to-post slug missing from boards.ts: {slug}")
@@ -433,7 +361,7 @@ def main() -> int:
             "kind": kind,
             "caption": cap,
             "postedKey": posted_key(slug, None),
-            "group": "Still to post (34–40)",
+            "group": "Still to post",
             "when": None,
             "scheduled": False,
             "notice": None,
@@ -464,7 +392,7 @@ def main() -> int:
         })
         flags.append(f"Coming soon {slug}: caption is shop product list only (no Gina intro/hashtags on file)")
 
-    # --- Scheduled (Dec 6-14 and already-logged slots) ---
+    # --- Scheduled (omitted from /ready; only still-to-post boards are listed) ---
     for when, title, slug, note in SCHEDULED:
         if slug not in boards:
             raise SystemExit(f"scheduled slug missing from boards.ts: {slug}")
