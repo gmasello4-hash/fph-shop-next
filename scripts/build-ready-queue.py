@@ -4,12 +4,14 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-26 is FPH - TO SCHEDULE after the Nov 30, 2026 (10:18 PM CT) full-schedule cleanup.
-01-19 are the remaining square posts; 20-26 are The Girl Who Loves Her Bed (reel),
-the five sports posts, and The Bookish Girl (reel). Scheduled boards (including
-classic/arch and reels 29-33) are no longer on /ready — only still-to-post boards are listed.
-boards prepared under /workspace/out/*-desktop/. Coming soon boards were on
-Gina's older site and still need posting.
+Queue 01-17 is FPH - TO SCHEDULE after the Nov 30, 2026 late-evening cleanups
+(full schedule at 10:18 PM CT, then Cozy Throw posted and Thanksgiving retired at 10:37 PM CT).
+01-02 are Black Friday Preview (classic and arch); 03-10 are the color Edits
+(Pink through Plum); 11-17 are The Girl Who Loves Her Bed (reel), the five sports
+posts, and The Bookish Girl (reel). Scheduled boards, Cozy Throw Edit (now posted),
+and Thanksgiving/Friendsgiving boards (season over) are not on /ready.
+Shop /b/ pages stay live. Coming soon boards were on Gina's older site and still need posting,
+except Cozy Throw Edit, which is posted and has been removed.
 """
 from __future__ import annotations
 
@@ -28,51 +30,39 @@ SITE = "https://fph-shop-next.vercel.app"
 QUEUE = [
     "Black Friday Preview (classic)",
     "Black Friday Preview (arch)",
-    "The Moody Thanksgiving Table (classic)",
-    "The Pie & Dessert Bar (arch)",
-    "Friendsgiving Edit (classic)",
-    "Hostess Serveware (classic)",
-    "The Moody Thanksgiving Table (arch)",
-    "The Pie & Dessert Bar (classic)",
-    "Friendsgiving Edit (arch)",
-    "Hostess Serveware (arch)",
 ]
 
 NEW = [
     # n, stem, slug, post png, caption txt, story png or None
-    (11, "The Cozy Gathering Edit", "cozy-gathering-edit",
-     WORKOUT / "cozy-gathering-desktop" / "The Cozy Gathering Edit.png",
-     WORKOUT / "cozy-gathering-desktop" / "The Cozy Gathering Edit.txt",
-     WORKOUT / "cozy-gathering-desktop" / "the-cozy-gathering-edit-story.png"),
-    (12, "The Pink Edit", "the-pink-edit",
+    (3, "The Pink Edit", "the-pink-edit",
      WORKOUT / "pink-edit-desktop" / "60 - The Pink Edit.png",
      WORKOUT / "pink-edit-desktop" / "60 - The Pink Edit.txt",
      WORKOUT / "pink-edit-desktop" / "the-pink-edit-story.png"),
-    (13, "The Burgundy Edit", "the-burgundy-edit-gifts",
+    (4, "The Burgundy Edit", "the-burgundy-edit-gifts",
      WORKOUT / "burgundy-edit-desktop" / "61 - The Burgundy Edit.png",
      WORKOUT / "burgundy-edit-desktop" / "61 - The Burgundy Edit.txt",
      None),
-    (14, "The Black Edit", "the-black-edit-gifts",
+    (5, "The Black Edit", "the-black-edit-gifts",
      WORKOUT / "black-edit-desktop" / "62 - The Black Edit.png",
      WORKOUT / "black-edit-desktop" / "62 - The Black Edit.txt",
      None),
-    (15, "The Camel Edit", "the-camel-edit-gifts",
+    (6, "The Camel Edit", "the-camel-edit-gifts",
      WORKOUT / "camel-edit-desktop" / "63 - The Camel Edit.png",
      WORKOUT / "camel-edit-desktop" / "63 - The Camel Edit.txt",
      None),
-    (16, "The Olive Edit", "the-olive-edit",
+    (7, "The Olive Edit", "the-olive-edit",
      WORKOUT / "olive-edit-desktop" / "64 - The Olive Edit.png",
      WORKOUT / "olive-edit-desktop" / "64 - The Olive Edit.txt",
      None),
-    (17, "The Espresso Edit", "the-espresso-edit-gifts",
+    (8, "The Espresso Edit", "the-espresso-edit-gifts",
      WORKOUT / "espresso-edit-desktop" / "65 - The Espresso Edit.png",
      WORKOUT / "espresso-edit-desktop" / "65 - The Espresso Edit.txt",
      None),
-    (18, "The Navy Edit", "the-navy-edit",
+    (9, "The Navy Edit", "the-navy-edit",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.png",
      WORKOUT / "navy-edit-desktop" / "66 - The Navy Edit.txt",
      None),
-    (19, "The Plum Edit", "the-plum-edit",
+    (10, "The Plum Edit", "the-plum-edit",
      WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.png",
      WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.txt",
      None),
@@ -83,26 +73,25 @@ REELS = [
 ]
 
 STILL_TO_POST = [
-    (20, "The Girl Who Loves Her Bed", "the-girl-who-loves-her-bed", "reel",
+    (11, "The Girl Who Loves Her Bed", "the-girl-who-loves-her-bed", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/20 The Girl Who Loves Her Bed - caption.txt")),
-    (21, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
+    (12, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/21 - The Soccer Mom Edit.txt")),
-    (22, "The Football Dad Edit", "the-football-dad-edit", "post",
+    (13, "The Football Dad Edit", "the-football-dad-edit", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/22 - The Football Dad Edit.txt")),
-    (23, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
+    (14, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/23 - The Volleyball Mom Edit.txt")),
-    (24, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
+    (15, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/24 - The Soccer Dad Edit.txt")),
-    (25, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
+    (16, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/25 - The Volleyball Dad Edit.txt")),
-    (26, "The Bookish Girl", "the-bookish-girl", "reel",
+    (17, "The Bookish Girl", "the-bookish-girl", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/26 The Bookish Girl - caption.txt")),
 ]
 
 COMING_SOON = [
     "bathroom-counter",
     "coffee-bar-edit",
-    "cozy-throw-edit",
     "elevated-kitchen-edit",
     "fall-neutral-decor",
     "housewarming-gifts-that-look-expensive",
@@ -240,7 +229,7 @@ def main() -> int:
         return f"fph-posted-{slug}-{suffix}"
 
     # --- 01-58 ---
-    assert len(QUEUE) == 10
+    assert len(QUEUE) == 2
     for i, stem in enumerate(QUEUE, 1):
         slug = slug_for(stem, by_title)
         if slug not in boards:
