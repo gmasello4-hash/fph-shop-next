@@ -113,6 +113,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/boards-51-56/55 - The Soccer Dad Edit.txt")),
     (39, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
      Path("/workspace/fph-desktop-queue/boards-51-56/56 - The Volleyball Dad Edit.txt")),
+    (40, "The Bookish Girl", "the-bookish-girl", "reel",
+     Path("/workspace/fph-desktop-queue/bookish-40/40 The Bookish Girl - caption.txt")),
 ]
 
 COMING_SOON = [
@@ -431,7 +433,7 @@ def main() -> int:
             "kind": kind,
             "caption": cap,
             "postedKey": posted_key(slug, None),
-            "group": "Still to post (34–39)",
+            "group": "Still to post (34–40)",
             "when": None,
             "scheduled": False,
             "notice": None,

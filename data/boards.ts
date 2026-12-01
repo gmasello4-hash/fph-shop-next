@@ -3,6 +3,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-bookish-girl",
+    "title": "The Bookish Girl",
+    "image": "/boards/the-bookish-girl.png",
+    "items": [
+      {
+        "name": "International Version – Amazon Kindle Paperwhite (16 GB), Black",
+        "url": "https://www.amazon.com/dp/B0CFPL6CFY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amazon Premium Leather Cover for Kindle Paperwhite and Colorsoft, Walnut",
+        "url": "https://www.amazon.com/dp/B0CM7MZ99X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "DATAFY Page Turner for Kindle Remote Control, Matcha Green",
+        "url": "https://www.amazon.com/dp/B0FN75Q9YF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lamicall 55\" Adjustable Tablet / Kindle Floor Stand",
+        "url": "https://www.amazon.com/dp/B0FMX5Q2J1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "O'Bright Seraph Cordless Rechargeable Table Lamp, Antique Brass",
+        "url": "https://www.amazon.com/dp/B0CHHFKWPV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Battilo Luxury Faux Fur Throw Blanket, Chocolate, 60\"x80\"",
+        "url": "https://www.amazon.com/dp/B0C5HXCYTM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Chi Candle Old Book Pages 8 oz Literary Soy Candle",
+        "url": "https://www.amazon.com/dp/B07D3JK5S4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "TILISMA Handmade Walnut Thumb Book Page Holder, Small 0.78\"",
+        "url": "https://www.amazon.com/dp/B07PGW7C8R?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Clever Fox Reading Journal, Large A4 (8.5\"×11.2\"), Burgundy",
+        "url": "https://www.amazon.com/dp/B0D8LGLSVR?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-volleyball-dad-edit",
     "title": "The Volleyball Dad Edit",
     "image": "/boards/the-volleyball-dad-edit.png",
