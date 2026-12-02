@@ -1,7 +1,49 @@
-// Add a board: one entry here + image in public/boards/. Never change a published slug.
 export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
+  {
+    "slug": "the-home-accents-everyone-is-buying",
+    "title": "The Home Accents Everyone Is Buying From Amazon",
+    "image": "/boards/the-home-accents-everyone-is-buying.png",
+    "items": [
+      {
+        "name": "mxart Framed Neutral Modern Abstract Horizontal Wall Art, 24x48",
+        "url": "https://www.amazon.com/dp/B0FRFSK1R9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Stead Fluted Console Table, Walnut",
+        "url": "https://www.amazon.com/dp/B0CZ8WHBZ2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "SAFAVIEH Couture Maxine Channel-Tufted Ottoman, Cream Boucle/Gold",
+        "url": "https://www.amazon.com/dp/B0C8V6JVHP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "GUKJOB Ceramic Vase, Small Beige - 1pc",
+        "url": "https://www.amazon.com/dp/B0D7BSRLBN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Leftover 6PCS 18-Inch Faux Olive Branches",
+        "url": "https://www.amazon.com/dp/B0D6QZCJW8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Nuptio Taper Candlestick Holders, Set of 3, Brass Gold",
+        "url": "https://www.amazon.com/dp/B07W554ZNB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Blossom Decorative Hardcover Books, Paris / Milan / New York",
+        "url": "https://www.amazon.com/dp/B09TJ4BN7Q?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Round Hammered Metal Serving Bowl, Gold Finish",
+        "url": "https://www.amazon.com/dp/B06XHB31HQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Diptyque Ambre Candle, 6.5 oz",
+        "url": "https://www.amazon.com/dp/B003KINQ8W?tag=feelingpret0e-20"
+      }
+    ]
+  },
   {
     "slug": "things-that-feel-like-a-luxury-hotel",
     "title": "Things That Feel Like a Luxury Hotel",

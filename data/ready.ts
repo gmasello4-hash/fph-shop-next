@@ -106,6 +106,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 8,
+  "slug": "the-home-accents-everyone-is-buying",
+  "title": "08 - The Home Accents Everyone Is Buying From Amazon (REEL)",
+  "feed": "/ready/the-home-accents-everyone-is-buying-cover.png",
+  "story": null,
+  "reel": "/ready/the-home-accents-everyone-is-buying-reel.mp4",
+  "kind": "reel",
+  "caption": "The home accents everyone is buying from Amazon — a console that looks styled, not staged.\n\nThe Home Accents Everyone Is Buying From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-home-accents-everyone-is-buying\n\n1. Framed neutral modern abstract art, 24×48\n2. Walnut fluted console table\n3. Cream boucle channel-tufted ottomans\n4. Ivory ceramic vase, small beige\n5. Faux olive branches, 18-inch, set of 6\n6. Gold taper candle holders, set of 3\n7. Decorative hardcover books, Paris / Milan / New York\n8. Hammered gold metal bowl\n9. Diptyque Ambre candle, 6.5 oz\n\n#feelingprettyhome #amazonhome #homedecor #consoletable #neutralhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-home-accents-everyone-is-buying",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

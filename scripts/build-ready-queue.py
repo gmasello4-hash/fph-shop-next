@@ -4,9 +4,9 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-07 is FPH - TO SCHEDULE after Gina's Dec 1, 2026, 6:19 AM CT updated full schedule
-(through Dec 20), plus the approved Things That Feel Like a Luxury Hotel reel (07).
-01 is The Plum Edit; 02-06 are the five sports posts; 07 is the Luxury Hotel reel.
+Queue 01-08 is FPH - TO SCHEDULE after Gina's Dec 1, 2026, 6:19 AM CT updated full schedule
+(through Dec 20), plus the approved Luxury Hotel reel (07) and The Home Accents Everyone
+Is Buying From Amazon reel (08). 01 is The Plum Edit; 02-06 are the five sports posts.
 Scheduled boards stay off /ready. Shop /b/ pages stay live. Coming soon is unchanged.
 """
 from __future__ import annotations
@@ -51,6 +51,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/25 - The Volleyball Dad Edit.txt")),
     (7, "Things That Feel Like a Luxury Hotel", "things-that-feel-like-a-luxury-hotel", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/07 Things That Feel Like a Luxury Hotel - caption.txt")),
+    (8, "The Home Accents Everyone Is Buying From Amazon", "the-home-accents-everyone-is-buying", "reel",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 The Home Accents Everyone Is Buying From Amazon - caption.txt")),
 ]
 
 COMING_SOON = [
