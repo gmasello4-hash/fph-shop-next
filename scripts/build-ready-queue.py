@@ -4,11 +4,11 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-03 is FPH - TO SCHEDULE after Gina's Dec 2, 2026, 7:21 AM CT scheduler screenshot
-(Sun Dec 6–Sat Dec 12). 01 is The Plum Edit; 02 is the Luxury Hotel reel; 03 is the Home
-Accents reel. The five sports posts (Soccer Mom, Football Dad, Volleyball Mom, Soccer Dad,
-Volleyball Dad) are scheduled Dec 9–11 and stay off /ready. Shop /b/ pages stay live.
-Coming soon is unchanged.
+Queue 01-04 is FPH - TO SCHEDULE after Gina's Dec 2, 2026, 7:21 AM CT scheduler screenshot
+(Sun Dec 6–Sat Dec 12), plus the approved Football Mom Edit square post (04).
+01 is The Plum Edit; 02 is the Luxury Hotel reel; 03 is the Home Accents reel;
+04 is The Football Mom Edit (square post, no story). The five already-scheduled
+sports posts stay off /ready. Shop /b/ pages stay live. Coming soon is unchanged.
 """
 from __future__ import annotations
 
@@ -44,6 +44,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/07 Things That Feel Like a Luxury Hotel - caption.txt")),
     (3, "The Home Accents Everyone Is Buying From Amazon", "the-home-accents-everyone-is-buying", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/08 The Home Accents Everyone Is Buying From Amazon - caption.txt")),
+    (4, "The Football Mom Edit", "the-football-mom-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - The Football Mom Edit.txt")),
 ]
 
 COMING_SOON = [

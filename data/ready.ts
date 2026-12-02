@@ -46,6 +46,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 4,
+  "slug": "the-football-mom-edit",
+  "title": "04 - The Football Mom Edit (POST)",
+  "feed": "/ready/the-football-mom-edit-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Friday night lights, cozy layers and a little sparkle for the girls in the stands.\n\nThe Football Mom Edit 🏈\nShop this board: https://fph-shop-next.vercel.app/b/the-football-mom-edit\n\n1. Cropped game day sweatshirt, beige\n2. Clear stadium crossbody with tan trim\n3. Stanley Quencher H2.0, 40 oz, Cream 2.0\n4. Cream plaid sherpa blanket\n5. Kendra Scott football necklace, gold / orange goldstone\n6. Faux fur earmuffs, cream\n7. Football mama trucker hat, cream with leopard brim\n8. Rechargeable hand warmers, cozy cream, 2-pack\n9. Padded bleacher seat, brown\n\nCold nights. Warm coffee. Proud mom. 🤎\n\n#feelingprettyhome #footballmom #fridaynightlights #gamedaystyle #sportsmom\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-football-mom-edit",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

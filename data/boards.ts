@@ -2,6 +2,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-football-mom-edit",
+    "title": "The Football Mom Edit",
+    "image": "/boards/the-football-mom-edit.png",
+    "items": [
+      {
+        "name": "Butovek Game Day Crop Sweatshirt, Beige, Large",
+        "url": "https://www.amazon.com/dp/B0FLF3WGWD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "LOXOMU Clear Crossbody Stadium Bag, Brown",
+        "url": "https://www.amazon.com/dp/B0CR64DMY2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz, Cream 2.0",
+        "url": "https://www.amazon.com/dp/B0CP9Y3152?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Americanflat 50x60 Fleece Sherpa Throw, Tattersall Cream",
+        "url": "https://www.amazon.com/dp/B0HF1N37SK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kendra Scott Football Short Pendant Necklace, Gold / Orange Goldstone",
+        "url": "https://www.amazon.com/dp/B0C8FVRG4D?tag=feelingpret0e-20"
+      },
+      {
+        "name": "LCXSHYE Faux Fur Foldable Earmuffs, White",
+        "url": "https://www.amazon.com/dp/B08LVT2TZW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bofemgt Football Mama Trucker Hat, Cream with Leopard Brim",
+        "url": "https://www.amazon.com/dp/B0FYPN377D?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Fbee Rechargeable Hand Warmers 2-Pack with Keychain, Cozy Cream",
+        "url": "https://www.amazon.com/dp/B0HH8RYRJQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Seamander Extra Wide Stadium Seat, Brown, 1-pack",
+        "url": "https://www.amazon.com/dp/B0D4LDB7XL?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-home-accents-everyone-is-buying",
     "title": "The Home Accents Everyone Is Buying From Amazon",
     "image": "/boards/the-home-accents-everyone-is-buying.png",
