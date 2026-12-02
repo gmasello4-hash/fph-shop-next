@@ -4,10 +4,11 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-08 is FPH - TO SCHEDULE after Gina's Dec 1, 2026, 6:19 AM CT updated full schedule
-(through Dec 20), plus the approved Luxury Hotel reel (07) and The Home Accents Everyone
-Is Buying From Amazon reel (08). 01 is The Plum Edit; 02-06 are the five sports posts.
-Scheduled boards stay off /ready. Shop /b/ pages stay live. Coming soon is unchanged.
+Queue 01-03 is FPH - TO SCHEDULE after Gina's Dec 2, 2026, 7:21 AM CT scheduler screenshot
+(Sun Dec 6–Sat Dec 12). 01 is The Plum Edit; 02 is the Luxury Hotel reel; 03 is the Home
+Accents reel. The five sports posts (Soccer Mom, Football Dad, Volleyball Mom, Soccer Dad,
+Volleyball Dad) are scheduled Dec 9–11 and stay off /ready. Shop /b/ pages stay live.
+Coming soon is unchanged.
 """
 from __future__ import annotations
 
@@ -39,19 +40,9 @@ REELS = [
 ]
 
 STILL_TO_POST = [
-    (2, "The Soccer Mom Edit", "the-soccer-mom-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/21 - The Soccer Mom Edit.txt")),
-    (3, "The Football Dad Edit", "the-football-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/22 - The Football Dad Edit.txt")),
-    (4, "The Volleyball Mom Edit", "the-volleyball-mom-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/23 - The Volleyball Mom Edit.txt")),
-    (5, "The Soccer Dad Edit", "the-soccer-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/24 - The Soccer Dad Edit.txt")),
-    (6, "The Volleyball Dad Edit", "the-volleyball-dad-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/25 - The Volleyball Dad Edit.txt")),
-    (7, "Things That Feel Like a Luxury Hotel", "things-that-feel-like-a-luxury-hotel", "reel",
+    (2, "Things That Feel Like a Luxury Hotel", "things-that-feel-like-a-luxury-hotel", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/07 Things That Feel Like a Luxury Hotel - caption.txt")),
-    (8, "The Home Accents Everyone Is Buying From Amazon", "the-home-accents-everyone-is-buying", "reel",
+    (3, "The Home Accents Everyone Is Buying From Amazon", "the-home-accents-everyone-is-buying", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/08 The Home Accents Everyone Is Buying From Amazon - caption.txt")),
 ]
 
