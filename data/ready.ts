@@ -61,6 +61,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 5,
+  "slug": "the-bedside-table-everyone-is-styling",
+  "title": "05 - The Bedside Table Everyone Is Styling From Amazon (REEL)",
+  "feed": "/ready/the-bedside-table-everyone-is-styling-cover.png",
+  "story": null,
+  "reel": "/ready/the-bedside-table-everyone-is-styling-reel.mp4",
+  "kind": "reel",
+  "caption": "The bedside table everyone is styling from Amazon. A walnut nightstand, a little brass lamp, a travertine tray, a cream vase with dried stems, sage books and an amber candle. Tap the numbers for every piece.\n\nThe Bedside Table Everyone Is Styling From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-bedside-table-everyone-is-styling\n\n1. Safavieh Marion nightstand\n2. Safavieh Cappi brass lamp\n3. Creative Co-Op travertine tray\n4. Creative Co-Op cream vase\n5. Creative Co-Op dried stems\n6. Creative Co-Op book boxes, set of 2\n7. Voluspa Baltic Amber candle\n\n#bedsidetable #bedsidestyling #bedroomdecor #amazonhome #cozybedroom\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-bedside-table-everyone-is-styling",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

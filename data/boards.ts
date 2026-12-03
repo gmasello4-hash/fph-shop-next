@@ -2,6 +2,41 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-bedside-table-everyone-is-styling",
+    "title": "The Bedside Table Everyone Is Styling From Amazon",
+    "image": "/boards/the-bedside-table-everyone-is-styling.png",
+    "items": [
+      {
+        "name": "Safavieh Marion Nightstand, Walnut/White, 18 x 15 x 24.3 inches",
+        "url": "https://www.amazon.com/dp/B0839YW12B?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Cappi Brass Arm Lamp, White Glass Globe, 20.5-inch",
+        "url": "https://www.amazon.com/dp/B07HFQJLRM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Grey Travertine Marble Serving Tray, 15 x 6 inches",
+        "url": "https://www.amazon.com/dp/B08DPRDL1K?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Small Cream Stoneware Vase, Reactive Glaze",
+        "url": "https://www.amazon.com/dp/B07VCT3RY2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Dried Natural Bora Bunch, 12.25-inch",
+        "url": "https://www.amazon.com/dp/B0B34H6CG2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op MDF and Canvas Book Storage Boxes, Set of 2, Sage",
+        "url": "https://www.amazon.com/dp/B08V1XMMSL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Voluspa Baltic Amber Large Jar Candle, 18 oz",
+        "url": "https://www.amazon.com/dp/B00SRSR9CO?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-football-mom-edit",
     "title": "The Football Mom Edit",
     "image": "/boards/the-football-mom-edit.png",
