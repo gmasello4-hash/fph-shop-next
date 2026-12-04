@@ -2,6 +2,37 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-entry-bench-everyone-is-adding",
+    "title": "The Entry Bench Everyone Is Adding From Amazon",
+    "image": "/boards/the-entry-bench-everyone-is-adding.png",
+    "items": [
+      {
+        "name": "Safavieh Iona Open Shelf Bench, Cream/Walnut, 42 x 15 x 18 inches",
+        "url": "https://www.amazon.com/dp/B0D9CJY3W9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Pace 30-inch Round Beaded Brass Mirror",
+        "url": "https://www.amazon.com/dp/B0CBSR9WZK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Brass Ring Wall Hook, 4.5-inch (sold singly; reel shows 3)",
+        "url": "https://www.amazon.com/dp/B08V1X8HCF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Hand-Woven Seagrass Baskets with Handles, Set of 3, Brown",
+        "url": "https://www.amazon.com/dp/B08V21K7DY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Brown Rectangle Decorative Wood Tray, 21.5 x 8 inches",
+        "url": "https://www.amazon.com/dp/B00HJJXONU?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Barefoot Dreams CozyChic Throw, Stone, 54 x 72 inches",
+        "url": "https://www.amazon.com/dp/B0041PE268?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-bedside-table-everyone-is-styling",
     "title": "The Bedside Table Everyone Is Styling From Amazon",
     "image": "/boards/the-bedside-table-everyone-is-styling.png",

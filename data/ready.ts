@@ -3,6 +3,21 @@
 export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null};
 export const ready:ReadyCard[]=[
  {
+  "n": 1,
+  "slug": "the-entry-bench-everyone-is-adding",
+  "title": "01 - The Entry Bench Everyone Is Adding From Amazon (REEL)",
+  "feed": "/ready/the-entry-bench-everyone-is-adding-cover.png",
+  "story": null,
+  "reel": "/ready/the-entry-bench-everyone-is-adding-reel.mp4",
+  "kind": "reel",
+  "caption": "The entry bench everyone is adding 🧺 Linen seat, brass frame, a beaded brass mirror, a walnut-toned tray and a big woven basket. Numbered below so you can shop each piece.\n\nSave this for your next entryway refresh.\n\nThe Entry Bench Everyone Is Adding From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-entry-bench-everyone-is-adding\n\n1. Safavieh Iona bench\n2. Safavieh Pace beaded brass mirror\n3. Creative Co-Op brass ring hook, sold singly (reel shows 3)\n4. Creative Co-Op seagrass basket set\n5. Creative Co-Op wood tray\n6. Barefoot Dreams CozyChic throw, Stone\n\n#entrywaydecor #entrybench #entrywaystyling #homedecor #neutralhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-entry-bench-everyone-is-adding",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
