@@ -2,6 +2,84 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "let-the-games-begin",
+    "title": "Let the Games Begin",
+    "image": "/boards/let-the-games-begin.png",
+    "items": [
+      {
+        "name": "WS Game Co Scrabble Vintage Bookshelf Edition",
+        "url": "https://www.amazon.com/dp/B01CPUSHSO?tag=feelingpret0e-20"
+      },
+      {
+        "name": "WS Game Co Monopoly Vintage Bookshelf Edition",
+        "url": "https://www.amazon.com/dp/B01LW88IEB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Crazy Games Backgammon Set, Black Leatherette, 15-inch",
+        "url": "https://www.amazon.com/dp/B08NGTRWLT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hey! Play! Wooden Double-Six Dominoes Set",
+        "url": "https://www.amazon.com/dp/B08BDM3SYB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "theory11 Artisan Playing Cards, Black Edition",
+        "url": "https://www.amazon.com/dp/B00AYPD4U4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "DII Buffalo Check Cotton Throw, Black and White, 50 x 60 inches",
+        "url": "https://www.amazon.com/dp/B073YCBNDW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sur La Table Marble and Acacia Wood Serving Paddle, 17 x 8 inches",
+        "url": "https://www.amazon.com/dp/B0BDGBXW59?tag=feelingpret0e-20"
+      },
+      {
+        "name": "UMEXUS Antique Brass Cordless Table Lamp",
+        "url": "https://www.amazon.com/dp/B0D41NZ9LN?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "home-for-the-night",
+    "title": "Home for the Night",
+    "image": "/boards/home-for-the-night.png",
+    "items": [
+      {
+        "name": "Madison Park Faux Fur Throw Blanket, Brown, 50 x 60 inches",
+        "url": "https://www.amazon.com/dp/B00EIBEHRO?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Dash Fresh Pop Popcorn Maker, Cream",
+        "url": "https://www.amazon.com/dp/B0FDBLP58W?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Red Co. Enamelware Popcorn Bowls, White with Black Rim, Set of 2",
+        "url": "https://www.amazon.com/dp/B0973J7BYD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lavish Home Oversized Shag Faux Fur Floor Pillow, Mocha, 24-inch",
+        "url": "https://www.amazon.com/dp/B01NC1RZXL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "JoyJolt Fluted Double-Wall Glass Mugs, Set of 2",
+        "url": "https://www.amazon.com/dp/B0CW1PNLFK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ghirardelli Premium Hot Cocoa Mix, 2 lb Pouch",
+        "url": "https://www.amazon.com/dp/B01IBWDPFU?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Twelve AM Co. So Good Fluffy Slippers, Chocolate Brown",
+        "url": "https://www.amazon.com/dp/B08KFLMD1Q?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Paddywax Apothecary Amber and Smoke Soy Candle, 8 oz",
+        "url": "https://www.amazon.com/dp/B00JWALJFO?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-dark-side-of-home",
     "title": "The Dark Side of Home",
     "image": "/boards/the-dark-side-of-home.png",

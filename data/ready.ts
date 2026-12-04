@@ -78,6 +78,36 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 6,
+  "slug": "let-the-games-begin",
+  "title": "06 - Let the Games Begin (POST)",
+  "feed": "/ready/let-the-games-begin-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "The best nights don’t require leaving the house. A little friendly competition, something to snack on and a few games that are almost too pretty to put away. Making memories looks good on you. 🤎\n\nLet the Games Begin\nShop this board: https://fph-shop-next.vercel.app/b/let-the-games-begin\n\n1. Scrabble vintage bookshelf edition\n2. Monopoly vintage bookshelf edition\n3. Black leatherette backgammon set\n4. Wooden double-six dominoes set\n5. Black and gold luxury playing cards\n6. Black and white buffalo check throw blanket\n7. Marble and acacia wood serving board\n8. Brass rechargeable cordless table lamp\n\n#feelingprettyhome #familygamenight #homefortheholidays #cozynightsin #holidaytraditions\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-let-the-games-begin",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
+  "n": 7,
+  "slug": "home-for-the-night",
+  "title": "07 - Home for the Night (POST)",
+  "feed": "/ready/home-for-the-night-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Matching pajamas optional. Popcorn mandatory. Cozy blankets, hot chocolate and your favorite holiday movie. Sometimes the best holiday plans are the ones that happen right at home.\n\nHome for the Night\nShop this board: https://fph-shop-next.vercel.app/b/home-for-the-night\n\n1. Madison Park faux fur throw blanket in brown\n2. Dash popcorn maker in cream\n3. Red Co. enamelware popcorn bowls, set of 2\n4. Mocha shag faux fur floor pillow\n5. JoyJolt fluted glass mugs, set of 2\n6. Ghirardelli premium hot cocoa mix\n7. Chocolate brown faux fur slippers\n8. Paddywax Apothecary Amber and Smoke candle\n\n#feelingprettyhome #christmasmovienight #cozynightin #homefortheholidays #holidaymovies\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-home-for-the-night",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

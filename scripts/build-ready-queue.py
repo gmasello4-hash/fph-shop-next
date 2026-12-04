@@ -4,13 +4,13 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-05 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
-schedule cleared the previous five sets. 01 is The Entry Bench Everyone Is Adding
-From Amazon (REEL). 02 is The Quiet Luxury Christmas Mantel Styled From Amazon
-(REEL). 03-05 are The Dark Side of Home, A Touch of Olive, and After Dark
-(Moody Home Edit 154-156, square posts, approved Dec 3-4). Shop /b/ pages stay
-live. Coming soon is unchanged (including sunday-reset, the laundry/pantry
-board, which is not the-sunday-reset scheduled Dec 12).
+Queue 01-07 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
+schedule cleared the previous five sets. 01-02 are the Entry Bench and Christmas
+Mantel reels. 03-05 are Moody Home Edit squares 154-156. 06-07 are Let the Games
+Begin and Home for the Night (Home for the Holidays 160-161, square posts,
+approved Dec 4). Shop /b/ pages stay live. Coming soon is unchanged (including
+sunday-reset, the laundry/pantry board, which is not the-sunday-reset scheduled
+Dec 12).
 """
 from __future__ import annotations
 
@@ -48,6 +48,10 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - A Touch of Olive.txt")),
     (5, "After Dark", "after-dark", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/05 - After Dark.txt")),
+    (6, "Let the Games Begin", "let-the-games-begin", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Let the Games Begin.txt")),
+    (7, "Home for the Night", "home-for-the-night", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - Home for the Night.txt")),
 ]
 
 COMING_SOON = [
