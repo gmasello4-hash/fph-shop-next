@@ -4,11 +4,11 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-05 is FPH - TO SCHEDULE after Gina's Dec 2, 2026, 7:21 AM CT scheduler screenshot
-(Sun Dec 6–Sat Dec 12), plus Football Mom (04) and The Bedside Table Everyone Is
-Styling From Amazon reel (05). 01 is The Plum Edit; 02 is the Luxury Hotel reel;
-03 is the Home Accents reel; 04 is The Football Mom Edit (square post, no story).
-Scheduled sports posts stay off /ready. Shop /b/ pages stay live. Coming soon is unchanged.
+Queue is empty of still-to-post cards after Gina's December 3, 2026, 8:33 PM CT
+full schedule (card t188u). The five former TO SCHEDULE sets (Plum, Luxury Hotel,
+Home Accents, Football Mom, Bedside Table) are now scheduled and stay off /ready.
+Shop /b/ pages stay live. Coming soon is unchanged (including sunday-reset, the
+laundry/pantry board, which is not the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -29,10 +29,6 @@ QUEUE = [
 
 NEW = [
     # n, stem, slug, post png, caption txt, story png or None
-    (1, "The Plum Edit", "the-plum-edit",
-     WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.png",
-     WORKOUT / "plum-edit-desktop" / "67 - The Plum Edit.txt",
-     None),
 ]
 
 
@@ -40,14 +36,6 @@ REELS = [
 ]
 
 STILL_TO_POST = [
-    (2, "Things That Feel Like a Luxury Hotel", "things-that-feel-like-a-luxury-hotel", "reel",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/07 Things That Feel Like a Luxury Hotel - caption.txt")),
-    (3, "The Home Accents Everyone Is Buying From Amazon", "the-home-accents-everyone-is-buying", "reel",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 The Home Accents Everyone Is Buying From Amazon - caption.txt")),
-    (4, "The Football Mom Edit", "the-football-mom-edit", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - The Football Mom Edit.txt")),
-    (5, "The Bedside Table Everyone Is Styling From Amazon", "the-bedside-table-everyone-is-styling", "reel",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/05 The Bedside Table Everyone Is Styling From Amazon - caption.txt")),
 ]
 
 COMING_SOON = [
