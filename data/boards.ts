@@ -2,6 +2,123 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-holiday-hangover",
+    "title": "The Holiday Hangover",
+    "image": "/boards/the-holiday-hangover.png",
+    "items": [
+      {
+        "name": "Foindtower Boucle Pillow Covers, Light Taupe, 20 x 20 inches, Set of 2",
+        "url": "https://www.amazon.com/dp/B0D46T8G6Y?tag=feelingpret0e-20"
+      },
+      {
+        "name": "YMXYJM Brown Resin Pedestal Bowl",
+        "url": "https://www.amazon.com/dp/B0GWL31YQ8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Heleze Olive Branches, 39-inch, 2-pack",
+        "url": "https://www.amazon.com/dp/B0CGZN3XRB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kokrose Matte Black Floor Vase, 14.9-inch",
+        "url": "https://www.amazon.com/dp/B0H6LMHW7Q?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Levtex Striped Throw Blanket",
+        "url": "https://www.amazon.com/dp/B0HDWJBHCC?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Scents Decorative Orbs",
+        "url": "https://www.amazon.com/dp/B073ZKS8NP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "InSimSea Framed Winter Forest Landscape, 12 x 16 inches",
+        "url": "https://www.amazon.com/dp/B0DFGQZ89F?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Voluspa Baltic Amber Reed Diffuser, 3.4 oz",
+        "url": "https://www.amazon.com/dp/B00UVQIPKU?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "a-clean-slate",
+    "title": "A Clean Slate",
+    "image": "/boards/a-clean-slate.png",
+    "items": [
+      {
+        "name": "Vine Creations Amber Glass Spray Bottles, 16 oz, Set of 2",
+        "url": "https://www.amazon.com/dp/B09P8BPV4J?tag=feelingpret0e-20"
+      },
+      {
+        "name": "The Laundress Signature Detergent, Classic",
+        "url": "https://www.amazon.com/dp/B0CDBBYKKV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Caldrea Linen and Room Spray, Ginger Pomelo, 16 oz",
+        "url": "https://www.amazon.com/dp/B005KQ4Y5Q?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Murchison-Hume All-Purpose Cleaner, Original Fig",
+        "url": "https://www.amazon.com/dp/B0D4SSPQYV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Naturolic Wooden Scrub Brushes, 2-pack",
+        "url": "https://www.amazon.com/dp/B0B5S51R64?tag=feelingpret0e-20"
+      },
+      {
+        "name": "GeeBom Under-Sink Organizer, Black, 2-pack",
+        "url": "https://www.amazon.com/dp/B0H2H79FHK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "HYER Kitchen Olive Cleaning Cloths, 8-pack",
+        "url": "https://www.amazon.com/dp/B08PF7CYGS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "MobileVision 3-Section Bamboo Caddy",
+        "url": "https://www.amazon.com/dp/B07HMG8RGT?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "new-year-better-bedroom",
+    "title": "New Year, Better Bedroom",
+    "image": "/boards/new-year-better-bedroom.png",
+    "items": [
+      {
+        "name": "Simple and Opulence Washed Linen Duvet, Charcoal Grey, Queen",
+        "url": "https://www.amazon.com/dp/B089Y5Q89N?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lane Linen Egyptian Cotton Sateen Sheets, Ivory, Queen, 4-piece",
+        "url": "https://www.amazon.com/dp/B0FVF7BV18?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cordless Rechargeable Table Lamp, Dark Walnut, 10-inch",
+        "url": "https://www.amazon.com/dp/B0H15GFM1P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "EverGrace Sateen Pick-Stitch Quilt, Stone Taupe, Full/Queen",
+        "url": "https://www.amazon.com/dp/B0G6K4VK24?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Votivo White Tea and Bergamot Linen Spray, 4.3 oz",
+        "url": "https://www.amazon.com/dp/B0DRZ1JD8M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "MIULEE Linen Lumbar Pillow Cover, Dark Brown, 14 x 36 inches",
+        "url": "https://www.amazon.com/dp/B0GL221JVQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sizikato Smoked Glass Carafe and Tumbler, 25 oz",
+        "url": "https://www.amazon.com/dp/B0BXL1S2BM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Main Street Forge Leather Valet Tray, Whiskey Barrel Brown, Extra Large",
+        "url": "https://www.amazon.com/dp/B0B4PT886G?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "let-the-games-begin",
     "title": "Let the Games Begin",
     "image": "/boards/let-the-games-begin.png",

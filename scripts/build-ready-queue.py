@@ -4,13 +4,14 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-07 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
+Queue 01-10 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
 schedule cleared the previous five sets. 01-02 are the Entry Bench and Christmas
 Mantel reels. 03-05 are Moody Home Edit squares 154-156. 06-07 are Let the Games
-Begin and Home for the Night (Home for the Holidays 160-161, square posts,
-approved Dec 4). Shop /b/ pages stay live. Coming soon is unchanged (including
-sunday-reset, the laundry/pantry board, which is not the-sunday-reset scheduled
-Dec 12).
+Begin and Home for the Night. 08-10 are The Holiday Hangover, A Clean Slate, and
+New Year, Better Bedroom (January Reset Collection 01, boards 172-174, square
+posts, approved Dec 4). Shop /b/ pages stay live. Coming soon is unchanged
+(including sunday-reset, the laundry/pantry board, which is not the-sunday-reset
+scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -52,6 +53,12 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Let the Games Begin.txt")),
     (7, "Home for the Night", "home-for-the-night", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - Home for the Night.txt")),
+    (8, "The Holiday Hangover", "the-holiday-hangover", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 - The Holiday Hangover.txt")),
+    (9, "A Clean Slate", "a-clean-slate", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/09 - A Clean Slate.txt")),
+    (10, "New Year, Better Bedroom", "new-year-better-bedroom", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/10 - New Year, Better Bedroom.txt")),
 ]
 
 COMING_SOON = [
