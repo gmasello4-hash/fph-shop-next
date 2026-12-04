@@ -4,11 +4,12 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
+Queue 01-02 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
 schedule cleared the previous five sets. 01 is The Entry Bench Everyone Is Adding
-From Amazon (REEL), approved Dec 3, 8:42 PM CT. Shop /b/ pages stay live.
-Coming soon is unchanged (including sunday-reset, the laundry/pantry board,
-which is not the-sunday-reset scheduled Dec 12).
+From Amazon (REEL). 02 is The Quiet Luxury Christmas Mantel Styled From Amazon
+(REEL), approved Dec 4, 6:13 AM CT. Shop /b/ pages stay live. Coming soon is
+unchanged (including sunday-reset, the laundry/pantry board, which is not
+the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -38,6 +39,8 @@ REELS = [
 STILL_TO_POST = [
     (1, "The Entry Bench Everyone Is Adding From Amazon", "the-entry-bench-everyone-is-adding", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/01 The Entry Bench Everyone Is Adding From Amazon - caption.txt")),
+    (2, "The Quiet Luxury Christmas Mantel Styled From Amazon", "the-quiet-luxury-christmas-mantel", "reel",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/02 The Quiet Luxury Christmas Mantel Styled From Amazon - caption.txt")),
 ]
 
 COMING_SOON = [

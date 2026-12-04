@@ -2,6 +2,41 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-quiet-luxury-christmas-mantel",
+    "title": "The Quiet Luxury Christmas Mantel Styled From Amazon",
+    "image": "/boards/the-quiet-luxury-christmas-mantel.png",
+    "items": [
+      {
+        "name": "SARO Lifestyle Toscana Linen-Blend Christmas Stockings, Set of 3, Natural Solid Edge",
+        "url": "https://www.amazon.com/dp/B0BGVBJ5LL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Nearly Natural 6.5 ft Olive Artificial Garland",
+        "url": "https://www.amazon.com/dp/B07MWSPQHB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Arched Metal Framed Wall Mirror, Distressed Black, 24 x 36 inches",
+        "url": "https://www.amazon.com/dp/B0856XLGQS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Stoneware Pedestal Bowl, Cream Reactive Glaze, 11 x 8 inches",
+        "url": "https://www.amazon.com/dp/B0GLY938ML?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Hand-Forged Metal Taper Holder, Short, 7-inch (label 5a; sold singly; reel shows 2)",
+        "url": "https://www.amazon.com/dp/B08V1Z9B8C?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Hand-Forged Hammered Metal Taper Holder, Tall, 8.75-inch (label 5b; sold singly; reel shows 1)",
+        "url": "https://www.amazon.com/dp/B08V1ZWZVD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Colonial Candle Handipt Unscented Taper Candles, Ivory, 10-inch, Pack of 12 (label 6)",
+        "url": "https://www.amazon.com/dp/B000HJ6TT0?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-entry-bench-everyone-is-adding",
     "title": "The Entry Bench Everyone Is Adding From Amazon",
     "image": "/boards/the-entry-bench-everyone-is-adding.png",

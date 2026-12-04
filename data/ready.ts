@@ -18,6 +18,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 2,
+  "slug": "the-quiet-luxury-christmas-mantel",
+  "title": "02 - The Quiet Luxury Christmas Mantel Styled From Amazon (REEL)",
+  "feed": "/ready/the-quiet-luxury-christmas-mantel-cover.png",
+  "story": null,
+  "reel": "/ready/the-quiet-luxury-christmas-mantel-reel.mp4",
+  "kind": "reel",
+  "caption": "The quiet luxury Christmas mantel 🤍 An arched black mirror, an olive garland, linen stockings, aged brass tapers, and a stone bowl in the middle.\n\nThe Quiet Luxury Christmas Mantel Styled From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-quiet-luxury-christmas-mantel\n\n1. SARO Lifestyle Toscana linen stockings, set of 3\n2. Nearly Natural 6.5 ft olive garland\n3. Creative Co-Op arched black mirror\n4. Creative Co-Op stoneware pedestal bowl\n5a. Creative Co-Op short taper holder, 7-inch (sold singly; reel shows 2)\n5b. Creative Co-Op tall taper holder, 8.75-inch (sold singly; reel shows 1)\n6. Colonial Candle Handipt ivory tapers, pack of 12\n\n#christmasmantel #holidaydecor #christmasdecor #quietluxury #amazonhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-quiet-luxury-christmas-mantel",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
