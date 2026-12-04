@@ -2,6 +2,123 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "the-dark-side-of-home",
+    "title": "The Dark Side of Home",
+    "image": "/boards/the-dark-side-of-home.png",
+    "items": [
+      {
+        "name": "Emperador Dark Marble Pedestal Bowl",
+        "url": "https://www.amazon.com/dp/B0HBC5GZKV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Textured Black Sculptural Vase",
+        "url": "https://www.amazon.com/dp/B0H8DDS7L6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Walnut Wood Chain Knot",
+        "url": "https://www.amazon.com/dp/B0D4TG973X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Chocolate Brown Velvet Lumbar Pillow Cover",
+        "url": "https://www.amazon.com/dp/B0DS52PDJ1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Architectural Digest at 100 Collector's Edition",
+        "url": "https://www.amazon.com/dp/141979079X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Moody Brown Abstract Framed Canvas Art",
+        "url": "https://www.amazon.com/dp/B0DM8LLPLX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Smoke Gray Ribbed Glass Hurricane",
+        "url": "https://www.amazon.com/dp/B0D1LLJ63V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brown Shagreen Decorative Tray Set",
+        "url": "https://www.amazon.com/dp/B0DPYKBMP8?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "a-touch-of-olive",
+    "title": "A Touch of Olive",
+    "image": "/boards/a-touch-of-olive.png",
+    "items": [
+      {
+        "name": "Olive Velvet Throw Pillow Covers, Set of 2, 20 x 20 inches",
+        "url": "https://www.amazon.com/dp/B0C7VJM7TT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ribbed Green Ceramic Table Lamp with Oatmeal Drum Shade",
+        "url": "https://www.amazon.com/dp/B08N6VCXW2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Antique Brass Pedestal Bowl",
+        "url": "https://www.amazon.com/dp/B015GA8CYO?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Green Chenille Fringe Throw Blanket",
+        "url": "https://www.amazon.com/dp/B0CC25RV7D?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Matte Ribbed Green Ceramic Vase",
+        "url": "https://www.amazon.com/dp/B0GBXFR6B7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Vintage Gold Framed Moody Landscape Art",
+        "url": "https://www.amazon.com/dp/B0DY88SLLP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Travertine Wave Bookends",
+        "url": "https://www.amazon.com/dp/B0CST4LB2R?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Eucalyptus and Alpine Sage Olive Glass Candle",
+        "url": "https://www.amazon.com/dp/B0DQ56QDFL?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "after-dark",
+    "title": "After Dark",
+    "image": "/boards/after-dark.png",
+    "items": [
+      {
+        "name": "Gold Cordless Mushroom Lamp",
+        "url": "https://www.amazon.com/dp/B087LWCGPS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cordless Amber Glass Table Lamps, 2-pack (board shows one)",
+        "url": "https://www.amazon.com/dp/B0C77TDDC2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Marble Candle Warmer Lamp",
+        "url": "https://www.amazon.com/dp/B0H6RDDGB7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Glass Flameless Pillar Candles with Remote, Set of 3",
+        "url": "https://www.amazon.com/dp/B09J1FK7RK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Rechargeable Picture Light, 16-inch, 1 pack",
+        "url": "https://www.amazon.com/dp/B0F9FSP8KH?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Rechargeable Wall Sconces, Set of 2",
+        "url": "https://www.amazon.com/dp/B0GX9N59P6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Ribbed Glass Votive Holders, 6-pack (board shows 3)",
+        "url": "https://www.amazon.com/dp/B0FDWKNJY4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Wood Tapered-Base Table Lamp",
+        "url": "https://www.amazon.com/dp/B0GYF1SD26?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-quiet-luxury-christmas-mantel",
     "title": "The Quiet Luxury Christmas Mantel Styled From Amazon",
     "image": "/boards/the-quiet-luxury-christmas-mantel.png",

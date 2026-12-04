@@ -4,12 +4,13 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-02 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
+Queue 01-05 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
 schedule cleared the previous five sets. 01 is The Entry Bench Everyone Is Adding
 From Amazon (REEL). 02 is The Quiet Luxury Christmas Mantel Styled From Amazon
-(REEL), approved Dec 4, 6:13 AM CT. Shop /b/ pages stay live. Coming soon is
-unchanged (including sunday-reset, the laundry/pantry board, which is not
-the-sunday-reset scheduled Dec 12).
+(REEL). 03-05 are The Dark Side of Home, A Touch of Olive, and After Dark
+(Moody Home Edit 154-156, square posts, approved Dec 3-4). Shop /b/ pages stay
+live. Coming soon is unchanged (including sunday-reset, the laundry/pantry
+board, which is not the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -41,6 +42,12 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/01 The Entry Bench Everyone Is Adding From Amazon - caption.txt")),
     (2, "The Quiet Luxury Christmas Mantel Styled From Amazon", "the-quiet-luxury-christmas-mantel", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/02 The Quiet Luxury Christmas Mantel Styled From Amazon - caption.txt")),
+    (3, "The Dark Side of Home", "the-dark-side-of-home", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/03 - The Dark Side of Home.txt")),
+    (4, "A Touch of Olive", "a-touch-of-olive", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - A Touch of Olive.txt")),
+    (5, "After Dark", "after-dark", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/05 - After Dark.txt")),
 ]
 
 COMING_SOON = [
