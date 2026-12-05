@@ -4,12 +4,13 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-02 is FPH - TO SCHEDULE after Gina scheduled squares 03-10 on
-December 5, 2026, 10:27 AM CT (card t200u). 01-02 remain the Entry Bench and
-Christmas Mantel reels. 03-10 (Moody Home Edit 154-156, Home for the Holidays
-160-161, and January Reset 172-174) are scheduled and off /ready; their /b/
-pages stay live. Coming soon is unchanged (including sunday-reset, the
-laundry/pantry board, which is not the-sunday-reset scheduled Dec 12).
+Queue 01-04 is FPH - TO SCHEDULE after Gina scheduled the previous squares
+03-10 on December 5, 2026, 10:27 AM CT (card t200u). 01-02 remain the Entry
+Bench and Christmas Mantel reels. 03-04 are Cozy Reading Nook and Winter
+Entryway (Winter Home room-collage squares, approved Dec 4). The eight boards
+Gina scheduled on Dec 5 are off /ready; their /b/ pages stay live. Coming soon
+is unchanged (including sunday-reset, the laundry/pantry board, which is not
+the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -41,6 +42,10 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/01 The Entry Bench Everyone Is Adding From Amazon - caption.txt")),
     (2, "The Quiet Luxury Christmas Mantel Styled From Amazon", "the-quiet-luxury-christmas-mantel", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/02 The Quiet Luxury Christmas Mantel Styled From Amazon - caption.txt")),
+    (3, "Cozy Reading Nook", "cozy-reading-nook", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/03 - Cozy Reading Nook.txt")),
+    (4, "Winter Entryway", "winter-entryway", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - Winter Entryway.txt")),
 ]
 
 COMING_SOON = [

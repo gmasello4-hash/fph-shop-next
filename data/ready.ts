@@ -33,6 +33,36 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 3,
+  "slug": "cozy-reading-nook",
+  "title": "03 - Cozy Reading Nook (POST)",
+  "feed": "/ready/cozy-reading-nook-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "My cozy reading nook, all from Amazon. A tall walnut bookcase styled with travertine vases and coffee table books, a boucle chair, a knit throw and an arc lamp that hangs over the seat. Where's your favorite corner to curl up with a book?\n\nCozy Reading Nook\nShop this board: https://fph-shop-next.vercel.app/b/cozy-reading-nook\n\n1. Ivory boucle chair\n2. Black arc floor lamp\n3. Walnut bookcase\n4. Walnut half-moon side table\n5. Ivory boucle ottoman\n6. Constructed I art print\n7. Natural jute rug, 5 x 8\n8. Grey knit throw\n9. Sand travertine vases, set of 2\n10. Axel Vervoordt: Timeless Interiors\n11. The Kinfolk Home\n12. Tom Ford\n\n#readingnook #cozyhome #winterhome #homedecor #amazonhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-cozy-reading-nook",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
+  "n": 4,
+  "slug": "winter-entryway",
+  "title": "04 - Winter Entryway (POST)",
+  "feed": "/ready/winter-entryway-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "A winter entryway that feels warm the second you walk in. A fluted walnut console with a travertine tray, an arched black mirror, a black boucle bench, a jute runner and a basket tucked underneath, all from Amazon. What's the first thing guests see when they come in your door?\n\nWinter Entryway\nShop this board: https://fph-shop-next.vercel.app/b/winter-entryway\n\n1. Fluted walnut console\n2. Black arch mirror\n3. Cream and brass lamp\n4. Constructed II art print, 28 x 38\n5. Black boucle bench\n6. Natural jute runner\n7. Travertine tray\n8. Seagrass baskets, set of 3\n\n#entryway #entrywaydecor #winterhome #homedecor #amazonhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-winter-entryway",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

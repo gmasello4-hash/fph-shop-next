@@ -2,6 +2,100 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
   {
+    "slug": "cozy-reading-nook",
+    "title": "Cozy Reading Nook",
+    "image": "/boards/cozy-reading-nook.png",
+    "items": [
+      {
+        "name": "Safavieh Couture Rodolfo Ivory Boucle Chair",
+        "url": "https://www.amazon.com/dp/B0DDQNPV55?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Lumi Black Arc Floor Lamp",
+        "url": "https://www.amazon.com/dp/B07B4B7LPT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Couture Norrington Walnut Bookcase",
+        "url": "https://www.amazon.com/dp/B0F8PLQKCB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Couture Vivietta Walnut Half-Moon Side Table",
+        "url": "https://www.amazon.com/dp/B0H42DZD2V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Couture Jessa Ivory Boucle Ottoman",
+        "url": "https://www.amazon.com/dp/B0F1V33WGX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kate and Laurel Sylvie Constructed I Art Print, 23 x 33 inches, Natural Frame",
+        "url": "https://www.amazon.com/dp/B09KFGT6MV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Natural Fiber Jute Rug, 5 x 8",
+        "url": "https://www.amazon.com/dp/B004Q07E5E?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Capra Grey Knit Throw, 50 x 60 inches",
+        "url": "https://www.amazon.com/dp/B0CNKLSS15?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Home Teroi Sand Travertine Vases, Set of 2",
+        "url": "https://www.amazon.com/dp/B0FH359744?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Axel Vervoordt: Timeless Interiors",
+        "url": "https://www.amazon.com/dp/2080305352?tag=feelingpret0e-20"
+      },
+      {
+        "name": "The Kinfolk Home",
+        "url": "https://www.amazon.com/dp/157965665X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Tom Ford, Rizzoli",
+        "url": "https://www.amazon.com/dp/0847826694?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "winter-entryway",
+    "title": "Winter Entryway",
+    "image": "/boards/winter-entryway.png",
+    "items": [
+      {
+        "name": "Safavieh Couture Treyshawn Walnut Fluted Console",
+        "url": "https://www.amazon.com/dp/B0FW244MFS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kate and Laurel Valenti Black Arch Mirror, 28 x 30 inches",
+        "url": "https://www.amazon.com/dp/B0CSLVWTZW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Stevie Cream and Brass Lamp",
+        "url": "https://www.amazon.com/dp/B0DPGQRHKB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kate and Laurel Sylvie Constructed II Art Print, 28 x 38 inches, Natural Frame",
+        "url": "https://www.amazon.com/dp/B09WN8CW5Z?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Couture Vianna Black Boucle Bench",
+        "url": "https://www.amazon.com/dp/B0C8V7LKJZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Natural Fiber Jute Runner, 2 feet 6 inches x 8 feet",
+        "url": "https://www.amazon.com/dp/B002XWFQ8O?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Safavieh Home Mia Travertine Tray",
+        "url": "https://www.amazon.com/dp/B0GGV7DV3V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Creative Co-Op Seagrass Baskets, Set of 3",
+        "url": "https://www.amazon.com/dp/B07NC8BH3R?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-holiday-hangover",
     "title": "The Holiday Hangover",
     "image": "/boards/the-holiday-hangover.png",
