@@ -4,14 +4,12 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-10 is FPH - TO SCHEDULE after Gina's December 3, 2026, 8:33 PM CT full
-schedule cleared the previous five sets. 01-02 are the Entry Bench and Christmas
-Mantel reels. 03-05 are Moody Home Edit squares 154-156. 06-07 are Let the Games
-Begin and Home for the Night. 08-10 are The Holiday Hangover, A Clean Slate, and
-New Year, Better Bedroom (January Reset Collection 01, boards 172-174, square
-posts, approved Dec 4). Shop /b/ pages stay live. Coming soon is unchanged
-(including sunday-reset, the laundry/pantry board, which is not the-sunday-reset
-scheduled Dec 12).
+Queue 01-02 is FPH - TO SCHEDULE after Gina scheduled squares 03-10 on
+December 5, 2026, 10:27 AM CT (card t200u). 01-02 remain the Entry Bench and
+Christmas Mantel reels. 03-10 (Moody Home Edit 154-156, Home for the Holidays
+160-161, and January Reset 172-174) are scheduled and off /ready; their /b/
+pages stay live. Coming soon is unchanged (including sunday-reset, the
+laundry/pantry board, which is not the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -43,22 +41,6 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/01 The Entry Bench Everyone Is Adding From Amazon - caption.txt")),
     (2, "The Quiet Luxury Christmas Mantel Styled From Amazon", "the-quiet-luxury-christmas-mantel", "reel",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/02 The Quiet Luxury Christmas Mantel Styled From Amazon - caption.txt")),
-    (3, "The Dark Side of Home", "the-dark-side-of-home", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/03 - The Dark Side of Home.txt")),
-    (4, "A Touch of Olive", "a-touch-of-olive", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - A Touch of Olive.txt")),
-    (5, "After Dark", "after-dark", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/05 - After Dark.txt")),
-    (6, "Let the Games Begin", "let-the-games-begin", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Let the Games Begin.txt")),
-    (7, "Home for the Night", "home-for-the-night", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - Home for the Night.txt")),
-    (8, "The Holiday Hangover", "the-holiday-hangover", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 - The Holiday Hangover.txt")),
-    (9, "A Clean Slate", "a-clean-slate", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/09 - A Clean Slate.txt")),
-    (10, "New Year, Better Bedroom", "new-year-better-bedroom", "post",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/10 - New Year, Better Bedroom.txt")),
 ]
 
 COMING_SOON = [
