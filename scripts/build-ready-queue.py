@@ -4,13 +4,15 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-04 is FPH - TO SCHEDULE after Gina scheduled the previous squares
+Queue 01-10 is FPH - TO SCHEDULE after Gina scheduled the previous squares
 03-10 on December 5, 2026, 10:27 AM CT (card t200u). 01-02 remain the Entry
 Bench and Christmas Mantel reels. 03-04 are Cozy Reading Nook and Winter
-Entryway (Winter Home room-collage squares, approved Dec 4). The eight boards
-Gina scheduled on Dec 5 are off /ready; their /b/ pages stay live. Coming soon
-is unchanged (including sunday-reset, the laundry/pantry board, which is not
-the-sunday-reset scheduled Dec 12).
+Entryway (Winter Home room-collage squares, approved Dec 4). 05-10 are the
+six brand-vibes squares Gina approved December 5, 2026, 10:26:13 PM CT
+("Ok swap the coasters. Then all approved!"), with the MAPRIAL walnut
+coasters on Soho. The eight boards Gina scheduled on Dec 5 are off /ready;
+their /b/ pages stay live. Coming soon is unchanged (including sunday-reset,
+the laundry/pantry board, which is not the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -46,6 +48,18 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/03 - Cozy Reading Nook.txt")),
     (4, "Winter Entryway", "winter-entryway", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/04 - Winter Entryway.txt")),
+    (5, "West Elm Vibes, Amazon Prices", "west-elm-warm-tones", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/05 - West Elm Vibes, Amazon Prices.txt")),
+    (6, "Pottery Barn Vibes, Amazon Prices", "pottery-barn-fireside", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Pottery Barn Vibes, Amazon Prices.txt")),
+    (7, "CB2 Vibes, Amazon Prices", "cb2-after-dark", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - CB2 Vibes, Amazon Prices.txt")),
+    (8, "Ralph Lauren Vibes, Amazon Prices", "ralph-lauren-library", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 - Ralph Lauren Vibes, Amazon Prices.txt")),
+    (9, "Zara Home Vibes, Amazon Prices", "zara-home-kitchen", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/09 - Zara Home Vibes, Amazon Prices.txt")),
+    (10, "Soho Home Vibes, Amazon Prices", "soho-home-at-home", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/10 - Soho Home Vibes, Amazon Prices.txt")),
 ]
 
 COMING_SOON = [

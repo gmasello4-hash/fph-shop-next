@@ -1,6 +1,192 @@
 export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
+{
+  "slug": "west-elm-warm-tones",
+  "title": "West Elm Vibes, Amazon Prices",
+  "image": "/boards/west-elm-warm-tones.png",
+  "items": [
+    {
+      "name": "SHISEDECO Mid-Century Silent Wood Sunburst Wall Clock, Walnut, 18.9 inches",
+      "url": "https://www.amazon.com/dp/B07V3V3GTR?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Soutas Mid-Century Amber Ribbed Glass Globe Table Lamp, Gold Base, 7.9 inches D x 9.1 inches H",
+      "url": "https://www.amazon.com/dp/B0BFB5KDL4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MIBYIBER Solid Walnut Wood Tabletop Picture Frame, Walnut, 4x6 (mat for 3x5)",
+      "url": "https://www.amazon.com/dp/B0GWK1QPXW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kate Aspen Vintage Ribbed Glass Tealight and Votive Holders, Amber, Set of 6",
+      "url": "https://www.amazon.com/dp/B0BJGXKD9H?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Drydiet Pleated Velvet Round Throw Pillow, Dark Olive Green, 15 inches, 1 Piece",
+      "url": "https://www.amazon.com/dp/B0GVNHGJV4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "E-ROOM TREND Solid Acacia Organic Kidney-Shaped Catchall Tray, Style 2, 11 x 5.7 inches",
+      "url": "https://www.amazon.com/dp/B0G5Z13GKV?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "pottery-barn-fireside",
+  "title": "Pottery Barn Vibes, Amazon Prices",
+  "image": "/boards/pottery-barn-fireside.png",
+  "items": [
+    {
+      "name": "Amazon Basics Chenille Throw Blanket, Brown, 60x80 inches",
+      "url": "https://www.amazon.com/dp/B0DXK583Z6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MIULEE Decorative Boucle Couch Pillow Covers, Oatmeal, 20x20 inches, Pack of 2",
+      "url": "https://www.amazon.com/dp/B0CQC4XSKB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "VIVIRENOIR Glass Hurricane Candle Holders, Antique Pewter, Set of 2",
+      "url": "https://www.amazon.com/dp/B0H2PS5GNY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Luminara Realistic Flameless LED Ivory Pillar Candles, Melted Top, Set of 3 with Remote and Timer",
+      "url": "https://www.amazon.com/dp/B09S24TQVP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Casafield Round Handwoven Water Hyacinth Storage Basket with Lid, Espresso, 17.5 inches D x 19 inches H",
+      "url": "https://www.amazon.com/dp/B0C8BPNH7X?tag=feelingpret0e-20"
+    },
+    {
+      "name": "JUIOETUR Wooden Stool, Bobbin-Turned Legs, Scalloped Apron, Dark Brown, 10.8 x 10.8 x 13 inches",
+      "url": "https://www.amazon.com/dp/B0H9CVLCMF?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "cb2-after-dark",
+  "title": "CB2 Vibes, Amazon Prices",
+  "image": "/boards/cb2-after-dark.png",
+  "items": [
+    {
+      "name": "Homaura Natural Marble Decorative Tray, Gray Black, 12 x 8 x 1.2 inches",
+      "url": "https://www.amazon.com/dp/B0FQS3MJ15?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Nambe Curve Candlestick Holders, Silver, 2-Piece Set, 11 inches",
+      "url": "https://www.amazon.com/dp/B08PXJN99C?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MSUMPTU Layered Arch Bookends, Black, Set of 2, Concrete, 5.9 inches H",
+      "url": "https://www.amazon.com/dp/B0FDKQQBJK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "JAKY-Global Smoked Grey Fluted Glass Vase, B Style-Smoke Grey, 8.26 inches H",
+      "url": "https://www.amazon.com/dp/B0BH8GP8X1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "YUNMUARY Modern Smoke Gray Glass Table Lamp with Black Marble Base, 9.44 inches H",
+      "url": "https://www.amazon.com/dp/B0HB4JJQ5K?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mud Pie Checkered Coasters, Black and White Marble, Set of 4, 4-inch Square",
+      "url": "https://www.amazon.com/dp/B0CNDF48DW?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "ralph-lauren-library",
+  "title": "Ralph Lauren Vibes, Amazon Prices",
+  "image": "/boards/ralph-lauren-library.png",
+  "items": [
+    {
+      "name": "Hofdeco Premium Merino Wool Tartan Throw, Hunter Green / Black Watch, 50x70 inches, Fringe",
+      "url": "https://www.amazon.com/dp/B0H8CQQ8HS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tosewever Faux-Leather Pillow Covers, Cognac Brown, 18x18 inches, Set of 2",
+      "url": "https://www.amazon.com/dp/B093S37672?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Horse-Head Decorative Bookends, Gold, Set of 2",
+      "url": "https://www.amazon.com/dp/B0G931G6W1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Newrays Green Glass Banker's Desk Lamp, Pull-Chain, Green, Classic",
+      "url": "https://www.amazon.com/dp/B09ZTV67FG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "AMEROUS 15-Inch Magnetic Wooden Chess Set, Folding Board",
+      "url": "https://www.amazon.com/dp/B0DQLQCDX2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Lawrence Frames Classic Bead 5x7 Picture Frame, Gold",
+      "url": "https://www.amazon.com/dp/B07XKWDZPY?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "zara-home-kitchen",
+  "title": "Zara Home Vibes, Amazon Prices",
+  "image": "/boards/zara-home-kitchen.png",
+  "items": [
+    {
+      "name": "Artistic Chef's Kitchen End Grain Cutting Board, Walnut/Ebony/Beech, 15.5 x 11.5 x 1.1 inches",
+      "url": "https://www.amazon.com/dp/B0CDF4K5TK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Rachael Ray Ceramic EVOO Bottle, Dark Gray, 24 oz",
+      "url": "https://www.amazon.com/dp/B09DJGKPV5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Solino Home 100% Linen Dinner Napkins, Natural & White, 20x20 inches, Set of 4",
+      "url": "https://www.amazon.com/dp/B097PVXJHN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SPESHSTONES Black Marble Salt Cellar Set of 2 with Lids and Spoons, 5.2 oz",
+      "url": "https://www.amazon.com/dp/B0DHV5G8P4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "IWAS Upcycled Short Amber Rustic Grooved Glasses, 8.45 oz, Set of 4",
+      "url": "https://www.amazon.com/dp/B0FNMWD7RT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "GREENTH PRO Bamboo Sisal Dish Brush 2-Pack with Ceramic Holder",
+      "url": "https://www.amazon.com/dp/B0B6NJBMSL?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "soho-home-at-home",
+  "title": "Soho Home Vibes, Amazon Prices",
+  "image": "/boards/soho-home-at-home.png",
+  "items": [
+    {
+      "name": "Cyrelwing DarkAmber Ribbed Coupe Glasses, Set of 6, 9 oz",
+      "url": "https://www.amazon.com/dp/B0DK9GLBWJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Barfly Cocktail Shaker Tin Set, Antique Gold, 18 oz + 28 oz",
+      "url": "https://www.amazon.com/dp/B0D1DM9PCD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MAPRIAL 100% Natural Walnut Drink Coasters, Set of 4 with Holder, 4 inches",
+      "url": "https://www.amazon.com/dp/B095WWBH86?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MIULEE Velvet Throw Pillow Covers, Wine Red, 18x18 inches, Pack of 2",
+      "url": "https://www.amazon.com/dp/B075K78Y5L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NIORSUN Cordless Rechargeable Calacatta Viola Marble Lamp, Linen Shade, 9.84 inches, Set of 2",
+      "url": "https://www.amazon.com/dp/B0H8RK1GQX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Home 8-Inch Round Natural Green Marble Cheese Board",
+      "url": "https://www.amazon.com/dp/B07CCHFZY5?tag=feelingpret0e-20"
+    }
+  ]
+},
   {
     "slug": "cozy-reading-nook",
     "title": "Cozy Reading Nook",
