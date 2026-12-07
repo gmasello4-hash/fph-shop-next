@@ -2,6 +2,37 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
 {
+  "slug": "one-more-chapter",
+  "title": "One More Chapter",
+  "image": "/boards/one-more-chapter.png",
+  "items": [
+    {
+      "name": "Husband Pillow Medium 23-inch Reading Pillow, Chocolate",
+      "url": "https://www.amazon.com/dp/B08NGVQM7T?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brightech Leaf Pharmacy LED Floor Lamp, Antique Brass (Gold)",
+      "url": "https://www.amazon.com/dp/B07498JDX4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bigacogo Chunky Knit Throw, 51x63 inches, Dark Green",
+      "url": "https://www.amazon.com/dp/B0DK58GL86?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kindle Paperwhite Signature Edition 32GB (Newest Model), Graphite",
+      "url": "https://www.amazon.com/dp/B0GHT67RG2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Fintie Folio Case for 7-inch / 6.8-inch Paperwhite and Colorsoft, Vintage Brown",
+      "url": "https://www.amazon.com/dp/B0DG4ZPV11?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ember Mug 3, 14 oz, Sage Green",
+      "url": "https://www.amazon.com/dp/B0HJ95JL6Z?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "west-elm-warm-tones",
   "title": "West Elm Vibes, Amazon Prices",
   "image": "/boards/west-elm-warm-tones.png",

@@ -93,6 +93,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 7,
+  "slug": "one-more-chapter",
+  "title": "07 - One More Chapter (POST)",
+  "feed": "/ready/one-more-chapter-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Snow outside, coffee in hand and absolutely nowhere to be. Create the coziest little corner of your home and settle in for just one more chapter.\n\nOne More Chapter\nShop this board: https://fph-shop-next.vercel.app/b/one-more-chapter\n\n1. Husband Pillow medium reading pillow, chocolate, 23 inches\n2. Brightech Leaf pharmacy floor lamp, antique brass\n3. Bigacogo chunky knit throw, dark green, 51x63 inches\n4. Kindle Paperwhite Signature Edition 32GB, graphite\n5. Fintie folio Kindle case, vintage brown\n6. Ember Mug 3, 14 oz, sage green\n\n#feelingprettyhome #snowedin #readingnook #booklover #cozywinter\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-one-more-chapter",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

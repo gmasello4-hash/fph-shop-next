@@ -4,15 +4,15 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-06 is FPH - TO SCHEDULE after Gina's December 6, 2026, 8:07 PM CT
-Muse scheduling screenshots (card t204ua0). 01-02 remain the Entry Bench
-and Christmas Mantel reels. 03-06 are CB2, Ralph Lauren, Zara Home, and
-Soho Home Vibes. Cozy Reading Nook, Winter Entryway, West Elm Vibes, and
-Pottery Barn Vibes were confirmed scheduled with full captions and shop
-links, so they are off /ready; their /b/ pages stay live. CB2 was attempted
-for Dec 20, 7:00 PM CT but the call timed out, so it stays on /ready until
-confirmed. Coming soon is unchanged (including sunday-reset, the
-laundry/pantry board, which is not the-sunday-reset scheduled Dec 12).
+Queue 01-07 is FPH - TO SCHEDULE after Gina's December 6, 2026, 8:07 PM CT
+Muse scheduling screenshots (card t204ua0), plus One More Chapter, which
+Gina approved at 11:26 PM CT Dec 6. 01-02 remain the Entry Bench and
+Christmas Mantel reels. 03-06 are CB2, Ralph Lauren, Zara Home, and Soho
+Home Vibes. 07 is One More Chapter (Snowed In 01/04, v1). Cozy Reading
+Nook, Winter Entryway, West Elm Vibes, and Pottery Barn Vibes stay off
+/ready; their /b/ pages stay live. CB2 stays on /ready until confirmed.
+Coming soon is unchanged (including sunday-reset, the laundry/pantry
+board, which is not the-sunday-reset scheduled Dec 12).
 """
 from __future__ import annotations
 
@@ -52,6 +52,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/05 - Zara Home Vibes, Amazon Prices.txt")),
     (6, "Soho Home Vibes, Amazon Prices", "soho-home-at-home", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Soho Home Vibes, Amazon Prices.txt")),
+    (7, "One More Chapter", "one-more-chapter", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - One More Chapter.txt")),
 ]
 
 COMING_SOON = [
