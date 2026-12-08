@@ -2,6 +2,45 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
 {
+  "slug": "almost-the-weekend",
+  "title": "Almost the Weekend",
+  "image": "/boards/almost-the-weekend.png",
+  "items": [
+    {
+      "name": "Lattafa Khamrah Eau de Parfum, 3.4 oz / 100 ml",
+      "url": "https://www.amazon.com/dp/B0B92Y18GT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Charlotte Tilbury Matte Revolution Lipstick, Pillow Talk Original",
+      "url": "https://www.amazon.com/dp/B0FGDW5RLH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "PAVOI 14K Gold Plated Chunky Dome Hoop Earrings, Yellow Gold",
+      "url": "https://www.amazon.com/dp/B0C8BHH9JG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "CHI Volume Styler Blowout Brush + Heated Comb, Red",
+      "url": "https://www.amazon.com/dp/B0DWTYQTN4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SWOMOG Women's Silk Satin Pajamas Set, Long Sleeve Button-Down, Wine Red",
+      "url": "https://www.amazon.com/dp/B0813Q4NNN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MATASSE 100% Mulberry Silk Sleep Mask, Champagne",
+      "url": "https://www.amazon.com/dp/B0BHZNZS7K?tag=feelingpret0e-20"
+    },
+    {
+      "name": "This Works Deep Sleep Pillow Spray, 8.4 oz",
+      "url": "https://www.amazon.com/dp/B06XW6844W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Capri Blue Signature Glam Jar Candle, Tinsel & Spice, 19 oz",
+      "url": "https://www.amazon.com/dp/B0C2JKBZQW?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "midweek-mood",
   "title": "Midweek Mood",
   "image": "/boards/midweek-mood.png",

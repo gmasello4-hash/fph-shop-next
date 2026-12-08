@@ -153,6 +153,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 11,
+  "slug": "almost-the-weekend",
+  "title": "11 - Almost the Weekend (POST)",
+  "feed": "/ready/almost-the-weekend-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "A little glam or a little downtime? Thursday is for whatever mood you’re in. The weekend is close enough to celebrate and far enough away to justify an early night.\n\nWhich version of you is showing up tonight?\n\nShop this board: https://fph-shop-next.vercel.app/b/almost-the-weekend\n\n1. Lattafa Khamrah eau de parfum, 100 ml\n2. Charlotte Tilbury Matte Revolution lipstick, Pillow Talk Original\n3. PAVOI 14K gold plated dome hoop earrings, Yellow Gold\n4. CHI Volume Styler blowout brush, Red\n5. SWOMOG silk satin pajamas set, Wine Red\n6. MATASSE mulberry silk sleep mask, Champagne\n7. This Works Deep Sleep pillow spray, 8.4 oz\n8. Capri Blue Signature Glam jar candle, Tinsel & Spice, 19 oz\n\n#feelingprettyhome #thursdaymood #beautyedit #burgundyaesthetic #quietluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-almost-the-weekend",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
