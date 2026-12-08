@@ -2,6 +2,45 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
 {
+  "slug": "a-little-me-time",
+  "title": "A Little Me Time",
+  "image": "/boards/a-little-me-time.png",
+  "items": [
+    {
+      "name": "TAVI Kai Crew Grip Socks, Olive Green, Small",
+      "url": "https://www.amazon.com/dp/B0C9F4C9PK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bala Bangles Wrist & Ankle Weights, Sage, 1 LB (Pair)",
+      "url": "https://www.amazon.com/dp/B0CMR3CK8V?tag=feelingpret0e-20"
+    },
+    {
+      "name": "OLCHEE 2-Piece Square-Neck Sports Bra & Leggings Set, Olive Green, Medium",
+      "url": "https://www.amazon.com/dp/B0F2MGWCXB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Owala FreeSip 24 oz, Lost Signal",
+      "url": "https://www.amazon.com/dp/B0FFTNJVQN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "BIODANCE Bio-Collagen Real Deep Mask, 16-Count",
+      "url": "https://www.amazon.com/dp/B0B879FZBZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "OSEA Undaria Algae Fragrance-Free Body Oil, 5 oz",
+      "url": "https://www.amazon.com/dp/B0H5G1RYKW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bare Botanics Dry Brushing Body Brush, 4-inch Palm",
+      "url": "https://www.amazon.com/dp/B0CJBRW66R?tag=feelingpret0e-20"
+    },
+    {
+      "name": "TowelSelections Women's Waffle Kimono Spa Robe, Ivory, Small-Medium",
+      "url": "https://www.amazon.com/dp/B00EQ83UGI?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-monday-reset",
   "title": "The Monday Reset",
   "image": "/boards/the-monday-reset.png",

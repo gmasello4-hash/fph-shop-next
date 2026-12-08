@@ -123,6 +123,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 9,
+  "slug": "a-little-me-time",
+  "title": "09 - A Little Me Time (POST)",
+  "feed": "/ready/a-little-me-time-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "A little movement, a little skincare and a whole lot of romanticizing the everyday. Taking care of yourself never goes out of style.\n\nToday’s mood: wellness, but make it pretty.\n\nShop this board: https://fph-shop-next.vercel.app/b/a-little-me-time\n\n1. TAVI Kai crew grip socks, Olive Green, Small\n2. Bala Bangles wrist & ankle weights, Sage, 1 lb (pair)\n3. OLCHEE 2-piece square-neck sports bra & leggings set, Olive Green, Medium\n4. Owala FreeSip 24 oz, Lost Signal\n5. BIODANCE Bio-Collagen Real Deep Mask, 16-count\n6. OSEA Undaria Algae fragrance-free body oil, 5 oz\n7. Bare Botanics dry brushing body brush, 4-inch palm\n8. TowelSelections women's waffle kimono spa robe, Ivory, Small-Medium\n\n#feelingprettyhome #selfcareedit #wellnessaesthetic #pilatesgirl #everydayluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-a-little-me-time",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
