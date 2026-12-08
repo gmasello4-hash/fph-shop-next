@@ -2,6 +2,45 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
 {
+  "slug": "midweek-mood",
+  "title": "Midweek Mood",
+  "image": "/boards/midweek-mood.png",
+  "items": [
+    {
+      "name": "Magnolia Table: A Collection of Recipes for Gathering, Vol. 1, Hardcover",
+      "url": "https://www.amazon.com/dp/006282015X?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ease,me Unisex Long Adjustable Bib Apron, Brown",
+      "url": "https://www.amazon.com/dp/B07BYT9Z33?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gudamaye 12-inch Black Walnut Utensils, 6 pcs",
+      "url": "https://www.amazon.com/dp/B0C2386GF2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "GBhome 8.75\" 38 oz Stoneware Pasta Bowls, Set of 4, Cappuccino",
+      "url": "https://www.amazon.com/dp/B0CYSKC156?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Kindle Paperwhite 16GB (Newest), Graphite, Without Lockscreen Ads",
+      "url": "https://www.amazon.com/dp/B0H961CQ8T?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bunnikins & Clover Waffle Knit Throw, 50x60 in, Caramel",
+      "url": "https://www.amazon.com/dp/B0G1MPW6ZZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "hooga Amber Rechargeable Clip-On Book Light, 1600K (currently unavailable)",
+      "url": "https://www.amazon.com/dp/B07Q87WJ7M?tag=feelingpret0e-20"
+    },
+    {
+      "name": "XINRRY 24 oz Extra-Large Vintage Brown Ceramic Mug",
+      "url": "https://www.amazon.com/dp/B0F42JZ6XH?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "a-little-me-time",
   "title": "A Little Me Time",
   "image": "/boards/a-little-me-time.png",

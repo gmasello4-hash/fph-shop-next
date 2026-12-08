@@ -59,6 +59,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/08 - The Monday Reset.txt")),
     (9, "A Little Me Time", "a-little-me-time", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/09 - A Little Me Time.txt")),
+    (10, "Midweek Mood", "midweek-mood", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/10 - Midweek Mood.txt")),
 ]
 
 COMING_SOON = [

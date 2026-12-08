@@ -138,6 +138,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 10,
+  "slug": "midweek-mood",
+  "title": "10 - Midweek Mood (POST)",
+  "feed": "/ready/midweek-mood-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Somewhere between the beginning of the week and the weekend, there’s Wednesday. Make something delicious, curl up with a good book and enjoy the little moments.\n\nSimple things. Elevated everyday living. 🤎\n\nShop this board: https://fph-shop-next.vercel.app/b/midweek-mood\n\n1. Magnolia Table cookbook, Vol. 1, hardcover\n2. Ease,me long bib apron, Brown\n3. Gudamaye 12-inch black walnut utensils, 6 pcs\n4. GBhome stoneware pasta bowls, set of 4, Cappuccino\n5. Kindle Paperwhite 16GB, Graphite\n6. Bunnikins & Clover waffle knit throw, Caramel\n7. hooga amber rechargeable clip-on book light\n8. XINRRY 24 oz vintage brown ceramic mug\n\n#feelingprettyhome #midweekmood #cozyhome #slowliving #moodyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-midweek-mood",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
