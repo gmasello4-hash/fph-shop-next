@@ -4,9 +4,10 @@
 This is the source of truth for /ready now. Do not run scripts/build-ready.py;
 that older script listed every shop board and padded fake stories.
 
-Queue 01-07 is FPH - TO SCHEDULE after Gina's December 6, 2026, 8:07 PM CT
+Queue 01-08 is FPH - TO SCHEDULE after Gina's December 6, 2026, 8:07 PM CT
 Muse scheduling screenshots (card t204ua0), plus One More Chapter, which
-Gina approved at 11:26 PM CT Dec 6. 01-02 remain the Entry Bench and
+Gina approved at 11:26 PM CT Dec 6, plus The Monday Reset (Intake 193, v7),
+which Gina approved with "V7 approved" at 5:28 AM CT Dec 8. 01-02 remain the Entry Bench and
 Christmas Mantel reels. 03-06 are CB2, Ralph Lauren, Zara Home, and Soho
 Home Vibes. 07 is One More Chapter (Snowed In 01/04, v1). Cozy Reading
 Nook, Winter Entryway, West Elm Vibes, and Pottery Barn Vibes stay off
@@ -54,6 +55,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/06 - Soho Home Vibes, Amazon Prices.txt")),
     (7, "One More Chapter", "one-more-chapter", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/07 - One More Chapter.txt")),
+    (8, "The Monday Reset", "the-monday-reset", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/08 - The Monday Reset.txt")),
 ]
 
 COMING_SOON = [

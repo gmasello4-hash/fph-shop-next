@@ -108,6 +108,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 8,
+  "slug": "the-monday-reset",
+  "title": "08 - The Monday Reset (POST)",
+  "feed": "/ready/the-monday-reset-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Mondays don’t have to feel overwhelming. A fresh planner, good coffee and a little something to look forward to at the end of the day. Productivity meets peace. 🤎\n\nWhich Monday mood are you?\n\nShop this board: https://fph-shop-next.vercel.app/b/the-monday-reset\n\n1. SUNEE 2027 planner, Brown\n2. DOWAN 17 oz corrugated ceramic mug, Brown, set of 6\n3. Vandel puffy laptop sleeve, Latte\n4. O'Bright Ember rechargeable table lamp, Antique Brass\n5. Hemlock Park Sandalwood crackling wood-wick candle, 8 oz\n6. Dr Teal's Epsom Salt Soaking Solution, Milk & Honey, 3 lb\n7. Chantomoo women's fuzzy memory-foam slide slippers, Dark Brown\n8. Gossip Fox The Gratitude Journal, Beige\n\n#feelingprettyhome #mondayreset #moodyaesthetic #quietluxury #cozyliving\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-monday-reset",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

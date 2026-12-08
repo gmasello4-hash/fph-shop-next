@@ -2,6 +2,45 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[]};
 export const boards:Board[]=[
 {
+  "slug": "the-monday-reset",
+  "title": "The Monday Reset",
+  "image": "/boards/the-monday-reset.png",
+  "items": [
+    {
+      "name": "SUNEE 2027 Planner, Brown",
+      "url": "https://www.amazon.com/dp/B0H126H7VH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "DOWAN 17 oz Corrugated Ceramic Mug, Brown, Set of 6",
+      "url": "https://www.amazon.com/dp/B07XP9KQYW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Vandel Puffy Laptop Sleeve, Latte",
+      "url": "https://www.amazon.com/dp/B0BL1ZMWD5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "O'Bright Ember Rechargeable Table Lamp, Antique Brass",
+      "url": "https://www.amazon.com/dp/B0FMT87ZJS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Hemlock Park Sandalwood Crackling Wood-Wick Candle, 8 oz",
+      "url": "https://www.amazon.com/dp/B08HHQB7Z6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Dr Teal's Epsom Salt Soaking Solution, Soften & Nourish with Milk & Honey, 3 lb",
+      "url": "https://www.amazon.com/dp/B00C193J7O?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Chantomoo Women's Fuzzy Memory-Foam Slide Slippers, Dark Brown",
+      "url": "https://www.amazon.com/dp/B0BQC4DP5F?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gossip Fox The Gratitude Journal, Beige",
+      "url": "https://www.amazon.com/dp/B0B4BC97JT?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "one-more-chapter",
   "title": "One More Chapter",
   "image": "/boards/one-more-chapter.png",
