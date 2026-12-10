@@ -18,7 +18,7 @@ export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,n
     {notice?<p className="rd-flag">{notice}</p>:null}
     <div className="rd-imgs">
       {reel?<figure><video src={reel} poster={poster||undefined} controls playsInline preload="metadata" width={1080} height={1920}/>{poster?<figcaption className="rd-sublabel">Reel</figcaption>:null}<a className="rd-dl" href={reel} download>Download video</a></figure>:null}
-      {feed?<figure><img src={feed} alt={`${title} ${isReel?"cover":"post"}`} width={1080} height={isReel?1920:1080} loading="lazy"/>{postCaption?<figcaption className="rd-sublabel">Static board (post)</figcaption>:null}<a className="rd-dl" href={feed} download>{isReel&&!postCaption?"Save cover image":"Save post image"}</a></figure>:<p className="rd-need">{isReel?"Cover image needed":"Post image needed"}</p>}
+      {feed?<figure><img src={feed} alt={`${title} ${isReel&&!postCaption?"cover":"post"}`} width={1080} height={isReel&&!postCaption?1920:1080} loading="lazy"/>{postCaption?<figcaption className="rd-sublabel">Static board (post)</figcaption>:null}<a className="rd-dl" href={feed} download>{isReel&&!postCaption?"Save cover image":"Save post image"}</a></figure>:<p className="rd-need">{isReel?"Cover image needed":"Post image needed"}</p>}
       {story?<figure><img src={story} alt={`${title} story`} width={1080} height={1920} loading="lazy"/><a className="rd-dl" href={story} download>Save story image</a></figure>:null}
     </div>
     {caption?<><p className="rd-sublabel">{postCaption?"Reel caption":"Caption"}</p><pre className="rd-cap">{caption}</pre><Btn text={caption} label="Copy caption"/></>:<p className="rd-need">Caption needed</p>}
