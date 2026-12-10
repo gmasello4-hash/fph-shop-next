@@ -381,12 +381,25 @@ def main() -> int:
             "scheduled": True,
         })
 
+    # --- Almost the Weekend (#11): approved 12s reel added to the existing static post card (Dec 10, 2026) ---
+    REEL_CAPTION_ATW = Path("/workspace/gina-plans/pins/FPH-Boards/almost-the-weekend-reel-12s/caption.txt")
+    for r in rows:
+        if r["slug"] == "almost-the-weekend" and r.get("n") == 11:
+            post_caption = r["caption"]
+            r["title"] = "11 - Almost the Weekend (POST + REEL)"
+            r["reel"] = "/ready/almost-the-weekend-reel.mp4"
+            r["kind"] = "reel"
+            r["caption"] = REEL_CAPTION_ATW.read_text(encoding="utf-8")
+            r["poster"] = "/ready/almost-the-weekend-cover.png"
+            r["postCaption"] = post_caption
+            r["formats"] = ["REEL", "POST"]
+
     # Type + write
     type_src = (
         "export type ReadyCard={"
         "slug:string;title:string;feed:string|null;story:string|null;"
         "caption:string|null;postedKey?:string;group?:string;"
-        "notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null};\n"
+        "notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null};\n"
     )
     # drop Nones that we want as null in JSON; keep fields
     (ROOT / "data" / "ready.ts").write_text(

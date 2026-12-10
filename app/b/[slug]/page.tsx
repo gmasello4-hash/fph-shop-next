@@ -22,6 +22,9 @@ export default async function BoardPage({ params }: Props) {
     <>
       <a className="back" href="/">← All boards</a>
       <h1 style={{ textAlign: "center" }}>{b.title}</h1>
+      {b.reel ? (
+        <video className="board board-reel" src={b.reel} poster={b.reelPoster} controls muted playsInline preload="metadata" width={1080} height={1920} />
+      ) : null}
       <img className="board" src={b.image} alt={b.title} width={1000} height={1500} />
       {b.items.length === 1 ? (
         <div className="single">

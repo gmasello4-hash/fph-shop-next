@@ -1,5 +1,5 @@
 export type Item={name:string;url:string};
-export type Board={slug:string;title:string;image:string;items:Item[]};
+export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
   "slug": "almost-the-weekend",
@@ -38,7 +38,9 @@ export const boards:Board[]=[
       "name": "Capri Blue Signature Glam Jar Candle, Tinsel & Spice, 19 oz",
       "url": "https://www.amazon.com/dp/B0C2JKBZQW?tag=feelingpret0e-20"
     }
-  ]
+  ],
+  "reel": "/ready/almost-the-weekend-reel.mp4",
+  "reelPoster": "/ready/almost-the-weekend-cover.png"
 },
 {
   "slug": "midweek-mood",
