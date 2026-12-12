@@ -97,8 +97,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0DQF1S914?tag=feelingpret0e-20"
     },
     {
-      "name": "KAYALI Vanilla | 28 Eau de Parfum, 1.7 oz / 50 ml",
-      "url": "https://www.amazon.com/dp/B0C7WMGD5V?tag=feelingpret0e-20"
+      "name": "Lattafa Asad Bourbon Eau de Parfum, 3.4 oz / 100 ml",
+      "url": "https://www.amazon.com/dp/B0DQJBMZVW?tag=feelingpret0e-20"
     },
     {
       "name": "MAANGE 13 pc Makeup Brush Set with Case, Brown",
@@ -117,12 +117,12 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B00ICU2UZS?tag=feelingpret0e-20"
     },
     {
-      "name": "Gwabee Satin Heatless Curling Rod Set, 70 in, Brown, 9 pcs",
-      "url": "https://www.amazon.com/dp/B0DHSCXN6S?tag=feelingpret0e-20"
+      "name": "Kitsch Satin XL Jumbo Heatless Curling Set, Chocolate",
+      "url": "https://www.amazon.com/dp/B0CF76VGD5?tag=feelingpret0e-20"
     },
     {
-      "name": "Antique Arched Vanity Mirror, Resin Frame, Small 9.5 x 11.6 in, Vintage Gold",
-      "url": "https://www.amazon.com/dp/B0FG2TT6J9?tag=feelingpret0e-20"
+      "name": "Small Antique Gold Arched Table Mirror, Baroque Style, 11.8 x 9.6 in",
+      "url": "https://www.amazon.com/dp/B0FM4BJ6R9?tag=feelingpret0e-20"
     }
   ]
 },
