@@ -2,6 +2,41 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "mcgee-and-co-vibes",
+  "title": "McGee & Co. Vibes, Amazon Prices",
+  "image": "/boards/mcgee-and-co-vibes.png",
+  "items": [
+    {
+      "name": "Countryside Landscape Vintage Gold Framed Wall Art, 16x24",
+      "url": "https://www.amazon.com/dp/B0GWQFWRHX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kryoza Rechargeable Motion Sensor Picture Light, Brass, 24 in",
+      "url": "https://www.amazon.com/dp/B0GVX7QFWG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "LB2 Brown Ceramic Large Vase, 11.8 in",
+      "url": "https://www.amazon.com/dp/B0G1T14XB4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kate and Laurel Lissi Scalloped Walnut Rectangle Tray, 16x12",
+      "url": "https://www.amazon.com/dp/B0D152J7R2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Hipiwe Rattan Basket With Lid, Rectangular",
+      "url": "https://www.amazon.com/dp/B0DGG65413?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Fairlee 26 in Antique Brass Candlestick Table Lamp",
+      "url": "https://www.amazon.com/dp/B00619TRHG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Modway Soma 62 in Narrow Rattan Console Table in Walnut",
+      "url": "https://www.amazon.com/dp/B0G1N5QGL1?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "dressed-to-prowl",
   "title": "Dressed to Prowl",
   "image": "/boards/dressed-to-prowl.png",

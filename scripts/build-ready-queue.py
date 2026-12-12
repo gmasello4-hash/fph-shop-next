@@ -79,6 +79,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/18 - The Latte Girl Wishlist.txt")),
     (19, "Dressed to Prowl", "dressed-to-prowl", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/19 - Dressed to Prowl.txt")),
+    (20, "McGee & Co. Vibes, Amazon Prices", "mcgee-and-co-vibes", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/20 - McGee & Co. Vibes, Amazon Prices.txt")),
 ]
 
 COMING_SOON = [
