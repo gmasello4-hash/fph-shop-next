@@ -2,6 +2,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "dressed-to-prowl",
+  "title": "Dressed to Prowl",
+  "image": "/boards/dressed-to-prowl.png",
+  "items": [
+    {
+      "name": "Trendy Queen Oversized Cable Knit Sweater, Chocolate Brown",
+      "url": "https://www.amazon.com/dp/B0H5W7N488?tag=feelingpret0e-20"
+    },
+    {
+      "name": "CHARTOU High-Waisted Leopard Print Pleated Midi Skirt",
+      "url": "https://www.amazon.com/dp/B087T4YDS8?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bagkeak Slouchy Faux-Suede Hobo Bag, Coffee",
+      "url": "https://www.amazon.com/dp/B0DF7JKVKB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gothictor Leopard Mary Jane Flats",
+      "url": "https://www.amazon.com/dp/B0FSDBC522?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SOJOS Oval Sunglasses SJ2286, Amber Tortoise/Brown",
+      "url": "https://www.amazon.com/dp/B0CC29P75L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amicon Gold-Plated Sculptural Drop Earrings",
+      "url": "https://www.amazon.com/dp/B0CGV9ZNLX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Anne Klein Gold-Tone Rectangle Watch, Brown Leather Strap",
+      "url": "https://www.amazon.com/dp/B01ICUFC7U?tag=feelingpret0e-20"
+    },
+    {
+      "name": "GERINLY Leopard Silk-Feel Scarf",
+      "url": "https://www.amazon.com/dp/B07JHCLNDZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Verdusa Leopard Skinny Belt, Gold Buckle",
+      "url": "https://www.amazon.com/dp/B0DLW8N9DG?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "anthropologie-but-moody",
   "title": "Anthropologie But Moody",
   "image": "/boards/anthropologie-but-moody.png",

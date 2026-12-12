@@ -279,6 +279,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 19,
+  "slug": "dressed-to-prowl",
+  "title": "19 - Dressed to Prowl (POST)",
+  "feed": "/ready/dressed-to-prowl-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Chocolate suede, gold jewelry, oversized sunglasses and a touch of leopard. The perfect combination of classic, confident and just a little dramatic. Consider leopard your new favorite neutral.\n\nThe Leopard Diaries | 03/04\nFollow for the final chapter.\n\nShop this board: https://fph-shop-next.vercel.app/b/dressed-to-prowl\n\n1. Trendy Queen oversized cable knit sweater, chocolate brown\n2. CHARTOU high-waisted leopard print pleated midi skirt\n3. Bagkeak slouchy faux-suede hobo bag, Coffee\n4. Gothictor leopard Mary Jane flats\n5. SOJOS oval sunglasses SJ2286, Amber Tortoise/Brown\n6. Amicon gold-plated sculptural drop earrings\n7. Anne Klein gold-tone rectangle watch, brown leather strap\n8. GERINLY leopard silk-feel scarf\n9. Verdusa leopard skinny belt, gold buckle\n\n#feelingprettyhome #theleoparddiaries #leopardfashion #chocolatebrownoutfit #expensivelooking\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-dressed-to-prowl",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

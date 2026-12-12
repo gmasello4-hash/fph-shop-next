@@ -77,6 +77,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/17 - Teen Boy - The Desk-to-Gym Edit.txt")),
     (18, "The Latte Girl Wishlist", "latte-girl-wishlist", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/18 - The Latte Girl Wishlist.txt")),
+    (19, "Dressed to Prowl", "dressed-to-prowl", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/19 - Dressed to Prowl.txt")),
 ]
 
 COMING_SOON = [
