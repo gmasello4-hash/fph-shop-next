@@ -210,8 +210,8 @@ export const boards:Board[]=[
   "image": "/boards/dressed-to-prowl.png",
   "items": [
     {
-      "name": "Trendy Queen Oversized Cable Knit Sweater, Chocolate Brown",
-      "url": "https://www.amazon.com/dp/B0H5W7N488?tag=feelingpret0e-20"
+      "name": "Amazon Essentials Women's Long Sleeve Cable Knit Crewneck Sweater, Ribbed, Chocolate",
+      "url": "https://www.amazon.com/dp/B0BG7KDQZL?tag=feelingpret0e-20"
     },
     {
       "name": "CHARTOU High-Waisted Leopard Print Pleated Midi Skirt",
@@ -230,8 +230,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0CC29P75L?tag=feelingpret0e-20"
     },
     {
-      "name": "Amicon Gold-Plated Sculptural Drop Earrings",
-      "url": "https://www.amazon.com/dp/B0CGV9ZNLX?tag=feelingpret0e-20"
+      "name": "Amazon Collection 18K Yellow Gold Over Sterling Silver Bar Drop Earrings",
+      "url": "https://www.amazon.com/dp/B09FYNMGJ4?tag=feelingpret0e-20"
     },
     {
       "name": "Anne Klein Gold-Tone Rectangle Watch, Brown Leather Strap",
