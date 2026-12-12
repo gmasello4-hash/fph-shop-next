@@ -301,7 +301,7 @@ export const ready:ReadyCard[]=[
   "story": null,
   "reel": null,
   "kind": "post",
-  "caption": "Start with a landscape print and give it its own little brass light. Add a clay vase and a wood tray for keys, then hide the everyday stuff in a lidded basket. That’s the whole formula.\n\nShop this board: https://fph-shop-next.vercel.app/b/mcgee-and-co-vibes\n\n1. Countryside landscape vintage gold framed wall art, 16x24\n2. Kryoza rechargeable motion sensor picture light, brass, 24 in\n3. LB2 brown ceramic large vase, 11.8 in\n4. Kate and Laurel Lissi scalloped walnut rectangle tray, 16x12\n5. Hipiwe rattan basket with lid\n6. Fairlee 26 in antique brass candlestick table lamp\n7. Modway Soma 62 in narrow rattan console table in walnut\n\n#feelingprettyhome #mcgeeandcoinspired #entrywaydecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "caption": "Start with a landscape print and give it its own little brass light. Add a clay vase and a wood tray for keys, then hide the everyday stuff in a lidded basket. That’s the whole formula.\n\nShop this board: https://fph-shop-next.vercel.app/b/mcgee-and-co-vibes\n\n1. Countryside landscape vintage gold framed wall art, 16x24\n2. Kryoza rechargeable motion sensor picture light, brass, 24 in\n3. LB2 brown ceramic large vase, 11.8 in\n4. Kate and Laurel Lissi scalloped walnut rectangle tray, 16x12\n5. Hipiwe rattan basket with lid\n6. Fairlee 26 in antique brass candlestick table lamp\n7. Modway Soma 62 in narrow rattan console table in walnut\n\n#feelingprettyhome #mcgeeandcoinspired #consoledecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-mcgee-and-co-vibes",
   "group": "Still to post",
   "when": null,
