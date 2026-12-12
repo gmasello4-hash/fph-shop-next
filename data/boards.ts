@@ -136,8 +136,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0FGY3NQ8Z?tag=feelingpret0e-20"
     },
     {
-      "name": "Jellycat Amuseables Coffee Cup, 5.5 in",
-      "url": "https://www.amazon.com/dp/B0D4C9VFXX?tag=feelingpret0e-20"
+      "name": "GUND Philbin Classic Teddy Bear, Chocolate Brown, 12 in",
+      "url": "https://www.amazon.com/dp/B003S7EYZY?tag=feelingpret0e-20"
     },
     {
       "name": "FEHNFBJ Genuine Leather Croc-Embossed iPhone Case, Dark Chocolate",
@@ -152,12 +152,12 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0DG3V1K61?tag=feelingpret0e-20"
     },
     {
-      "name": "HydroJug Traveler 32 oz with Handle, Brown Leopard",
-      "url": "https://www.amazon.com/dp/B0H139RH5T?tag=feelingpret0e-20"
+      "name": "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz, Mahogany Gloss",
+      "url": "https://www.amazon.com/dp/B0FPYS58H7?tag=feelingpret0e-20"
     },
     {
-      "name": "BAGSMART Puffy RFID Card Holder Wristlet Wallet, Chocolate",
-      "url": "https://www.amazon.com/dp/B0H8BLGP19?tag=feelingpret0e-20"
+      "name": "Coach Essential Card Case, Maple",
+      "url": "https://www.amazon.com/dp/B0CTVZ7XHN?tag=feelingpret0e-20"
     },
     {
       "name": "Leopard Travel Jewelry Box, Square Zip Case",
