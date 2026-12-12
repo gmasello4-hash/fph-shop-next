@@ -219,6 +219,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 18,
+  "slug": "latte-girl-wishlist",
+  "title": "18 - The Latte Girl Wishlist (POST)",
+  "feed": "/ready/latte-girl-wishlist-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "A little leopard, a lot of chocolate brown and just the right amount of gold. From playful little finds to everyday luxuries, this wishlist is giving expensive taste with a side of espresso.\n\nShop this board: https://fph-shop-next.vercel.app/b/latte-girl-wishlist\n\n1. Hana Mia acetate claw clip, Mocha\n2. Jellycat Amuseables Cinnamon Bun\n3. ONEWISH glass mushroom lamp, amber tortoiseshell\n4. PAVOI 14K gold plated chunky open twist ring\n5. Crocodile glossy phone case, dark chocolate, iPhone 16 Pro\n6. YSL Libre eau de parfum, 3.0 oz\n7. L'OCCITANE 25% shea butter hand balm, 5.3 oz\n8. Juicy Couture leopard faux fur cosmetic bag\n9. Peugeot 14K gold plated tank watch, brown leather\n10. Bone china cup & saucer, leopard\n11. LANEIGE S'more Kisses set\n12. Hatch Restore 3, Putty\n\n#feelingprettyhome #lattegirl #chocolatebrown #leopardprint #giftguide2026\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-latte-girl-wishlist",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",

@@ -2,6 +2,61 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "latte-girl-wishlist",
+  "title": "The Latte Girl Wishlist",
+  "image": "/boards/latte-girl-wishlist.png",
+  "items": [
+    {
+      "name": "Hana Mia 4-inch Acetate Claw Clip, Mocha",
+      "url": "https://www.amazon.com/dp/B0BKPC69J6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Jellycat Amuseables Cinnamon Bun",
+      "url": "https://www.amazon.com/dp/B0F63R73K2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ONEWISH Glass Mushroom Lamp, Amber Tortoiseshell",
+      "url": "https://www.amazon.com/dp/B0BV6YJQ6D?tag=feelingpret0e-20"
+    },
+    {
+      "name": "PAVOI 14K Gold Plated Chunky Open Twist Ring",
+      "url": "https://www.amazon.com/dp/B0CQMLNX5Q?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Crocodile Glossy Phone Case, Dark Chocolate, iPhone 16 Pro",
+      "url": "https://www.amazon.com/dp/B0HPGBCD21?tag=feelingpret0e-20"
+    },
+    {
+      "name": "YSL Libre Eau de Parfum, 3.0 oz",
+      "url": "https://www.amazon.com/dp/B098JCM9Q7?tag=feelingpret0e-20"
+    },
+    {
+      "name": "L'OCCITANE 25% Shea Butter Hand Balm, 5.3 oz",
+      "url": "https://www.amazon.com/dp/B0G3XTWCCY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Juicy Couture Leopard Faux Fur Cosmetic Bag",
+      "url": "https://www.amazon.com/dp/B0D5ZJF1RM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Peugeot 14K Gold Plated Tank Watch, Brown Leather",
+      "url": "https://www.amazon.com/dp/B01A76QZF0?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bone China Cup & Saucer, 6.8 oz, Leopard",
+      "url": "https://www.amazon.com/dp/B01CQ90WEG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "LANEIGE S'more Kisses Set",
+      "url": "https://www.amazon.com/dp/B0DVH22M8S?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Hatch Restore 3, Putty",
+      "url": "https://www.amazon.com/dp/B0DLLSCVZW?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "for-him-the-good-stuff",
   "title": "For Him: The Good Stuff",
   "image": "/boards/for-him-the-good-stuff.png",
