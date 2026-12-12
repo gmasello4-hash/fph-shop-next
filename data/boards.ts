@@ -2,6 +2,37 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-long-soak",
+  "title": "The Long Soak",
+  "image": "/boards/the-long-soak.png",
+  "items": [
+    {
+      "name": "Fun Memories Teak Bathtub Tray, Dark Walnut, Expandable 28-40 in",
+      "url": "https://www.amazon.com/dp/B0D3DBM4X4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "L'OCCITANE Almond Shower Oil, 16.9 oz / 500 ml Refill",
+      "url": "https://www.amazon.com/dp/B0GMNZ4YF3?tag=feelingpret0e-20"
+    },
+    {
+      "name": "LA JOLIE MUSE Santal Himalayen Candle, 19 oz",
+      "url": "https://www.amazon.com/dp/B075F394ZS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cotton Paradise 100% Turkish Cotton 6-Piece Towel Set, Chocolate Brown",
+      "url": "https://www.amazon.com/dp/B07QC4CTLF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "OSEA Undaria Body Bestsellers Set (Undaria Algae Body Oil 5 oz + Body Lotion 5 oz)",
+      "url": "https://www.amazon.com/dp/B0DG4DD6WT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "KOSMU Luxury Organic Japanese Cotton Waffle Bathrobe (Kimono), Dark Cocoa",
+      "url": "https://www.amazon.com/dp/B0DMNWWSQK?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "friday-clocked-out",
   "title": "Friday, Clocked Out",
   "image": "/boards/friday-clocked-out.png",

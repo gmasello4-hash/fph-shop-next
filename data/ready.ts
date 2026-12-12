@@ -189,6 +189,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 13,
+  "slug": "the-long-soak",
+  "title": "13 - The Long Soak (POST)",
+  "feed": "/ready/the-long-soak-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Dim the lights, run the bath and forget about the outside world for a little while. A few beautiful essentials to turn an ordinary evening into your own private spa.\n\nShop this board: https://fph-shop-next.vercel.app/b/the-long-soak\n\n1. Fun Memories teak bathtub tray, Dark Walnut\n2. L'OCCITANE almond shower oil, 16.9 oz refill\n3. LA JOLIE MUSE Santal Himalayen candle, 19 oz\n4. Cotton Paradise Turkish cotton 6-piece towel set, Chocolate Brown\n5. OSEA Undaria body bestsellers set (body oil + body lotion)\n6. KOSMU organic cotton waffle bathrobe, Dark Cocoa\n\n#feelingprettyhome #snowedin #bathritual #homespa #winterselfcare\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-long-soak",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
