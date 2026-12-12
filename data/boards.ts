@@ -7,36 +7,36 @@ export const boards:Board[]=[
   "image": "/boards/the-collected-home.png",
   "items": [
     {
-      "name": "Gold Framed Vintage Dark Floral Book Still Life, 12x16",
-      "url": "https://www.amazon.com/dp/B0G25BDKHG?tag=feelingpret0e-20"
+      "name": "Trademark Fine Art 'Pear' Canvas Art, 24x18",
+      "url": "https://www.amazon.com/dp/B0DPJKDXWR?tag=feelingpret0e-20"
     },
     {
-      "name": "Handicrafts Home Chevron Bone Inlay Picture Frame, Brown White, 8x10",
-      "url": "https://www.amazon.com/dp/B07JDBYQ2C?tag=feelingpret0e-20"
+      "name": "Malden International Designs Burl Wood Walnut Picture Frame, 8x10",
+      "url": "https://www.amazon.com/dp/B0036Q2VY8?tag=feelingpret0e-20"
     },
     {
-      "name": "Mud Pie Large Tortoise Glass Vase, Brown Round Bud Vase, 6.75 x 5 in",
-      "url": "https://www.amazon.com/dp/B0DRYZFCC1?tag=feelingpret0e-20"
+      "name": "Bloomingville Modern Round Tinted Glass Vase, Amber",
+      "url": "https://www.amazon.com/dp/B0C71KJFGJ?tag=feelingpret0e-20"
     },
     {
-      "name": "Boho Rattan Table Lamp, 10.6 in, Woven Scalloped Shade, Walnut Wood-Color Base",
-      "url": "https://www.amazon.com/dp/B0GS4C9K2Q?tag=feelingpret0e-20"
+      "name": "Safavieh Eveline Boho 15 in Rattan Table Lamp, Natural",
+      "url": "https://www.amazon.com/dp/B0DGHLGDKV?tag=feelingpret0e-20"
     },
     {
-      "name": "Handmade Walnut-Colored Keepsake Storage Box with Lid, 25 x 18 cm",
-      "url": "https://www.amazon.com/dp/B0D35STM5X?tag=feelingpret0e-20"
+      "name": "Creative Co-Op Long Brass and Glass Display Box, Scalloped Edges",
+      "url": "https://www.amazon.com/dp/B0BV422C44?tag=feelingpret0e-20"
     },
     {
-      "name": "muso wood Walnut Serving Tray, Solid Wood, 11.8 x 5 in",
-      "url": "https://www.amazon.com/dp/B09YPTKB33?tag=feelingpret0e-20"
+      "name": "Creative Co-Op Scalloped Mango Wood Tray, Natural",
+      "url": "https://www.amazon.com/dp/B0DC7125PQ?tag=feelingpret0e-20"
     },
     {
-      "name": "Decorative Handheld Magnifying Glass, Brass Handle, Antique Finish, 2.75 in Lens",
-      "url": "https://www.amazon.com/dp/B00U2DYRRM?tag=feelingpret0e-20"
+      "name": "Creative Co-Op Vintage Brass and Bone Magnifying Glass on Stand",
+      "url": "https://www.amazon.com/dp/B0BV45GNDT?tag=feelingpret0e-20"
     },
     {
-      "name": "ZEERSHEE Glass Cloche Dome with Wooden Base, Set of 2",
-      "url": "https://www.amazon.com/dp/B0D8KMVM1J?tag=feelingpret0e-20"
+      "name": "Abbott Collection Small Classic Shaped Glass Cloche",
+      "url": "https://www.amazon.com/dp/B00AAY7P54?tag=feelingpret0e-20"
     }
   ]
 },
