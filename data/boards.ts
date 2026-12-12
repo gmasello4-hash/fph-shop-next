@@ -19,8 +19,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0C71KJFGJ?tag=feelingpret0e-20"
     },
     {
-      "name": "Safavieh Eveline Boho 15 in Rattan Table Lamp, Natural",
-      "url": "https://www.amazon.com/dp/B0DGHLGDKV?tag=feelingpret0e-20"
+      "name": "Adesso Quinn Table Lantern, Walnut Birch Wood with Natural Linen Shade",
+      "url": "https://www.amazon.com/dp/B00Y3BD50E?tag=feelingpret0e-20"
     },
     {
       "name": "Creative Co-Op Long Brass and Glass Display Box, Scalloped Edges",
