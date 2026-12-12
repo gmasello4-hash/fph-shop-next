@@ -69,6 +69,12 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/13 - The Long Soak.txt")),
     (14, "For Him: The Good Stuff", "for-him-the-good-stuff", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/14 - For Him - The Good Stuff.txt")),
+    (15, "Anthropologie But Moody", "anthropologie-but-moody", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/15 - Anthropologie But Moody.txt")),
+    (16, "College Age: The Campus Upgrade", "college-age-the-campus-upgrade", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/16 - College Age - The Campus Upgrade.txt")),
+    (17, "Teen Boy: The Desk-to-Gym Edit", "teen-boy-the-desk-to-gym-edit", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/17 - Teen Boy - The Desk-to-Gym Edit.txt")),
     (18, "The Latte Girl Wishlist", "latte-girl-wishlist", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/18 - The Latte Girl Wishlist.txt")),
 ]

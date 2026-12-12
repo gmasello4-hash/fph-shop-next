@@ -2,6 +2,99 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "anthropologie-but-moody",
+  "title": "Anthropologie But Moody",
+  "image": "/boards/anthropologie-but-moody.png",
+  "items": [
+    {
+      "name": "Kate and Laurel Myrcelle Antique Ornate Arched Mirror, Gold, 25x33",
+      "url": "https://www.amazon.com/dp/B09QFK8JKS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Framed Canvas Wall Art, Vintage Botanical Herbs, Gold Frame, 16x20",
+      "url": "https://www.amazon.com/dp/B0HGDG89KZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NIKKY HOME Gold Bow Iron Taper Candle Holders, Set of 2",
+      "url": "https://www.amazon.com/dp/B0DSMNLF26?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sweet Water Decor Green Delft Coffee Mug, 14 oz",
+      "url": "https://www.amazon.com/dp/B0FXY1NBYT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Velvet Pillow Covers 18x18 in with 3D Bow, Soft Burgundy, Set of 2",
+      "url": "https://www.amazon.com/dp/B0HH3FX12H?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SoulTimes Hobnail Drinking Glasses, Vintage Green, Set of 8",
+      "url": "https://www.amazon.com/dp/B0CF9CRC7H?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "college-age-the-campus-upgrade",
+  "title": "College Age: The Campus Upgrade",
+  "image": "/boards/college-age-the-campus-upgrade.png",
+  "items": [
+    {
+      "name": "JBL Go 4 Ultra-Portable Waterproof Bluetooth Speaker, Black",
+      "url": "https://www.amazon.com/dp/B0CTNWBT1Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "BAGSMART Laptop Sleeve 15-16 Inch Puffy, Beige",
+      "url": "https://www.amazon.com/dp/B0DHH9SMJ9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "YETI Rambler 20 oz Tumbler with MagSlider Lid, Black",
+      "url": "https://www.amazon.com/dp/B073WJMKHN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Samsonite Freeform Hardside Carry-On Spinner, Black",
+      "url": "https://www.amazon.com/dp/B01M0A3BKH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "BAGGU Medium Nylon Crescent Bag, Black",
+      "url": "https://www.amazon.com/dp/B0DJB9QN25?tag=feelingpret0e-20"
+    },
+    {
+      "name": "FYY Electronic Organizer Travel Tech Pouch, Black",
+      "url": "https://www.amazon.com/dp/B0924H4XB9?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "teen-boy-the-desk-to-gym-edit",
+  "title": "Teen Boy: The Desk-to-Gym Edit",
+  "image": "/boards/teen-boy-the-desk-to-gym-edit.png",
+  "items": [
+    {
+      "name": "Mi Computer Monitor Light Bar with Wireless Remote, Dark Black",
+      "url": "https://www.amazon.com/dp/B0CTZBR5CG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse, Black",
+      "url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Lamicall Cell Phone Stand for Desk, Black",
+      "url": "https://www.amazon.com/dp/B09MCKK9NX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "adidas Defender Duffel Bag, Black",
+      "url": "https://www.amazon.com/dp/B0CYTY31MQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Spalding Street Outdoor Rubber Basketball, Size 7",
+      "url": "https://www.amazon.com/dp/B08QJC5YPX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Nike Everyday Cushioned Training Crew Socks, 6-Pack",
+      "url": "https://www.amazon.com/dp/B00K5CN2EE?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "latte-girl-wishlist",
   "title": "The Latte Girl Wishlist",
   "image": "/boards/latte-girl-wishlist.png",
