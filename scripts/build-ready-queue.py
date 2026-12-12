@@ -81,6 +81,14 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/19 - Dressed to Prowl.txt")),
     (20, "McGee & Co. Vibes, Amazon Prices", "mcgee-and-co-vibes", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/20 - McGee & Co. Vibes, Amazon Prices.txt")),
+    (21, "Wildest Wishes", "wildest-wishes", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/21 - Wildest Wishes.txt")),
+    (22, "Naturally Wild", "naturally-wild", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/22 - Naturally Wild.txt")),
+    (23, "Wild at Home", "wild-at-home", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/23 - Wild at Home.txt")),
+    (24, "The Collected Home", "the-collected-home", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/24 - The Collected Home.txt")),
 ]
 
 COMING_SOON = [

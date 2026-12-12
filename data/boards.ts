@@ -2,6 +2,174 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-collected-home",
+  "title": "The Collected Home",
+  "image": "/boards/the-collected-home.png",
+  "items": [
+    {
+      "name": "Gold Framed Vintage Dark Floral Book Still Life, 12x16",
+      "url": "https://www.amazon.com/dp/B0G25BDKHG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Handicrafts Home Chevron Bone Inlay Picture Frame, Brown White, 8x10",
+      "url": "https://www.amazon.com/dp/B07JDBYQ2C?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mud Pie Large Tortoise Glass Vase, Brown Round Bud Vase, 6.75 x 5 in",
+      "url": "https://www.amazon.com/dp/B0DRYZFCC1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Boho Rattan Table Lamp, 10.6 in, Woven Scalloped Shade, Walnut Wood-Color Base",
+      "url": "https://www.amazon.com/dp/B0GS4C9K2Q?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Handmade Walnut-Colored Keepsake Storage Box with Lid, 25 x 18 cm",
+      "url": "https://www.amazon.com/dp/B0D35STM5X?tag=feelingpret0e-20"
+    },
+    {
+      "name": "muso wood Walnut Serving Tray, Solid Wood, 11.8 x 5 in",
+      "url": "https://www.amazon.com/dp/B09YPTKB33?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Decorative Handheld Magnifying Glass, Brass Handle, Antique Finish, 2.75 in Lens",
+      "url": "https://www.amazon.com/dp/B00U2DYRRM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ZEERSHEE Glass Cloche Dome with Wooden Base, Set of 2",
+      "url": "https://www.amazon.com/dp/B0D8KMVM1J?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "wild-at-home",
+  "title": "Wild at Home",
+  "image": "/boards/wild-at-home.png",
+  "items": [
+    {
+      "name": "Talystia Small Glass Mushroom Table Lamp, Murano-Style, Amber",
+      "url": "https://www.amazon.com/dp/B0GLMKJDTQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SARO LIFESTYLE Guépard Cheetah Faux Fur Pillow, 12x20, Brown",
+      "url": "https://www.amazon.com/dp/B08LDTPXFF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "UGG Coco Throw Blanket 50x70, Brown (Burnt Cedar)",
+      "url": "https://www.amazon.com/dp/B0H3114R67?tag=feelingpret0e-20"
+    },
+    {
+      "name": "YBK Tech Novelty Ceramic Tea Cup 9 oz, Leopard Print",
+      "url": "https://www.amazon.com/dp/B07HF4R9QS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "AELS 4x6 Vintage Scalloped Picture Frame, Dark Walnut",
+      "url": "https://www.amazon.com/dp/B0DWKD1C16?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Natural Marble Tray, Dark Brown, 11.8 x 8 in",
+      "url": "https://www.amazon.com/dp/B0FR3N5TY5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ZICOTO Decorative Storage Boxes, Set of 2, Tortoise Shell",
+      "url": "https://www.amazon.com/dp/B0GX67YBJG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Voluspa Japonica Scalloped-Edge Glass Candle, Baltic Amber",
+      "url": "https://www.amazon.com/dp/B00UVQI0L4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sitting Leopard Figurine, Bronze Style",
+      "url": "https://www.amazon.com/dp/B0GHYRB6S4?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "naturally-wild",
+  "title": "Naturally Wild",
+  "image": "/boards/naturally-wild.png",
+  "items": [
+    {
+      "name": "4 Liters Big Leopard Cosmetic Bag, Cheetah Print",
+      "url": "https://www.amazon.com/dp/B07R4J12X9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "LANEIGE Lip Sleeping Mask, Peach Iced Tea, 0.7 oz",
+      "url": "https://www.amazon.com/dp/B0DQF1S914?tag=feelingpret0e-20"
+    },
+    {
+      "name": "KAYALI Vanilla | 28 Eau de Parfum, 1.7 oz / 50 ml",
+      "url": "https://www.amazon.com/dp/B0C7WMGD5V?tag=feelingpret0e-20"
+    },
+    {
+      "name": "MAANGE 13 pc Makeup Brush Set with Case, Brown",
+      "url": "https://www.amazon.com/dp/B0DWK998VY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "WHAVEL 3-Pack Spa Headbands, Leopard, Brown, Black",
+      "url": "https://www.amazon.com/dp/B0FNW4K84K?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Physicians Formula Murumuru Butter Bronzer",
+      "url": "https://www.amazon.com/dp/B018B8Q5Z6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NYX Butter Gloss, 17 Ginger Snap",
+      "url": "https://www.amazon.com/dp/B00ICU2UZS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gwabee Satin Heatless Curling Rod Set, 70 in, Brown, 9 pcs",
+      "url": "https://www.amazon.com/dp/B0DHSCXN6S?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Arched Vanity Mirror, Resin Frame, Small 9.5 x 11.6 in, Vintage Gold",
+      "url": "https://www.amazon.com/dp/B0FG2TT6J9?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "wildest-wishes",
+  "title": "Wildest Wishes",
+  "image": "/boards/wildest-wishes.png",
+  "items": [
+    {
+      "name": "Ekouaer Satin Silk Long-Sleeve Button-Down Pajama Set, Leopard",
+      "url": "https://www.amazon.com/dp/B0FGY3NQ8Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Jellycat Amuseables Coffee Cup, 5.5 in",
+      "url": "https://www.amazon.com/dp/B0D4C9VFXX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "FEHNFBJ Genuine Leather Croc-Embossed iPhone Case, Dark Chocolate",
+      "url": "https://www.amazon.com/dp/B0HHSBZTBB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Women's Memory Foam Fuzzy Cross-Band Faux Fur Slippers, Leopard",
+      "url": "https://www.amazon.com/dp/B0FK26BVFR?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NEST New York Madagascar Vanilla Perfume Oil, 1 fl oz",
+      "url": "https://www.amazon.com/dp/B0DG3V1K61?tag=feelingpret0e-20"
+    },
+    {
+      "name": "HydroJug Traveler 32 oz with Handle, Brown Leopard",
+      "url": "https://www.amazon.com/dp/B0H139RH5T?tag=feelingpret0e-20"
+    },
+    {
+      "name": "BAGSMART Puffy RFID Card Holder Wristlet Wallet, Chocolate",
+      "url": "https://www.amazon.com/dp/B0H8BLGP19?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Leopard Travel Jewelry Box, Square Zip Case",
+      "url": "https://www.amazon.com/dp/B0H2TRMR88?tag=feelingpret0e-20"
+    },
+    {
+      "name": "2L Hot Water Bottle with Cable-Knit Cover, Brown",
+      "url": "https://www.amazon.com/dp/B0HT3TL8KP?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "mcgee-and-co-vibes",
   "title": "McGee & Co. Vibes, Amazon Prices",
   "image": "/boards/mcgee-and-co-vibes.png",
