@@ -2,6 +2,45 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "friday-clocked-out",
+  "title": "Friday, Clocked Out",
+  "image": "/boards/friday-clocked-out.png",
+  "items": [
+    {
+      "name": "Sonder Los Angeles Franklin Cutting Board, Black Walnut, Edge Grain, 20\" x 15\" x 1.5\"",
+      "url": "https://www.amazon.com/dp/B0BMK5MQ2Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Fortessa Jupiter Beaded Hobnail Martini Glass, Storm Gray, 11.5 oz, Set of 4",
+      "url": "https://www.amazon.com/dp/B0D283DFNT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Barillio Gold Bartender Kit with Black Bamboo Stand, 23-Piece (Gold - Black Bamboo)",
+      "url": "https://www.amazon.com/dp/B0C5R1FSSP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Denique Iron Taper Candle Holder Set of 3, Black (12\" / 14\" / 15.5\")",
+      "url": "https://www.amazon.com/dp/B0CWLCW84D?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Coutgo Women's Slingback Kitten Heels, Closed Pointed Toe, Suede-Black",
+      "url": "https://www.amazon.com/dp/B0C1GMNBBF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Joryin Woven Evening Clutch, Black Woven Leather & Suede",
+      "url": "https://www.amazon.com/dp/B0DK8Q8H8Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "WOWORAMA Wide Chunky Cuff Bangle, Gold Cuff (single)",
+      "url": "https://www.amazon.com/dp/B0CB3MHMDK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "AUTOMET Women's Oversized Faux Leather Jacket, Black",
+      "url": "https://www.amazon.com/dp/B0C9GRK8R4?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "almost-the-weekend",
   "title": "Almost the Weekend",
   "image": "/boards/almost-the-weekend.png",

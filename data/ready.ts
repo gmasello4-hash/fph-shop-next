@@ -174,6 +174,21 @@ export const ready:ReadyCard[]=[
   ]
  },
  {
+  "n": 12,
+  "slug": "friday-clocked-out",
+  "title": "12 - Friday, Clocked Out (POST)",
+  "feed": "/ready/friday-clocked-out-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "The laptop is closed, the candles are lit and the weekend officially starts now.\n\nHosting your favorite people or heading somewhere fabulous? Either way, Friday looks good on you.\n\nShop this board: https://fph-shop-next.vercel.app/b/friday-clocked-out\n\n1. Sonder Los Angeles Franklin cutting board, Black Walnut\n2. Fortessa Jupiter beaded hobnail martini glass, Storm Gray, set of 4\n3. Barillio gold bartender kit with black bamboo stand, 23-piece\n4. Denique iron taper candle holder set of 3, Black\n5. Coutgo slingback kitten heels, Suede-black\n6. Joryin woven evening clutch, Black Woven Leather & Suede\n7. WOWORAMA wide chunky cuff bangle, Gold Cuff\n8. AUTOMET oversized faux leather jacket, Black\n\n#feelingprettyhome #fridaymood #weekendedit #blackandgold #everydayluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-friday-clocked-out",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
