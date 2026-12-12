@@ -46,40 +46,40 @@ export const boards:Board[]=[
   "image": "/boards/wild-at-home.png",
   "items": [
     {
-      "name": "Talystia Small Glass Mushroom Table Lamp, Murano-Style, Amber",
-      "url": "https://www.amazon.com/dp/B0GLMKJDTQ?tag=feelingpret0e-20"
+      "name": "Adesso Eliza Table Lamp, Black with Smoked Glass Shade",
+      "url": "https://www.amazon.com/dp/B08468G5VH?tag=feelingpret0e-20"
     },
     {
-      "name": "SARO LIFESTYLE Guépard Cheetah Faux Fur Pillow, 12x20, Brown",
-      "url": "https://www.amazon.com/dp/B08LDTPXFF?tag=feelingpret0e-20"
+      "name": "Creative Co-Op Leopard Print Piped Cotton Velvet Lumbar Pillow",
+      "url": "https://www.amazon.com/dp/B0FN4V2247?tag=feelingpret0e-20"
     },
     {
-      "name": "UGG Coco Throw Blanket 50x70, Brown (Burnt Cedar)",
-      "url": "https://www.amazon.com/dp/B0H3114R67?tag=feelingpret0e-20"
+      "name": "Madison Park Duke Faux Fur Throw Blanket, 50 x 60 in, Brown",
+      "url": "https://www.amazon.com/dp/B00EIBEHRO?tag=feelingpret0e-20"
     },
     {
-      "name": "YBK Tech Novelty Ceramic Tea Cup 9 oz, Leopard Print",
-      "url": "https://www.amazon.com/dp/B07HF4R9QS?tag=feelingpret0e-20"
+      "name": "Spode Creatures of Curiosity Coupe Tea Cup and Saucer, Leopard and Snake",
+      "url": "https://www.amazon.com/dp/B094MQRPLC?tag=feelingpret0e-20"
     },
     {
-      "name": "AELS 4x6 Vintage Scalloped Picture Frame, Dark Walnut",
-      "url": "https://www.amazon.com/dp/B0DWKD1C16?tag=feelingpret0e-20"
+      "name": "Malden International Designs Burl Wood Walnut Picture Frame, 8x10",
+      "url": "https://www.amazon.com/dp/B0036Q2VY8?tag=feelingpret0e-20"
     },
     {
-      "name": "Natural Marble Tray, Dark Brown, 11.8 x 8 in",
-      "url": "https://www.amazon.com/dp/B0FR3N5TY5?tag=feelingpret0e-20"
+      "name": "Kate and Laurel Lipton Narrow Decorative Tray, Black, Polished Metal Handles",
+      "url": "https://www.amazon.com/dp/B08DP61PRC?tag=feelingpret0e-20"
     },
     {
-      "name": "ZICOTO Decorative Storage Boxes, Set of 2, Tortoise Shell",
-      "url": "https://www.amazon.com/dp/B0GX67YBJG?tag=feelingpret0e-20"
+      "name": "deco 79 Leather Box Set of 2, 8 and 10 in W, Dark Brown",
+      "url": "https://www.amazon.com/dp/B0C5F6K4SM?tag=feelingpret0e-20"
     },
     {
-      "name": "Voluspa Japonica Scalloped-Edge Glass Candle, Baltic Amber",
-      "url": "https://www.amazon.com/dp/B00UVQI0L4?tag=feelingpret0e-20"
+      "name": "WoodWick Warm Woods Trilogy Candle, 9.7 oz",
+      "url": "https://www.amazon.com/dp/B003B6IQI8?tag=feelingpret0e-20"
     },
     {
-      "name": "Sitting Leopard Figurine, Bronze Style",
-      "url": "https://www.amazon.com/dp/B0GHYRB6S4?tag=feelingpret0e-20"
+      "name": "Mikasa Leopard Bookends, Set of 2, Gold Resin",
+      "url": "https://www.amazon.com/dp/B0CQDBFKMX?tag=feelingpret0e-20"
     }
   ]
 },
