@@ -2,6 +2,37 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "for-him-the-good-stuff",
+  "title": "For Him: The Good Stuff",
+  "image": "/boards/for-him-the-good-stuff.png",
+  "items": [
+    {
+      "name": "Fellow Carter Move Ceramic Lined Travel Mug, 16 oz, Leak-Proof Lid, Matte Black",
+      "url": "https://www.amazon.com/dp/B08DG8ZR1L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bellroy Hide & Seek Slim Leather Bifold Wallet, RFID, Black",
+      "url": "https://www.amazon.com/dp/B07F1Y1XPG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Solid Walnut Wood Valet Tray, Catch-All Organizer for Keys, Phone & Wallet",
+      "url": "https://www.amazon.com/dp/B0HDSG1PFW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Riedel Drink Specific Glassware Double Rocks Glass, Set of 2",
+      "url": "https://www.amazon.com/dp/B09TDTZWPL?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Basics Large Silicone Square Ice Cube Trays, Black, Set of 2",
+      "url": "https://www.amazon.com/dp/B08DJ6GPFK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "CASE ELEGANCE 3-Watch Travel Case Roll Organizer, Brown",
+      "url": "https://www.amazon.com/dp/B01E889RRG?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-long-soak",
   "title": "The Long Soak",
   "image": "/boards/the-long-soak.png",

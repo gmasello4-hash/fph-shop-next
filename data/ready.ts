@@ -204,6 +204,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 14,
+  "slug": "for-him-the-good-stuff",
+  "title": "14 - For Him: The Good Stuff (POST)",
+  "feed": "/ready/for-him-the-good-stuff-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "A better travel mug, a leather wallet, or a place to drop his keys that isn’t the kitchen counter. Pick the thing he uses every day and get him the nicer version.\nGift pairing: Pair the rocks glasses with the clear-ice mold.\n\nShop this board: https://fph-shop-next.vercel.app/b/for-him-the-good-stuff\n\n1. Fellow Carter Move travel mug, 16 oz, Matte Black\n2. Bellroy Hide & Seek slim leather wallet, Black\n3. Solid walnut wood valet tray\n4. Riedel Drink Specific double rocks glasses, set of 2\n5. Amazon Basics large silicone square ice cube trays, Black, set of 2\n6. CASE ELEGANCE 3-watch travel case roll, Brown\n\n#feelingprettyhome #giftsforhim\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-for-him-the-good-stuff",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
