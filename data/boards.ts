@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "dark-feminine-life",
+  "title": "The Dark Feminine Life",
+  "image": "/boards/dark-feminine-life.png",
+  "items": [
+    {
+      "name": "Modway Compose barrel chair, Mulberry velvet",
+      "url": "https://www.amazon.com/dp/B0DJPQ31MF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Signature Design by Ashley black metal table lamp, 25 in",
+      "url": "https://www.amazon.com/dp/B07D48CPGF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Barski smoky gray glass vase, 12.6 in",
+      "url": "https://www.amazon.com/dp/B0FL41DBSP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Signature Design by Ashley large framed abstract canvas, black and cream, 50 in",
+      "url": "https://www.amazon.com/dp/B0BL96C72K?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Eddie Bauer ultra soft plush throw, dusty mauve, 50 x 70 in",
+      "url": "https://www.amazon.com/dp/B0DC1V47LZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Deco 79 black marble tray with gold leaf handles",
+      "url": "https://www.amazon.com/dp/B0C78JFG7D?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials satin long sleeve shirt and pant pajama set, black",
+      "url": "https://www.amazon.com/dp/B0DL6JGDT8?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tom Ford Black Orchid eau de parfum, 1 oz",
+      "url": "https://www.amazon.com/dp/B000PKESNA?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Anne Klein gold-tone jet stone drop earrings",
+      "url": "https://www.amazon.com/dp/B01H74T17O?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "kitchen-glow-up",
   "title": "Kitchen Glow-Up",
   "image": "/boards/kitchen-glow-up.png",
