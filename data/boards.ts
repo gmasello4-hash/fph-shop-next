@@ -2,6 +2,57 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "gift-guide-decor-lover",
+  "title": "Gift Guide for the Decor Lover",
+  "image": "/boards/gift-guide-decor-lover.png",
+  "items": [
+    {
+      "name": "Creative Co-Op Vintage Swans Wood Framed Wall Décor",
+      "url": "https://www.amazon.com/dp/B07NC8BH3S?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Signature Design by Ashley Glass Table Lamp, Brass Neck, White Drum Shade",
+      "url": "https://www.amazon.com/dp/B0B848V7HV?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ralph Lauren: In His Own Fashion (Abrams)",
+      "url": "https://www.amazon.com/dp/1419741462?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Deco 79 Leather Box, Set of 2, Dark Brown",
+      "url": "https://www.amazon.com/dp/B0C5F6K4SM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Yankee Candle Balsam & Cedar Scented Candle, 22 oz Large Jar",
+      "url": "https://www.amazon.com/dp/B0F3DPXQP1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Aware Woven Cotton Throw Chevron Block Blanket, 60 x 80 in, Natural/Balsam Green",
+      "url": "https://www.amazon.com/dp/B0BF9R9K8N?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ralph Lauren A Way of Living: Home, Design, Inspiration (Rizzoli)",
+      "url": "https://www.amazon.com/dp/0847872149?tag=feelingpret0e-20"
+    },
+    {
+      "name": "SIMPLIHOME Sheffield Square Pouf, Genuine Leather, Distressed Brown",
+      "url": "https://www.amazon.com/dp/B07YDKVYLH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Household Essentials Seagrass Decorative Tray with Scalloped Edge",
+      "url": "https://www.amazon.com/dp/B0BLY349NF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Co-Op Marble and Mango Wood Hexagon Coasters, Set of 4",
+      "url": "https://www.amazon.com/dp/B01MRXXKS1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Co-Op Framed Antique Wall Decor with Butterflies",
+      "url": "https://www.amazon.com/dp/B0GNJTRDNG?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "candle-glow-edit",
   "title": "The Candle Glow Edit",
   "image": "/boards/candle-glow-edit.png",
