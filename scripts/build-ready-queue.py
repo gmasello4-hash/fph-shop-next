@@ -41,10 +41,7 @@ REELS = [
 ]
 
 STILL_TO_POST = [
-    (1, "The Entry Bench Everyone Is Adding From Amazon", "the-entry-bench-everyone-is-adding", "reel",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/01 The Entry Bench Everyone Is Adding From Amazon - caption.txt")),
-    (2, "The Quiet Luxury Christmas Mantel Styled From Amazon", "the-quiet-luxury-christmas-mantel", "reel",
-     Path("/workspace/fph-desktop-queue/still-to-post-captions/02 The Quiet Luxury Christmas Mantel Styled From Amazon - caption.txt")),
+    # 01 Entry Bench and 02 Christmas Mantel reels removed from /ready per Gina, Dec 13, 2026 2:07 PM CT ("Remove the reels on the /ready page.").
     (3, "CB2 Vibes, Amazon Prices", "cb2-after-dark", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/03 - CB2 Vibes, Amazon Prices.txt")),
     (4, "Ralph Lauren Vibes, Amazon Prices", "ralph-lauren-library", "post",
@@ -407,18 +404,23 @@ def main() -> int:
             "scheduled": True,
         })
 
-    # --- Almost the Weekend (#11): approved 12s reel added to the existing static post card (Dec 10, 2026) ---
-    REEL_CAPTION_ATW = Path("/workspace/gina-plans/pins/FPH-Boards/almost-the-weekend-reel-12s/caption.txt")
+    # --- Reels removed from /ready per Gina, Dec 13, 2026 2:07 PM CT ---
+    # #11 Almost the Weekend stays as its static post card only (no reel video, cover or reel caption).
+    # Any reel that slips in from another section is dropped, or reduced to its static post if it has one.
+    kept = []
     for r in rows:
-        if r["slug"] == "almost-the-weekend" and r.get("n") == 11:
-            post_caption = r["caption"]
-            r["title"] = "11 - Almost the Weekend (POST + REEL)"
-            r["reel"] = "/ready/almost-the-weekend-reel.mp4"
-            r["kind"] = "reel"
-            r["caption"] = REEL_CAPTION_ATW.read_text(encoding="utf-8")
-            r["poster"] = "/ready/almost-the-weekend-cover.png"
-            r["postCaption"] = post_caption
-            r["formats"] = ["REEL", "POST"]
+        if r.get("reel") or r.get("kind") == "reel" or "(REEL" in (r.get("title") or ""):
+            if r.get("postCaption"):
+                r["caption"] = r.pop("postCaption")
+                r["reel"] = None
+                r["kind"] = "post"
+                r.pop("poster", None)
+                r.pop("formats", None)
+                r["title"] = (r.get("title") or "").replace("(POST + REEL)", "(POST)")
+                kept.append(r)
+            continue
+        kept.append(r)
+    rows[:] = kept
 
     # Type + write
     type_src = (

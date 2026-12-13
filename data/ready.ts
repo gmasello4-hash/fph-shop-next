@@ -3,36 +3,6 @@
 export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null};
 export const ready:ReadyCard[]=[
  {
-  "n": 1,
-  "slug": "the-entry-bench-everyone-is-adding",
-  "title": "01 - The Entry Bench Everyone Is Adding From Amazon (REEL)",
-  "feed": "/ready/the-entry-bench-everyone-is-adding-cover.png",
-  "story": null,
-  "reel": "/ready/the-entry-bench-everyone-is-adding-reel.mp4",
-  "kind": "reel",
-  "caption": "The entry bench everyone is adding 🧺 Linen seat, brass frame, a beaded brass mirror, a walnut-toned tray and a big woven basket. Numbered below so you can shop each piece.\n\nSave this for your next entryway refresh.\n\nThe Entry Bench Everyone Is Adding From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-entry-bench-everyone-is-adding\n\n1. Safavieh Iona bench\n2. Safavieh Pace beaded brass mirror\n3. Creative Co-Op brass ring hook, sold singly (reel shows 3)\n4. Creative Co-Op seagrass basket set\n5. Creative Co-Op wood tray\n6. Barefoot Dreams CozyChic throw, Stone\n\n#entrywaydecor #entrybench #entrywaystyling #homedecor #neutralhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-  "postedKey": "fph-posted-the-entry-bench-everyone-is-adding",
-  "group": "Still to post",
-  "when": null,
-  "scheduled": false,
-  "notice": null
- },
- {
-  "n": 2,
-  "slug": "the-quiet-luxury-christmas-mantel",
-  "title": "02 - The Quiet Luxury Christmas Mantel Styled From Amazon (REEL)",
-  "feed": "/ready/the-quiet-luxury-christmas-mantel-cover.png",
-  "story": null,
-  "reel": "/ready/the-quiet-luxury-christmas-mantel-reel.mp4",
-  "kind": "reel",
-  "caption": "The quiet luxury Christmas mantel 🤍 An arched black mirror, an olive garland, linen stockings, aged brass tapers, and a stone bowl in the middle.\n\nThe Quiet Luxury Christmas Mantel Styled From Amazon\nShop this board: https://fph-shop-next.vercel.app/b/the-quiet-luxury-christmas-mantel\n\n1. SARO Lifestyle Toscana linen stockings, set of 3\n2. Nearly Natural 6.5 ft olive garland\n3. Creative Co-Op arched black mirror\n4. Creative Co-Op stoneware pedestal bowl\n5a. Creative Co-Op short taper holder, 7-inch (sold singly; reel shows 2)\n5b. Creative Co-Op tall taper holder, 8.75-inch (sold singly; reel shows 1)\n6. Colonial Candle Handipt ivory tapers, pack of 12\n\n#christmasmantel #holidaydecor #christmasdecor #quietluxury #amazonhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-  "postedKey": "fph-posted-the-quiet-luxury-christmas-mantel",
-  "group": "Still to post",
-  "when": null,
-  "scheduled": false,
-  "notice": null
- },
- {
   "n": 3,
   "slug": "cb2-after-dark",
   "title": "03 - CB2 Vibes, Amazon Prices (POST)",
@@ -155,23 +125,17 @@ export const ready:ReadyCard[]=[
  {
   "n": 11,
   "slug": "almost-the-weekend",
-  "title": "11 - Almost the Weekend (POST + REEL)",
+  "title": "11 - Almost the Weekend (POST)",
   "feed": "/ready/almost-the-weekend-post.png",
   "story": null,
-  "reel": "/ready/almost-the-weekend-reel.mp4",
-  "kind": "reel",
-  "caption": "#ad | Almost the weekend. A little glam, a little downtime. 🤎\n\n9 little luxuries to make your weekend feel a little more expensive. From cozy nights in to getting ready for dinner out.\n\nSave this for your next weekend reset & shop the entire collection through the link in my bio.\n\nFollow @feelingprettyhome for daily curated finds.\n\nAs an Amazon Associate, I earn from qualifying purchases.\n\n#AmazonFinds #AffordableLuxury #WeekendReset #MoodyAesthetic #FeelingPrettyHome #SelfCareEssentials #AmazonMustHaves\n",
+  "reel": null,
+  "kind": "post",
+  "caption": "A little glam or a little downtime? Thursday is for whatever mood you’re in. The weekend is close enough to celebrate and far enough away to justify an early night.\n\nWhich version of you is showing up tonight?\n\nShop this board: https://fph-shop-next.vercel.app/b/almost-the-weekend\n\n1. Lattafa Khamrah eau de parfum, 100 ml\n2. Charlotte Tilbury Matte Revolution lipstick, Pillow Talk Original\n3. PAVOI 14K gold plated dome hoop earrings, Yellow Gold\n4. CHI Volume Styler blowout brush, Red\n5. SWOMOG silk satin pajamas set, Wine Red\n6. MATASSE mulberry silk sleep mask, Champagne\n7. This Works Deep Sleep pillow spray, 8.4 oz\n8. Capri Blue Signature Glam jar candle, Tinsel & Spice, 19 oz\n\n#feelingprettyhome #thursdaymood #beautyedit #burgundyaesthetic #quietluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-almost-the-weekend",
   "group": "Still to post",
   "when": null,
   "scheduled": false,
-  "notice": null,
-  "poster": "/ready/almost-the-weekend-cover.png",
-  "postCaption": "A little glam or a little downtime? Thursday is for whatever mood you’re in. The weekend is close enough to celebrate and far enough away to justify an early night.\n\nWhich version of you is showing up tonight?\n\nShop this board: https://fph-shop-next.vercel.app/b/almost-the-weekend\n\n1. Lattafa Khamrah eau de parfum, 100 ml\n2. Charlotte Tilbury Matte Revolution lipstick, Pillow Talk Original\n3. PAVOI 14K gold plated dome hoop earrings, Yellow Gold\n4. CHI Volume Styler blowout brush, Red\n5. SWOMOG silk satin pajamas set, Wine Red\n6. MATASSE mulberry silk sleep mask, Champagne\n7. This Works Deep Sleep pillow spray, 8.4 oz\n8. Capri Blue Signature Glam jar candle, Tinsel & Spice, 19 oz\n\n#feelingprettyhome #thursdaymood #beautyedit #burgundyaesthetic #quietluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-  "formats": [
-   "REEL",
-   "POST"
-  ]
+  "notice": null
  },
  {
   "n": 12,
