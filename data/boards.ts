@@ -2,6 +2,49 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-aritzia-look",
+  "title": "The Aritzia Look",
+  "image": "/boards/the-aritzia-look.png",
+  "items": [
+    {
+      "name": "LILLUSORY High Waisted Wide-Leg Dress Trousers, Chocolate Brown",
+      "url": "https://www.amazon.com/dp/B0H24R6635?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials Women's Relaxed-Fit Cropped Full-Zip Puffer Jacket, Black",
+      "url": "https://www.amazon.com/dp/B0BG84PXL6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ANRABESS Ribbed Square-Neck Long Sleeve Top, Wine Red",
+      "url": "https://www.amazon.com/dp/B0FDB3M53W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials Women's Regular-Fit Double-Breasted Wool-Blend Longline Coat, Black",
+      "url": "https://www.amazon.com/dp/B0FF5D6XYM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials Women's Midweight Fleece Full-Zip Hoodie, Charcoal Heather",
+      "url": "https://www.amazon.com/dp/B07BJ8MJJH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Avidlove Double-Lined Square-Neck Long Sleeve Bodysuit, Black",
+      "url": "https://www.amazon.com/dp/B0DCBCRP1T?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Levi's Women's 318 Shaping Wide-Leg Jeans, Darkest Sky",
+      "url": "https://www.amazon.com/dp/B0F9ZDRJ75?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials Women's Lightweight Long-Sleeve Open-Front Long Cardigan, Oatmeal Heather",
+      "url": "https://www.amazon.com/dp/B07F28HVSK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Wander Agio Faux Wool Oversized Blanket Scarf, Coffee",
+      "url": "https://www.amazon.com/dp/B01LXHAISV?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "gift-guide-decor-lover",
   "title": "Gift Guide for the Decor Lover",
   "image": "/boards/gift-guide-decor-lover.png",

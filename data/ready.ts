@@ -333,6 +333,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 27,
+  "slug": "the-aritzia-look",
+  "title": "27 - The Aritzia Look (POST)",
+  "feed": "/ready/the-aritzia-look-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Tailored trousers, oversized coats, beautiful basics and effortlessly polished layers. The Aritzia aesthetic without the Aritzia price tag. Getting dressed just got a little easier.\n\nShop this board: https://fph-shop-next.vercel.app/b/the-aritzia-look\n\n1. LILLUSORY high waisted wide-leg dress trousers, chocolate brown\n2. Amazon Essentials relaxed-fit cropped full-zip puffer jacket, black\n3. ANRABESS ribbed square-neck long sleeve top, wine red\n4. Amazon Essentials double-breasted wool-blend longline coat, black\n5. Amazon Essentials midweight fleece full-zip hoodie, charcoal heather\n6. Avidlove double-lined square-neck long sleeve bodysuit, black\n7. Levi's 318 shaping wide-leg jeans, darkest sky\n8. Amazon Essentials lightweight open-front long cardigan, oatmeal heather\n9. Wander Agio faux wool oversized blanket scarf, coffee\n\n#feelingprettyhome #aritzia #aritzialookforless #aritziainspired #winterfashion\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-aritzia-look",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
