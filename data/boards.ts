@@ -1,6 +1,133 @@
-export type Item={name:string;url:string};
+export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
+{
+  "slug": "kitchen-glow-up",
+  "title": "Kitchen Glow-Up",
+  "image": "/boards/kitchen-glow-up.png",
+  "items": [
+    {
+      "name": "simplehuman stainless soap pump",
+      "url": "https://www.amazon.com/dp/B097J7CZ1H?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marble and mango wood salt cellars",
+      "url": "https://www.amazon.com/dp/B01L0J4Z5A?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Peugeot salt and pepper mills",
+      "url": "https://www.amazon.com/dp/B000RADVJ0?tag=feelingpret0e-20",
+      "moreUrls": [
+        {
+          "label": "salt mill",
+          "url": "https://www.amazon.com/dp/B000RADVJK?tag=feelingpret0e-20"
+        }
+      ]
+    },
+    {
+      "name": "Dark acacia end-grain cutting board",
+      "url": "https://www.amazon.com/dp/B0DD4HYH8W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black steel utensil crock",
+      "url": "https://www.amazon.com/dp/B0B9WJ9YBF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Wooden cooking utensils",
+      "url": "https://www.amazon.com/dp/B008H2JLQW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Glass oil cruet",
+      "url": "https://www.amazon.com/dp/B000MITDIU?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brown striped and plaid kitchen towels",
+      "url": "https://www.amazon.com/dp/B008POKE04?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "meet-me-at-the-bar",
+  "title": "Meet Me at the Bar",
+  "image": "/boards/meet-me-at-the-bar.png",
+  "items": [
+    {
+      "name": "Cut-crystal coupe glasses",
+      "url": "https://www.amazon.com/dp/B07QQJ4QR9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold art deco cocktail shaker",
+      "url": "https://www.amazon.com/dp/B09LRGSG2M?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte black ice bucket",
+      "url": "https://www.amazon.com/dp/B0CDZLPYVK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Clear sphere ice molds",
+      "url": "https://www.amazon.com/dp/B007ACTN54?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold cocktail picks",
+      "url": "https://www.amazon.com/dp/B078NLH7N6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Crystal whiskey decanter",
+      "url": "https://www.amazon.com/dp/B08YGT69V2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black and white marble coasters",
+      "url": "https://www.amazon.com/dp/B0CNDF48DW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Dark wood bar serving tray",
+      "url": "https://www.amazon.com/dp/B0DKG4C3XW?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "chocolate-cherry",
+  "title": "Chocolate & Cherry",
+  "image": "/boards/chocolate-cherry.png",
+  "items": [
+    {
+      "name": "Safavieh Barica velvet throw pillow, cranberry",
+      "url": "https://www.amazon.com/dp/B07XW1186D?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Deco 79 marble rectangle tray with gold leaf handles, black",
+      "url": "https://www.amazon.com/dp/B0C78JFG7D?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Aspen Creative table lamp, burgundy ceramic body, white shade",
+      "url": "https://www.amazon.com/dp/B0BWBV593Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bloomingville stoneware ruffled vase with reactive glaze, black",
+      "url": "https://www.amazon.com/dp/B0DX6RNDYH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Madison Park Duke faux fur throw, 50 x 60 in, brown",
+      "url": "https://www.amazon.com/dp/B00EIBEHRO?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Co-Op square enameled aluminum taper holder, burgundy",
+      "url": "https://www.amazon.com/dp/B0GLYZ9B94?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Nine West Calianna dome satchel, plum",
+      "url": "https://www.amazon.com/dp/B0GQF25Q49?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sam Edelman Saige ankle boot, chocolate suede",
+      "url": "https://www.amazon.com/dp/B0CRHYTHVD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials square-toe velvet Mary Jane flat, burgundy",
+      "url": "https://www.amazon.com/dp/B0CV481L9Y?tag=feelingpret0e-20"
+    }
+  ]
+},
 {
   "slug": "the-aritzia-look",
   "title": "The Aritzia Look",

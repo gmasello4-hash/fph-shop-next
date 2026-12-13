@@ -36,6 +36,9 @@ export default async function BoardPage({ params }: Props) {
           {b.items.map((it, i) => (
             <li key={i}>
               <a href={it.url} target="_blank" rel="sponsored noopener">{it.name}</a>
+              {it.moreUrls?.map((m, j) => (
+                <span key={j}>{" · "}<a href={m.url} target="_blank" rel="sponsored noopener">{m.label}</a></span>
+              ))}
             </li>
           ))}
         </ol>

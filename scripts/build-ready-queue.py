@@ -88,6 +88,12 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/26 - Gift Guide for the Decor Lover.txt")),
     (27, "The Aritzia Look", "the-aritzia-look", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/27 - The Aritzia Look.txt")),
+    (28, "Kitchen Glow-Up", "kitchen-glow-up", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/28 - Kitchen Glow-Up.txt")),
+    (29, "Meet Me at the Bar", "meet-me-at-the-bar", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/29 - Meet Me at the Bar.txt")),
+    (30, "Chocolate & Cherry", "chocolate-cherry", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/30 - Chocolate & Cherry.txt")),
 ]
 
 COMING_SOON = [
@@ -423,6 +429,49 @@ def main() -> int:
             continue
         kept.append(r)
     rows[:] = kept
+
+    # --- Week of reels, Days 1 to 7 (approved by Gina Dec 13, 2026: "Approved" 2:10 PM CT, then 2:12 PM CT
+    # "as long as it's all good and it doesn't break any rules let's send it to Bob and have him put it on the ready to post page") ---
+    # Added after the reel-removal filter above so the older removed reels stay off /ready.
+    WEEK_REELS = [
+        (1, "The Candle Glow Edit", "candle-glow-edit-234", "candle-glow-edit"),
+        (2, "The Collected Home", "the-collected-home-177", "the-collected-home"),
+        (3, "Wild at Home", "wild-at-home-222", "wild-at-home"),
+        (4, "Wildest Wishes", "wildest-wishes-225", "wildest-wishes"),
+        (5, "Dressed to Prowl", "dressed-to-prowl-224", "dressed-to-prowl"),
+        (6, "McGee & Co. Vibes, Amazon Prices", "mcgee-vibes-console-183", "mcgee-and-co-vibes"),
+        (7, "The Latte Girl Wishlist", "latte-girl-wishlist-212", "latte-girl-wishlist"),
+    ]
+    WEEK_DIR = Path("/workspace/fph-desktop-queue/reels-week-dec14")
+    reel_rows = []
+    for day, stem, src, slug in WEEK_REELS:
+        if slug not in boards:
+            raise SystemExit(f"week reel slug missing from boards.ts: {slug}")
+        cover = copy_asset(WEEK_DIR / f"Day {day} - {stem}" / f"Day {day} - {stem} - cover.png", OUT_READY / f"{src}-week-reel-cover.png")
+        video = copy_asset(WEEK_DIR / f"Day {day} - {stem}" / f"Day {day} - {stem} - reel.mp4", OUT_READY / f"{src}-week-reel.mp4")
+        cap = read_caption(WEEK_DIR / f"Day {day} - {stem}" / f"Day {day} - {stem} - caption.txt")
+        if not cap:
+            raise SystemExit(f"missing week reel caption for day {day}")
+        if f"{SITE}/b/{slug}" not in cap:
+            raise SystemExit(f"week reel caption day {day} lacks /b/{slug}")
+        reel_rows.append({
+            "n": day,
+            "slug": slug,
+            "title": f"Day {day} - {stem} (REEL)",
+            "feed": cover,
+            "story": None,
+            "reel": video,
+            "kind": "reel",
+            "caption": cap,
+            "postedKey": f"fph-posted-{slug}-week-reel-day{day}",
+            "group": "Week of reels, Days 1 to 7",
+            "when": None,
+            "scheduled": False,
+            "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
+            "poster": cover,
+        })
+    idx = next((i for i, r in enumerate(rows) if r.get("group") != "Still to post"), len(rows))
+    rows[idx:idx] = reel_rows
 
     # Type + write
     type_src = (
