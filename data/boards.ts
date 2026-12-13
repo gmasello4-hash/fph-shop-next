@@ -11,8 +11,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B07NC8BH3S?tag=feelingpret0e-20"
     },
     {
-      "name": "Signature Design by Ashley Glass Table Lamp, Brass Neck, White Drum Shade",
-      "url": "https://www.amazon.com/dp/B0B848V7HV?tag=feelingpret0e-20"
+      "name": "Adesso Eliza Table Lamp, Black with Smoked Glass Shade",
+      "url": "https://www.amazon.com/dp/B08468G5VH?tag=feelingpret0e-20"
     },
     {
       "name": "Ralph Lauren: In His Own Fashion (Abrams)",
