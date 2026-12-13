@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "its-in-the-bag",
+  "title": "It's in the Bag",
+  "image": "/boards/its-in-the-bag.png",
+  "items": [
+    {
+      "name": "Calvin Klein Becky demi shoulder bag, Brown/Khaki/Black monogram",
+      "url": "https://www.amazon.com/dp/B0CHKRPJ1X?tag=feelingpret0e-20"
+    },
+    {
+      "name": "JQAliMOVV faux fur tote bag, leopard print brown",
+      "url": "https://www.amazon.com/dp/B0HG9R1RVF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Steve Madden Autumn suede hobo, cognac",
+      "url": "https://www.amazon.com/dp/B0GQ7NLDM4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ALDO Paejar hobo bag, black",
+      "url": "https://www.amazon.com/dp/B0DQDWZJNK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ALDO Legoirii tote bag, medium brown",
+      "url": "https://www.amazon.com/dp/B09YSJM195?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Anne Klein bonded double compartment tote with charm, Espresso",
+      "url": "https://www.amazon.com/dp/B0FXY5G85L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ALDO Elizabelle satchel, Bordo",
+      "url": "https://www.amazon.com/dp/B0D87PB4QG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ALDO Irritans top handle bag, snake print and brown croco",
+      "url": "https://www.amazon.com/dp/B0H9B2G1BX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "ALDO Jerilini top handle bag with fur pom charm, black",
+      "url": "https://www.amazon.com/dp/B07W6XFZP9?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-lodge-life",
   "title": "The Lodge Life",
   "image": "/boards/the-lodge-life.png",
