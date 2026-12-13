@@ -438,6 +438,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 34,
+  "slug": "the-lodge-life",
+  "title": "34 - The Lodge Life (POST)",
+  "feed": "/ready/the-lodge-life-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "Soft sherpa, oversized knits, warm lighting and beautiful lodge-inspired details. Bringing a little mountain luxury into everyday life. No ski trip required.\n\nShop this board: https://fph-shop-next.vercel.app/b/the-lodge-life\n\n1. Safavieh Couture Petryna cream boucle swivel accent chair\n2. Eddie Bauer ultra soft throw, sage and cream plaid with fringe, 50 x 60 in\n3. Safavieh Jayson metal table lamp, black with amber glass globe\n4. Stupell Industries snowy mountain slopes with fir trees, white framed, 20 x 16 in\n5. Kate and Laurel Rooks ribbed wood bowl, 12 in, walnut brown\n6. Madison Park Zuri striped faux fur throw pillow, 20 x 20 in, grey\n7. Lucky Brand Fair Isle turtleneck sweater, Black Combo\n8. Legendary Whitetails fuzzy fleece quarter-zip pullover, Army\n9. UGG Classic Short II boot, Chestnut\n\n#feelingprettyhome #lodgelife #apresski #winterhome #moodyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-the-lodge-life",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": 1,
   "slug": "candle-glow-edit",
   "title": "Day 1 - The Candle Glow Edit (REEL)",

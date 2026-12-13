@@ -100,6 +100,8 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/32 - The Varley Look for Less.txt")),
     (33, "Ralph Lauren Vibes, Amazon Prices (batch 239)", "ralph-lauren-vibes-239", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/33 - Ralph Lauren Vibes, Amazon Prices (batch 239).txt")),
+    (34, "The Lodge Life", "the-lodge-life", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/34 - The Lodge Life.txt")),
 ]
 
 COMING_SOON = [

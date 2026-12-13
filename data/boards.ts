@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-lodge-life",
+  "title": "The Lodge Life",
+  "image": "/boards/the-lodge-life.png",
+  "items": [
+    {
+      "name": "Safavieh Couture Petryna cream boucle swivel accent chair",
+      "url": "https://www.amazon.com/dp/B0DDQNX2P7?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Eddie Bauer ultra soft throw, sage and cream plaid with fringe, 50 x 60 in",
+      "url": "https://www.amazon.com/dp/B0FS35PFZL?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Safavieh Jayson metal table lamp, black with amber glass globe",
+      "url": "https://www.amazon.com/dp/B0DG9SPTYB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Stupell Industries snowy mountain slopes with fir trees, white framed, 20 x 16 in",
+      "url": "https://www.amazon.com/dp/B0BB868W8G?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kate and Laurel Rooks ribbed wood bowl, 12 in, walnut brown",
+      "url": "https://www.amazon.com/dp/B0F952ZX3H?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Madison Park Zuri striped faux fur throw pillow, 20 x 20 in, grey",
+      "url": "https://www.amazon.com/dp/B01H3CGD4E?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Lucky Brand Fair Isle turtleneck sweater, Black Combo",
+      "url": "https://www.amazon.com/dp/B0DKQVPC9Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Legendary Whitetails fuzzy fleece quarter-zip pullover, Army",
+      "url": "https://www.amazon.com/dp/B09SBT4LS2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "UGG Classic Short II boot, Chestnut",
+      "url": "https://www.amazon.com/dp/B01AII0KTO?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-varley-look-for-less",
   "title": "The Varley Look for Less",
   "image": "/boards/the-varley-look-for-less.png",
