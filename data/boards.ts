@@ -11,8 +11,8 @@ export const boards:Board[]=[
       "url": "https://www.amazon.com/dp/B0CHKRPJ1X?tag=feelingpret0e-20"
     },
     {
-      "name": "JQAliMOVV faux fur tote bag, leopard print brown",
-      "url": "https://www.amazon.com/dp/B0HG9R1RVF?tag=feelingpret0e-20"
+      "name": "HOXIS Leopard 90s shoulder bag, glossy faux leather, Brown Leopard",
+      "url": "https://www.amazon.com/dp/B09PDC8585?tag=feelingpret0e-20"
     },
     {
       "name": "Steve Madden Autumn suede hobo, cognac",
