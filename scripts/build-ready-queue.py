@@ -96,6 +96,10 @@ STILL_TO_POST = [
      Path("/workspace/fph-desktop-queue/still-to-post-captions/30 - Chocolate & Cherry.txt")),
     (31, "The Dark Feminine Life", "dark-feminine-life", "post",
      Path("/workspace/fph-desktop-queue/still-to-post-captions/31 - The Dark Feminine Life.txt")),
+    (32, "The Varley Look for Less", "the-varley-look-for-less", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/32 - The Varley Look for Less.txt")),
+    (33, "Ralph Lauren Vibes, Amazon Prices (batch 239)", "ralph-lauren-vibes-239", "post",
+     Path("/workspace/fph-desktop-queue/still-to-post-captions/33 - Ralph Lauren Vibes, Amazon Prices (batch 239).txt")),
 ]
 
 COMING_SOON = [

@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-varley-look-for-less",
+  "title": "The Varley Look for Less",
+  "image": "/boards/the-varley-look-for-less.png",
+  "items": [
+    {
+      "name": "Amazon Essentials French terry full-zip hoodie, Oatmeal Heather",
+      "url": "https://www.amazon.com/dp/B07BJ8MDQD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials long sleeve fleece crewneck sweatshirt, Olive",
+      "url": "https://www.amazon.com/dp/B08XQZSG5R?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials ribbed long sleeve crewneck sweater, Espresso",
+      "url": "https://www.amazon.com/dp/B0BG7JGMTH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials straight-leg fleece sweatpants, Oatmeal Heather",
+      "url": "https://www.amazon.com/dp/B07JXV6FH4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials straight-leg fleece sweatpants, Chocolate Heather",
+      "url": "https://www.amazon.com/dp/B08XQZDCL7?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials flared leggings, Black",
+      "url": "https://www.amazon.com/dp/B0DXKS2M8T?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials fleece jogger sweatpants, Charcoal Heather",
+      "url": "https://www.amazon.com/dp/B07BJ83RYN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Flexfit cotton twill fitted baseball cap, Brown",
+      "url": "https://www.amazon.com/dp/B083FGP5NS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "New Balance 574 sneaker, Nimbus Cloud",
+      "url": "https://www.amazon.com/dp/B093QJPCPB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials cable knit crewneck sweater, Cream",
+      "url": "https://www.amazon.com/dp/B07QD329LB?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "ralph-lauren-vibes-239",
+  "title": "Ralph Lauren Vibes, Amazon Prices",
+  "image": "/boards/ralph-lauren-vibes-239.png",
+  "items": [
+    {
+      "name": "Catalina Lighting traditional banker's lamp, green glass shade, brass base",
+      "url": "https://www.amazon.com/dp/B076PJXKPP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black Stallion horse portrait, 11x14 framed giclée print",
+      "url": "https://www.amazon.com/dp/B09G91GF2W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amazon Essentials men's cable-knit fisherman crewneck sweater, Off-white",
+      "url": "https://www.amazon.com/dp/B08617CVYD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Co-Op hand-forged metal taper holder, antique brass",
+      "url": "https://www.amazon.com/dp/B08V1YLQPW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Eddie Bauer faux mohair plaid throw with fringe",
+      "url": "https://www.amazon.com/dp/B0FS3M1GDP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ralph Lauren: A Way of Living (hardcover)",
+      "url": "https://www.amazon.com/dp/0847872149?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Equestrian: The Ultimate Book (hardcover)",
+      "url": "https://www.amazon.com/dp/3961717451?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sam Edelman Penny tall leather riding boot, whiskey",
+      "url": "https://www.amazon.com/dp/B00G08OGKQ?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "dark-feminine-life",
   "title": "The Dark Feminine Life",
   "image": "/boards/dark-feminine-life.png",
