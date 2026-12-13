@@ -264,21 +264,6 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
-  "n": 18,
-  "slug": "latte-girl-wishlist",
-  "title": "18 - The Latte Girl Wishlist (POST)",
-  "feed": "/ready/latte-girl-wishlist-post.png",
-  "story": null,
-  "reel": null,
-  "kind": "post",
-  "caption": "A little leopard, a lot of chocolate brown and just the right amount of gold. From playful little finds to everyday luxuries, this wishlist is giving expensive taste with a side of espresso.\n\nShop this board: https://fph-shop-next.vercel.app/b/latte-girl-wishlist\n\n1. Hana Mia acetate claw clip, Mocha\n2. Jellycat Amuseables Cinnamon Bun\n3. ONEWISH glass mushroom lamp, amber tortoiseshell\n4. PAVOI 14K gold plated chunky open twist ring\n5. Crocodile glossy phone case, dark chocolate, iPhone 16 Pro\n6. YSL Libre eau de parfum, 3.0 oz\n7. L'OCCITANE 25% shea butter hand balm, 5.3 oz\n8. Juicy Couture leopard faux fur cosmetic bag\n9. Peugeot 14K gold plated tank watch, brown leather\n10. Bone china cup & saucer, leopard\n11. LANEIGE S'more Kisses set\n12. Hatch Restore 3, Putty\n\n#feelingprettyhome #lattegirl #chocolatebrown #leopardprint #giftguide2026\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-  "postedKey": "fph-posted-latte-girl-wishlist",
-  "group": "Still to post",
-  "when": null,
-  "scheduled": false,
-  "notice": null
- },
- {
   "n": 19,
   "slug": "dressed-to-prowl",
   "title": "19 - Dressed to Prowl (POST)",
@@ -333,21 +318,6 @@ export const ready:ReadyCard[]=[
   "kind": "post",
   "caption": "Bronzed skin, glossy lips, beautiful packaging and a makeup bag that’s almost too pretty to hide. A little wild, effortlessly feminine and completely obsessed with chocolate brown.\n\nThe Leopard Diaries | 02/04\nFollow for the next chapter.\n\nShop this board: https://fph-shop-next.vercel.app/b/naturally-wild\n\n1. 4 Liters big leopard cosmetic bag, cheetah print\n2. LANEIGE Lip Sleeping Mask, Peach Iced Tea, 0.7 oz\n3. Lattafa Asad Bourbon Eau de Parfum, 3.4 oz / 100 ml\n4. MAANGE 13 pc makeup brush set with case, brown\n5. WHAVEL 3-pack spa headbands, leopard, brown, black\n6. Physicians Formula Murumuru Butter Bronzer\n7. NYX Butter Gloss, 17 Ginger Snap\n8. Kitsch Satin XL heatless curling set, Chocolate\n9. Small antique gold arched table mirror, baroque style\n\n#feelingprettyhome #theleoparddiaries #leopardbeauty #lattemakeup #chocolatebrown\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
   "postedKey": "fph-posted-naturally-wild",
-  "group": "Still to post",
-  "when": null,
-  "scheduled": false,
-  "notice": null
- },
- {
-  "n": 23,
-  "slug": "wild-at-home",
-  "title": "23 - Wild at Home (POST)",
-  "feed": "/ready/wild-at-home-post.png",
-  "story": null,
-  "reel": null,
-  "kind": "post",
-  "caption": "A little leopard goes a long way. Rich woods, smoked glass, warm lighting and unexpected animal-print accents. Just enough wild to make your home feel anything but ordinary.\n\nThe Leopard Diaries | 01/04\nFollow for the next chapter.\n\nShop this board: https://fph-shop-next.vercel.app/b/wild-at-home\n\n1. Adesso Eliza table lamp, black with smoked glass shade\n2. Creative Co-Op leopard print piped cotton velvet lumbar pillow\n3. Madison Park Duke faux fur throw, 50x60, brown\n4. Spode Creatures of Curiosity coupe tea cup and saucer, leopard\n5. Malden burl wood walnut picture frame, 8x10\n6. Kate and Laurel Lipton narrow decorative tray, black\n7. deco 79 leather boxes, set of 2, dark brown\n8. WoodWick Warm Woods Trilogy candle, 9.7 oz\n9. Mikasa gold resin leopard bookends, set of 2\n\n#feelingprettyhome #theleoparddiaries #leopardhome #moodyhome #leopardisaneutral\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-  "postedKey": "fph-posted-wild-at-home",
   "group": "Still to post",
   "when": null,
   "scheduled": false,
