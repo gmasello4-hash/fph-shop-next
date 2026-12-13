@@ -2,6 +2,37 @@ export type Item={name:string;url:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "candle-glow-edit",
+  "title": "The Candle Glow Edit",
+  "image": "/boards/candle-glow-edit.png",
+  "items": [
+    {
+      "name": "Marycele Candle Warmer Lamp, Amber Fluted Glass, Gold Arch, Wood Base (Amber 2.0)",
+      "url": "https://www.amazon.com/dp/B0CB7ZD271?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Candle Warmers Etc. Black Signature Aurora Candle Warmer Lamp",
+      "url": "https://www.amazon.com/dp/B001KUFMQQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Anbomo Candle Warmer Lamp, Ribbed Glass Shade, Black Arch and Base",
+      "url": "https://www.amazon.com/dp/B0GX147KSJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NOREMIA Rattan Candle Warmer Lamp, Brass Arch, Wood Base, Brown",
+      "url": "https://www.amazon.com/dp/B0H33CL9RH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "XJZJY Large Bronze Bell Candle Warmer Lamp, Black Double Arch (Bronze-Large)",
+      "url": "https://www.amazon.com/dp/B0BR4ZV6D6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marycele Candle Warmer Lamp, Clear Fluted Glass, Gold Arch, Wood Base",
+      "url": "https://www.amazon.com/dp/B0BWJRJYS7?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-collected-home",
   "title": "The Collected Home",
   "image": "/boards/the-collected-home.png",

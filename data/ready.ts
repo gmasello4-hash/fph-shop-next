@@ -369,6 +369,21 @@ export const ready:ReadyCard[]=[
   "notice": null
  },
  {
+  "n": 25,
+  "slug": "candle-glow-edit",
+  "title": "25 - The Candle Glow Edit (POST)",
+  "feed": "/ready/candle-glow-edit-post.png",
+  "story": null,
+  "reel": null,
+  "kind": "post",
+  "caption": "The overhead lights are off, and the candle isn’t even lit. 🤎 Six candle warmer lamps that look like décor, from amber glass to matte black. I’d put the amber one on a nightstand and the frosted black one next to a stack of books. Which one looks like your house?\n\nShop this board: https://fph-shop-next.vercel.app/b/candle-glow-edit\n\n1. Marycele amber fluted glass candle warmer lamp, gold arch, wood base\n2. Candle Warmers Etc. Black Signature Aurora candle warmer lamp\n3. Anbomo ribbed glass candle warmer lamp, black arch and base\n4. NOREMIA rattan candle warmer lamp, brass arch, wood base\n5. XJZJY large bronze bell candle warmer lamp, black double arch\n6. Marycele clear fluted glass candle warmer lamp, gold arch, wood base\n\n#feelingprettyhome #CandleWarmerLamp #AmazonHome #CozyHome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+  "postedKey": "fph-posted-candle-glow-edit",
+  "group": "Still to post",
+  "when": null,
+  "scheduled": false,
+  "notice": null
+ },
+ {
   "n": null,
   "slug": "bathroom-counter",
   "title": "Bathroom Counter",
