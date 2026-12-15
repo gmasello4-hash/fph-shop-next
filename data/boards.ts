@@ -6426,39 +6426,39 @@ export const boards:Board[]=[
     "image": "/boards/the-moody-pet-parent-edit.png",
     "items": [
       {
-        "name": "Gray bolster dog bed, $18.96",
+        "name": "Gray bolster dog bed",
         "url": "https://www.amazon.com/dp/B094HXYVC2?tag=feelingpret0e-20"
       },
       {
-        "name": "Wood raised feeder with ceramic bowl, $100.69",
+        "name": "Wood raised feeder with ceramic bowl",
         "url": "https://www.amazon.com/dp/B01GKB97TW?tag=feelingpret0e-20"
       },
       {
-        "name": "Irish wool blackwatch plaid throw, $227.00",
+        "name": "Irish wool blackwatch plaid throw",
         "url": "https://www.amazon.com/dp/B01MYRZI5P?tag=feelingpret0e-20"
       },
       {
-        "name": "Woven hyacinth bone-shaped toy basket, $32.99",
+        "name": "Woven hyacinth bone-shaped toy basket",
         "url": "https://www.amazon.com/dp/B0DCTXTLT8?tag=feelingpret0e-20"
       },
       {
-        "name": "Black ceramic dog bowl, $16.99",
+        "name": "Black ceramic dog bowl",
         "url": "https://www.amazon.com/dp/B0CJG2WLJK?tag=feelingpret0e-20"
       },
       {
-        "name": "Plain black ceramic jar with lid (treat jar), $22.98",
+        "name": "Plain black ceramic jar with lid (treat jar)",
         "url": "https://www.amazon.com/dp/B0DMDY5NQ4?tag=feelingpret0e-20"
       },
       {
-        "name": "Short black leather leash, $9.98",
+        "name": "Short black leather leash",
         "url": "https://www.amazon.com/dp/B0D9Y9WJBF?tag=feelingpret0e-20"
       },
       {
-        "name": "Black slate board (set of 8), used as a pet bowl placemat, $32.38",
+        "name": "Black slate board (set of 8), used as a pet bowl placemat",
         "url": "https://www.amazon.com/dp/B0FY5MX999?tag=feelingpret0e-20"
       },
       {
-        "name": "Bronze paw-print leash hook, $16.99",
+        "name": "Bronze paw-print leash hook",
         "url": "https://www.amazon.com/dp/B01LZGQKA1?tag=feelingpret0e-20"
       }
     ]
@@ -6469,39 +6469,39 @@ export const boards:Board[]=[
     "image": "/boards/the-moody-tween-girl-edit.png",
     "items": [
       {
-        "name": "Blush & pink abstract wall art (set of 2, no text), $9.99",
+        "name": "Blush & pink abstract wall art (set of 2, no text)",
         "url": "https://www.amazon.com/dp/B0F32NSCLY?tag=feelingpret0e-20"
       },
       {
-        "name": "Black metal heart hanging mirror, $45.69",
+        "name": "Black metal heart hanging mirror",
         "url": "https://www.amazon.com/dp/B0CCX4HT7Y?tag=feelingpret0e-20"
       },
       {
-        "name": "Burgundy velvet bow pillow covers (2), $24.99",
+        "name": "Burgundy velvet bow pillow covers (2)",
         "url": "https://www.amazon.com/dp/B0H9SMDKDT?tag=feelingpret0e-20"
       },
       {
-        "name": "Chocolate checkered throw, $12.99",
+        "name": "Chocolate checkered throw",
         "url": "https://www.amazon.com/dp/B0D25Y3L41?tag=feelingpret0e-20"
       },
       {
-        "name": "Burgundy velvet travel jewelry box, $19.99",
+        "name": "Burgundy velvet travel jewelry box",
         "url": "https://www.amazon.com/dp/B0G3T88TCX?tag=feelingpret0e-20"
       },
       {
-        "name": "Black jewelry tree stand with walnut base, $17.99",
+        "name": "Black jewelry tree stand with walnut base",
         "url": "https://www.amazon.com/dp/B082B59374?tag=feelingpret0e-20"
       },
       {
-        "name": "Burgundy knit slipper socks, $9.99",
+        "name": "Burgundy knit slipper socks",
         "url": "https://www.amazon.com/dp/B0FGPFGSKL?tag=feelingpret0e-20"
       },
       {
-        "name": "Antique gold metal vanity mirror (hand-held or tabletop), $24.75",
+        "name": "Antique gold metal vanity mirror (hand-held or tabletop)",
         "url": "https://www.amazon.com/dp/B07CHHG5X8?tag=feelingpret0e-20"
       },
       {
-        "name": "Gold photo clip holders, $8.59",
+        "name": "Gold photo clip holders",
         "url": "https://www.amazon.com/dp/B0BMQ2J4D4?tag=feelingpret0e-20"
       }
     ]
