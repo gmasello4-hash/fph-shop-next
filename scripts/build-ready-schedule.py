@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Build data/ready.ts for /ready grouped by Gina's confirmed posting schedule (Dec 15, 2026, 7:46 PM CT).
+
+Reads the pre-restructure /ready data snapshot (scripts/ready-schedule-source.json, the cards that
+were on /ready at commit e4878f8) so re-runs are idempotent, and writes:
+  - scheduled and confirmed cards
+  - approved, waiting on queue slots
+  - posted (the 4 Leopard Diaries posts)
+  - not scheduled yet (everything else that was on /ready)
+Captions are copied verbatim from existing caption files / earlier /ready cards. Nothing is invented.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path("/workspace/fph-shop-next")
+SRC = ROOT / "scripts" / "ready-schedule-source.json"
+OUT = ROOT / "data" / "ready.ts"
+SITE = "https://fph-shop-next.vercel.app"
+Q = Path("/workspace/fph-desktop-queue")
+FB = Path("/workspace/gina-plans/pins/FPH-Boards")
+HIST = Path("/workspace/ready-schedule-dec15/hist")
+
+CONFIRMED = "Scheduled and confirmed in the queue"
+WAITING = "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)"
+
+
+def read(p: Path) -> str:
+    return p.read_text(encoding="utf-8").replace("\r\n", "\n").strip() + "\n"
+
+
+def load_boards():
+    t = (ROOT / "data" / "boards.ts").read_text()
+    return {b["slug"]: b for b in json.loads(re.search(r"export const boards:Board\[\]=(\[.*\]);\s*$", t, re.S).group(1))}
+
+
+def main() -> int:
+    boards = load_boards()
+    old = json.loads(SRC.read_text())
+    old_posts = {r["slug"]: r for r in old if r.get("group") == "Still to post"}
+    old_reels = {r["n"]: r for r in old if (r.get("group") or "").startswith("Week of reels")}
+    old_coming = [r for r in old if (r.get("group") or "").startswith("Approved on the older site")]
+
+    def post_card(slug: str, title: str, feed: str, caption: str, key: str | None = None) -> dict:
+        return {"slug": slug, "title": title, "feed": feed, "story": None, "reel": None, "kind": "post",
+                "caption": caption, "postedKey": key or f"fph-posted-{slug}"}
+
+    def from_ready_post(slug: str, title: str | None = None) -> dict:
+        r = old_posts[slug]
+        return post_card(slug, title or re.sub(r"^\d+ - ", "", r["title"]).replace(" (POST)", ""), r["feed"], r["caption"], r.get("postedKey"))
+
+    def file_post(slug: str, title: str, feed: str, cap: Path) -> dict:
+        return post_card(slug, title, feed, read(cap))
+
+    def older_reel(slug: str, title: str, cap: Path) -> dict:
+        return {"slug": slug, "title": title, "feed": f"/ready/{slug}-cover.png", "story": None,
+                "reel": f"/ready/{slug}-reel.mp4", "poster": f"/ready/{slug}-cover.png", "kind": "reel",
+                "caption": read(cap), "postedKey": f"fph-posted-{slug}-reel"}
+
+    def week_reel(day: int, title: str) -> dict:
+        r = old_reels[day]
+        return {"slug": r["slug"], "title": title, "feed": r["feed"], "story": None, "reel": r["reel"],
+                "poster": r.get("poster"), "kind": "reel", "caption": r["caption"], "postedKey": r["postedKey"],
+                "notice": r.get("notice")}
+
+    def atw_reel() -> dict:
+        return {"slug": "almost-the-weekend", "title": "Almost the Weekend Reel", "feed": "/ready/almost-the-weekend-cover.png",
+                "story": None, "reel": "/ready/almost-the-weekend-reel.mp4", "poster": "/ready/almost-the-weekend-cover.png",
+                "kind": "reel", "caption": read(FB / "almost-the-weekend-reel-12s" / "caption.txt"),
+                "postedKey": "fph-posted-almost-the-weekend-reel",
+                "notice": "Gina's reel caption, unchanged: it has no “Shop this board” link (use the shop link below), 7 hashtags, and says “9 little luxuries” while the reel shows 8 products."}
+
+    S = Q / "still-to-post-captions"
+    cards = {
+        "black": lambda: file_post("the-black-edit-gifts", "The Black Edit", "/ready/the-black-edit-gifts-post.png", FB / "the-black-edit-gifts/caption.txt"),
+        "camel": lambda: file_post("the-camel-edit-gifts", "The Camel Edit", "/ready/the-camel-edit-gifts-post.png", FB / "the-camel-edit-gifts/caption.txt"),
+        "offduty": lambda: older_reel("the-off-duty-it-girl", "The Off-Duty It Girl Reel", FB / "the-off-duty-it-girl/caption.txt"),
+        "olive": lambda: file_post("the-olive-edit", "The Olive Edit", "/ready/the-olive-edit-post.png", FB / "the-olive-edit/caption.txt"),
+        "espresso": lambda: file_post("the-espresso-edit-gifts", "The Espresso Edit", "/ready/the-espresso-edit-gifts-post.png", FB / "the-espresso-edit-gifts/caption.txt"),
+        "navy": lambda: file_post("the-navy-edit", "The Navy Edit", "/ready/the-navy-edit-post.png", FB / "the-navy-edit/caption.txt"),
+        "expkitchen": lambda: older_reel("the-expensive-looking-kitchen", "The Expensive-Looking Kitchen Reel", FB / "the-expensive-looking-kitchen/caption.txt"),
+        "footballmom": lambda: file_post("the-football-mom-edit", "The Football Mom Edit", "/ready/the-football-mom-edit-post.png", S / "04 - The Football Mom Edit.txt"),
+        "toucholive": lambda: file_post("a-touch-of-olive", "A Touch of Olive", "/ready/a-touch-of-olive-post.png", S / "04 - A Touch of Olive.txt"),
+        "afterdark": lambda: file_post("after-dark", "After Dark", "/ready/after-dark-post.png", S / "05 - After Dark.txt"),
+        "coolmom": lambda: older_reel("the-cool-mom-starter-pack", "The Cool Mom Starter Pack Reel", FB / "the-cool-mom-starter-pack/caption.txt"),
+        "bag": lambda: from_ready_post("its-in-the-bag", "It's in the Bag (v3.2)"),
+        "brrr": lambda: dict(file_post("cozy-and-moody-brrr-basket", "The Cozy & Moody Brrr Basket", "/boards/cozy-and-moody-brrr-basket.png", HIST / "cozy-and-moody-brrr-basket-0.txt"),
+                             notice="Older-format caption from the earlier /ready card, unchanged: it has 5 hashtags before the shop link, no #ad line, and product links to non-Amazon stores in the list. Check it before posting."),
+        "hangover": lambda: file_post("the-holiday-hangover", "The Holiday Hangover", "/ready/the-holiday-hangover-post.png", S / "08 - The Holiday Hangover.txt"),
+        "slate": lambda: file_post("a-clean-slate", "A Clean Slate", "/ready/a-clean-slate-post.png", S / "09 - A Clean Slate.txt"),
+        "coffeebar": lambda: older_reel("the-moody-coffee-bar", "The Moody Coffee Bar Reel", FB / "the-moody-coffee-bar/caption.txt"),
+        "newyear": lambda: file_post("new-year-better-bedroom", "New Year, Better Bedroom", "/ready/new-year-better-bedroom-post.png", S / "10 - New Year, Better Bedroom.txt"),
+        "entry": lambda: file_post("winter-entryway", "Winter Entryway", "/ready/winter-entryway-post.png", S / "04 - Winter Entryway.txt"),
+        "westelm": lambda: file_post("west-elm-warm-tones", "West Elm Vibes, Amazon Prices", "/ready/west-elm-warm-tones-post.png", S / "05 - West Elm Vibes, Amazon Prices.txt"),
+        "bookish": lambda: older_reel("the-bookish-girl", "The Bookish Girl Reel", Q / "OLD - posted/reels-removed-dec13/still-to-post-captions/26 The Bookish Girl - caption.txt"),
+        "pottery": lambda: file_post("pottery-barn-fireside", "Pottery Barn Vibes, Amazon Prices", "/ready/pottery-barn-fireside-post.png", S / "06 - Pottery Barn Vibes, Amazon Prices.txt"),
+        "cb2": lambda: from_ready_post("cb2-after-dark"),
+        "rl": lambda: from_ready_post("ralph-lauren-library", "Ralph Lauren Vibes, Amazon Prices (#04)"),
+        "zara": lambda: from_ready_post("zara-home-kitchen"),
+        "soho": lambda: from_ready_post("soho-home-at-home"),
+        "chapter": lambda: from_ready_post("one-more-chapter"),
+        "giftcloset": lambda: dict(file_post("the-gift-closet", "The Gift Closet", "/boards/the-gift-closet.png", HIST / "the-gift-closet-0.txt"),
+                                   notice="Older-format caption from the earlier /ready card, unchanged: hashtags sit before the shop link, #ad is on the hashtag line, and there is no board title line. Check it before posting."),
+        "metime": lambda: from_ready_post("a-little-me-time"),
+        "forhim": lambda: from_ready_post("for-him-the-good-stuff"),
+        "soak": lambda: from_ready_post("the-long-soak"),
+        "anthro": lambda: from_ready_post("anthropologie-but-moody"),
+        "midweek": lambda: from_ready_post("midweek-mood"),
+        "college": lambda: from_ready_post("college-age-the-campus-upgrade"),
+        "teenboy": lambda: from_ready_post("teen-boy-the-desk-to-gym-edit"),
+        "atw": lambda: from_ready_post("almost-the-weekend"),
+        "atwreel": atw_reel,
+        "decorguide": lambda: from_ready_post("gift-guide-decor-lover"),
+        "aritzia": lambda: from_ready_post("the-aritzia-look"),
+        "collected": lambda: from_ready_post("the-collected-home"),
+        "monday": lambda: from_ready_post("the-monday-reset"),
+        "kitchen": lambda: from_ready_post("kitchen-glow-up"),
+        "candleReel": lambda: week_reel(1, "The Candle Glow Edit Reel (Week of reels, Day 1)"),
+        "bar": lambda: from_ready_post("meet-me-at-the-bar"),
+        "choccherry": lambda: from_ready_post("chocolate-cherry"),
+        "candlePost": lambda: from_ready_post("candle-glow-edit", "The Candle Glow Edit (#25)"),
+        "lodge": lambda: from_ready_post("the-lodge-life"),
+        "collectedReel": lambda: week_reel(2, "The Collected Home Reel (Week of reels, Day 2)"),
+        "darkfem": lambda: from_ready_post("dark-feminine-life"),
+        "wildReel": lambda: week_reel(3, "Wild at Home Reel (Week of reels, Day 3)"),
+        "rl239": lambda: from_ready_post("ralph-lauren-vibes-239"),
+        "prowlReel": lambda: week_reel(5, "Dressed to Prowl Reel (Week of reels, Day 5)"),
+        "mcgee": lambda: from_ready_post("mcgee-and-co-vibes"),
+        "varley": lambda: from_ready_post("the-varley-look-for-less"),
+        "wishesReel": lambda: week_reel(4, "Wildest Wishes Reel (Week of reels, Day 4)"),
+        "mcgeeReel": lambda: week_reel(6, "McGee & Co. Vibes, Amazon Prices Reel (Week of reels, Day 6)"),
+        "latteReel": lambda: week_reel(7, "The Latte Girl Wishlist Reel (Week of reels, Day 7)"),
+        "friday": lambda: from_ready_post("friday-clocked-out"),
+    }
+
+    confirmed = [
+        ("Wed Dec 16", [("7am", "black"), ("11am", "camel"), ("12pm", "offduty"), ("3pm", "olive"), ("7pm", "espresso")], None),
+        ("Thu Dec 17", [("7am", "navy"), ("12pm", "expkitchen"), ("3pm", "footballmom")], "Plum Edit 11am is a duplicate: delete it in the app (not a post)."),
+        ("Fri Dec 18", [("7am", "toucholive"), ("11am", "afterdark"), ("12pm", "coolmom"), ("3pm", "bag"), ("7pm", "brrr")], None),
+        ("Sat Dec 19", [("7am", "hangover"), ("11am", "slate"), ("12pm", "coffeebar"), ("3pm", "newyear")], None),
+        ("Sun Dec 20", [("7am", "entry"), ("11am", "westelm"), ("12pm", "bookish"), ("3pm", "pottery"), ("7pm", "cb2", "unconfirmed")], None),
+        ("Mon Dec 21", [("7am", "rl"), ("11am", "zara"), ("3pm", "soho"), ("7pm", "chapter")], None),
+        ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
+        ("Wed Dec 23", [("7am", "anthro"), ("11am", "midweek"), ("3pm", "college"), ("7pm", "teenboy")], None),
+        ("Thu Dec 24", [("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide")], None),
+        ("Fri Dec 25", [("7am", "aritzia")], None),
+        ("Sun Dec 27", [("7am", "collected")], None),
+        ("Mon Dec 28", [("7am", "monday")], None),
+    ]
+    waiting = [
+        ("Fri Dec 25", [("11am", "kitchen"), ("12pm", "candleReel"), ("3pm", "bar"), ("7pm", "choccherry")], None),
+        ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel")], None),
+        ("Sun Dec 27", [("11am", "darkfem"), ("12pm", "wildReel"), ("3pm", "rl239")], None),
+        ("Mon Dec 28", [("12pm", "prowlReel"), ("7pm", "mcgee")], None),
+        ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel")], None),
+        ("Wed Dec 30", [("12pm", "mcgeeReel")], None),
+        ("Thu Dec 31", [("12pm", "latteReel")], None),
+        ("Fri Jan 1", [("11am", "friday")], None),
+    ]
+
+    out_sections = []
+    used_slugs_posts = set()
+    used_reel_days = set()
+    problems = []
+
+    def build(section_name, days):
+        out_days = []
+        for entry in days:
+            day, slots, note = entry
+            items = []
+            for slot in slots:
+                t, key = slot[0], slot[1]
+                label = slot[2] if len(slot) > 2 else None
+                c = cards[key]()
+                if c["slug"] not in boards:
+                    problems.append(f"{c['title']}: slug {c['slug']} missing from boards.ts")
+                for f in (c.get("feed"), c.get("reel")):
+                    if f and not (ROOT / "public" / f.lstrip("/")).exists():
+                        problems.append(f"{c['title']}: missing asset {f}")
+                if not c.get("caption"):
+                    problems.append(f"{c['title']}: missing caption")
+                if c["kind"] == "post":
+                    used_slugs_posts.add(c["slug"])
+                time = {"7am": "7:00 AM", "11am": "11:00 AM", "12pm": "12:00 PM", "3pm": "3:00 PM", "7pm": "7:00 PM"}[t]
+                c.update({"section": section_name, "day": day, "time": f"{time} CT", "label": label,
+                          "when": f"{day}, {time} CT"})
+                items.append(c)
+            out_days.append({"day": day, "note": note, "items": items})
+        return {"section": section_name, "days": out_days}
+
+    out_sections.append(build(CONFIRMED, confirmed))
+    out_sections.append(build(WAITING, waiting))
+
+    posted = []
+    for n, slug, title, feed, cap in [
+        ("01/04", "wild-at-home", "Wild at Home", "/ready/wild-at-home-post.png", Q / "OLD - posted/wild-at-home-23/23 - Wild at Home.txt"),
+        ("02/04", "naturally-wild", "Naturally Wild", "/ready/naturally-wild-post.png", S / "22 - Naturally Wild.txt"),
+        ("03/04", "dressed-to-prowl", "Dressed to Prowl", "/ready/dressed-to-prowl-post.png", S / "19 - Dressed to Prowl.txt"),
+        ("04/04", "wildest-wishes", "Wildest Wishes", "/ready/wildest-wishes-post.png", S / "21 - Wildest Wishes.txt"),
+    ]:
+        posted.append({"slug": slug, "title": f"{title} (Leopard Diaries {n})", "feed": feed, "url": f"{SITE}/b/{slug}"})
+
+    unscheduled = []
+    for r in old:
+        g = r.get("group") or ""
+        if g == "Still to post" and r["slug"] in ("dressed-to-prowl", "wildest-wishes", "naturally-wild"):
+            continue  # Leopard Diaries posts -> Posted
+        if g == "Still to post" and r["slug"] in used_slugs_posts:
+            continue
+        if g.startswith("Week of reels"):
+            continue  # all 7 week reels are in the waiting section
+        rr = dict(r)
+        rr["section"] = "Not scheduled yet"
+        unscheduled.append(rr)
+
+    data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
+    type_src = (
+        "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"
+        "caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;section?:string;day?:string;time?:string;label?:string|null};\n"
+        "export type ReadyDay={day:string;note:string|null;items:ReadyCard[]};\n"
+        "export type ReadySection={section:string;days:ReadyDay[]};\n"
+        "export type PostedItem={slug:string;title:string;feed:string|null;url:string};\n"
+    )
+    OUT.write_text(
+        "// Generated by scripts/build-ready-schedule.py for the phone Ready to Post page (Gina's schedule, Dec 15, 2026 7:46 PM CT).\n"
+        "// Posted checkboxes use postedKey (stable fph-posted-<slug>, plus a suffix for a reel of the same slug).\n"
+        + type_src
+        + "export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unscheduled:ReadyCard[]}="
+        + json.dumps(data, indent=1, ensure_ascii=False)
+        + ";\n",
+        encoding="utf-8",
+    )
+    n_conf = sum(len(d["items"]) for d in out_sections[0]["days"])
+    n_wait = sum(len(d["items"]) for d in out_sections[1]["days"])
+    print(f"confirmed {n_conf}, waiting {n_wait}, posted {len(posted)}, unscheduled {len(unscheduled)}")
+    print("unscheduled:", [r["title"] for r in unscheduled])
+    print("problems:", problems or "none")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

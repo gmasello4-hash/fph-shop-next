@@ -23,3 +23,18 @@
 .rd-imgs video{width:100%;height:auto;border-radius:8px;display:block;background:#111}
 .rd-badges{display:flex;gap:6px}
 .rd-sublabel{margin:4px 0 0;font-size:.85rem;font-weight:600;opacity:.8}
+
+.rd-shift{margin:0 0 10px;padding:8px 10px;border-radius:8px;background:#f1f1f1;font-size:.92rem}
+.rd-section{display:flex;flex-direction:column}
+.rd-section-h{font-size:1.3rem;margin:28px 0 8px;padding-top:12px;border-top:2px solid #222}
+.rd-day-h{font-size:1.1rem;margin:18px 0 10px;padding:6px 10px;background:#222;color:#fff;border-radius:8px}
+.rd-daynote{margin:0 0 12px;padding:8px 10px;border-radius:8px;background:#f8efd8;color:#7a4b00;font-size:.92rem}
+.rd-time{margin:0;font-weight:700;font-size:1.05rem}
+.rd-label{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:6px;background:#f8efd8;color:#7a4b00;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.rd-postedlist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.rd-postedlist li{display:flex;gap:12px;align-items:center;border:1px solid #ddd;border-radius:10px;padding:8px;opacity:.75}
+.rd-postedlist img{width:64px;height:64px;object-fit:cover;border-radius:6px}
+.rd-postedlist a{font-size:.85rem;word-break:break-all}
+.rd-postedbadge{display:inline-block;padding:2px 6px;border-radius:5px;background:#2e7d32;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.rd-unsched>summary{cursor:pointer;list-style:revert}
+.rd-unsched[open]>summary{margin-bottom:12px}
