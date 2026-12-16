@@ -3705,7 +3705,7 @@ export const boards:Board[]=[
         "url": "https://www.nordstrom.com/s/barbour-houghton-stripe-wool-blend-socks/8470737"
       },
       {
-        "name": "Godiva Holiday Truffles",
+        "name": "Godiva Signature Chocolate Truffles Gift Box, 15 pc",
         "url": "https://www.godiva.com/products/assorted-chocolate-truffles-gift-box-holiday-edition-15pc"
       },
       {
