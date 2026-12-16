@@ -69,8 +69,7 @@ def main() -> int:
         return {"slug": "almost-the-weekend", "title": "Almost the Weekend Reel", "feed": "/ready/almost-the-weekend-cover.png",
                 "story": None, "reel": "/ready/almost-the-weekend-reel.mp4", "poster": "/ready/almost-the-weekend-cover.png",
                 "kind": "reel", "caption": read(FB / "almost-the-weekend-reel-12s" / "caption.txt"),
-                "postedKey": "fph-posted-almost-the-weekend-reel",
-                "notice": "Gina's reel caption, unchanged: it has no “Shop this board” link (use the shop link below), 7 hashtags, and says “9 little luxuries” while the reel shows 8 products."}
+                "postedKey": "fph-posted-almost-the-weekend-reel"}
 
     S = Q / "still-to-post-captions"
     cards = {
@@ -86,8 +85,7 @@ def main() -> int:
         "afterdark": lambda: file_post("after-dark", "After Dark", "/ready/after-dark-post.png", S / "05 - After Dark.txt"),
         "coolmom": lambda: older_reel("the-cool-mom-starter-pack", "The Cool Mom Starter Pack Reel", FB / "the-cool-mom-starter-pack/caption.txt"),
         "bag": lambda: from_ready_post("its-in-the-bag", "It's in the Bag (v3.2)"),
-        "brrr": lambda: dict(file_post("cozy-and-moody-brrr-basket", "The Cozy & Moody Brrr Basket", "/boards/cozy-and-moody-brrr-basket.png", HIST / "cozy-and-moody-brrr-basket-0.txt"),
-                             notice="Older-format caption from the earlier /ready card, unchanged: it has 5 hashtags before the shop link, no #ad line, and product links to non-Amazon stores in the list. Check it before posting."),
+        "brrr": lambda: file_post("cozy-and-moody-brrr-basket", "The Cozy & Moody Brrr Basket", "/boards/cozy-and-moody-brrr-basket.png", HIST / "cozy-and-moody-brrr-basket-0.txt"),
         "hangover": lambda: file_post("the-holiday-hangover", "The Holiday Hangover", "/ready/the-holiday-hangover-post.png", S / "08 - The Holiday Hangover.txt"),
         "slate": lambda: file_post("a-clean-slate", "A Clean Slate", "/ready/a-clean-slate-post.png", S / "09 - A Clean Slate.txt"),
         "coffeebar": lambda: older_reel("the-moody-coffee-bar", "The Moody Coffee Bar Reel", FB / "the-moody-coffee-bar/caption.txt"),
@@ -101,8 +99,7 @@ def main() -> int:
         "zara": lambda: from_ready_post("zara-home-kitchen"),
         "soho": lambda: from_ready_post("soho-home-at-home"),
         "chapter": lambda: from_ready_post("one-more-chapter"),
-        "giftcloset": lambda: dict(file_post("the-gift-closet", "The Gift Closet", "/boards/the-gift-closet.png", HIST / "the-gift-closet-0.txt"),
-                                   notice="Older-format caption from the earlier /ready card, unchanged: hashtags sit before the shop link, #ad is on the hashtag line, and there is no board title line. Check it before posting."),
+        "giftcloset": lambda: file_post("the-gift-closet", "The Gift Closet", "/boards/the-gift-closet.png", HIST / "the-gift-closet-0.txt"),
         "metime": lambda: from_ready_post("a-little-me-time"),
         "forhim": lambda: from_ready_post("for-him-the-good-stuff"),
         "soak": lambda: from_ready_post("the-long-soak"),
