@@ -658,7 +658,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
     },
     {
      "day": "Fri Dec 25",
-     "note": null,
+     "note": "Noon Reel slot empty — Candle Glow Reel skipped.",
      "items": [
       {
        "slug": "the-aritzia-look",
@@ -674,6 +674,21 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "7:00 AM CT",
        "label": null,
        "when": "Fri Dec 25, 7:00 AM CT"
+      },
+      {
+       "slug": "kitchen-glow-up",
+       "title": "Kitchen Glow-Up",
+       "feed": "/ready/kitchen-glow-up-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Your kitchen called. It wants an upgrade.\n\nThe secret to an expensive-looking kitchen isn’t always a renovation. Sometimes it’s the little things sitting on your countertop. Functional, beautiful and too pretty to hide away.\n\nShop this board: https://fph-shop-next.vercel.app/b/kitchen-glow-up\n\n1. simplehuman stainless soap pump\n2. Marble and mango wood salt cellars\n3. Peugeot salt and pepper mills\n4. Dark acacia end-grain cutting board\n5. Black steel utensil crock\n6. Wooden cooking utensils\n7. Glass oil cruet\n8. Brown striped and plaid kitchen towels\n\n#feelingprettyhome #kitchenrefresh #kitchenfinds #moodyhome #countertopstyling\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-kitchen-glow-up",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Fri Dec 25",
+       "time": "11:00 AM CT",
+       "label": null,
+       "when": "Fri Dec 25, 11:00 AM CT"
       },
       {
        "slug": "meet-me-at-the-bar",
@@ -794,7 +809,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
     },
     {
      "day": "Sun Dec 27",
-     "note": null,
+     "note": "Noon Reel slot empty — Wild at Home Reel skipped.",
      "items": [
       {
        "slug": "the-collected-home",
@@ -855,64 +870,9 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
    "days": [
     {
-     "day": "Fri Dec 25",
-     "note": null,
-     "items": [
-      {
-       "slug": "kitchen-glow-up",
-       "title": "Kitchen Glow-Up",
-       "feed": "/ready/kitchen-glow-up-post.png",
-       "story": null,
-       "reel": null,
-       "kind": "post",
-       "caption": "Your kitchen called. It wants an upgrade.\n\nThe secret to an expensive-looking kitchen isn’t always a renovation. Sometimes it’s the little things sitting on your countertop. Functional, beautiful and too pretty to hide away.\n\nShop this board: https://fph-shop-next.vercel.app/b/kitchen-glow-up\n\n1. simplehuman stainless soap pump\n2. Marble and mango wood salt cellars\n3. Peugeot salt and pepper mills\n4. Dark acacia end-grain cutting board\n5. Black steel utensil crock\n6. Wooden cooking utensils\n7. Glass oil cruet\n8. Brown striped and plaid kitchen towels\n\n#feelingprettyhome #kitchenrefresh #kitchenfinds #moodyhome #countertopstyling\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-kitchen-glow-up",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Fri Dec 25",
-       "time": "11:00 AM CT",
-       "label": null,
-       "when": "Fri Dec 25, 11:00 AM CT"
-      },
-      {
-       "slug": "candle-glow-edit",
-       "title": "The Candle Glow Edit Reel (Week of reels, Day 1)",
-       "feed": "/ready/candle-glow-edit-234-week-reel-cover.png",
-       "story": null,
-       "reel": "/ready/candle-glow-edit-234-week-reel.mp4",
-       "poster": "/ready/candle-glow-edit-234-week-reel-cover.png",
-       "kind": "reel",
-       "caption": "The overhead lights are off, and the candle isn’t even lit. 🤎 Six candle warmer lamps that look like décor, from amber glass to matte black. I’d put the amber one on a nightstand and the frosted black one next to a stack of books. Which one looks like your house?\n\nShop this board: https://fph-shop-next.vercel.app/b/candle-glow-edit\n\n1. Marycele amber fluted glass candle warmer lamp, gold arch, wood base\n2. Candle Warmers Etc. Black Signature Aurora candle warmer lamp\n3. Anbomo ribbed glass candle warmer lamp, black arch and base\n4. NOREMIA rattan candle warmer lamp, brass arch, wood base\n5. XJZJY large bronze bell candle warmer lamp, black double arch\n6. Marycele clear fluted glass candle warmer lamp, gold arch, wood base\n\n#feelingprettyhome #CandleWarmerLamp #AmazonHome #CozyHome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-candle-glow-edit-week-reel-day1",
-       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Fri Dec 25",
-       "time": "12:00 PM CT",
-       "label": null,
-       "when": "Fri Dec 25, 12:00 PM CT"
-      }
-     ]
-    },
-    {
      "day": "Sun Dec 27",
      "note": null,
      "items": [
-      {
-       "slug": "wild-at-home",
-       "title": "Wild at Home Reel (Week of reels, Day 3)",
-       "feed": "/ready/wild-at-home-222-week-reel-cover.png",
-       "story": null,
-       "reel": "/ready/wild-at-home-222-week-reel.mp4",
-       "poster": "/ready/wild-at-home-222-week-reel-cover.png",
-       "kind": "reel",
-       "caption": "A little leopard goes a long way. Rich woods, smoked glass, warm lighting and unexpected animal-print accents. Just enough wild to make your home feel anything but ordinary.\n\nThe Leopard Diaries | 01/04\nFollow for the next chapter.\n\nShop this board: https://fph-shop-next.vercel.app/b/wild-at-home\n\n1. Adesso Eliza table lamp, black with smoked glass shade\n2. Creative Co-Op leopard print piped cotton velvet lumbar pillow\n3. Madison Park Duke faux fur throw, 50x60, brown\n4. Spode Creatures of Curiosity coupe tea cup and saucer, leopard\n5. Malden burl wood walnut picture frame, 8x10\n6. Kate and Laurel Lipton narrow decorative tray, black\n7. deco 79 leather boxes, set of 2, dark brown\n8. WoodWick Warm Woods Trilogy candle, 9.7 oz\n9. Mikasa gold resin leopard bookends, set of 2\n\n#feelingprettyhome #theleoparddiaries #leopardhome #moodyhome #leopardisaneutral\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-wild-at-home-week-reel-day3",
-       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Sun Dec 27",
-       "time": "12:00 PM CT",
-       "label": null,
-       "when": "Sun Dec 27, 12:00 PM CT"
-      },
       {
        "slug": "ralph-lauren-vibes-239",
        "title": "Ralph Lauren Vibes, Amazon Prices (batch 239)",
@@ -927,13 +887,45 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "3:00 PM CT",
        "label": null,
        "when": "Sun Dec 27, 3:00 PM CT"
+      },
+      {
+       "slug": "the-camel-edit-gifts",
+       "title": "The Camel Edit",
+       "feed": "/ready/the-camel-edit-gifts-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Designer taste without the designer price tag.\n\nWarm tones. Timeless style. Effortlessly expensive.\n\nThe Camel Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-camel-edit-gifts\n\n1. NATIVE ESSENCE Hand Woven Leather Crossbody, Cognac Tan Brown\n2. Fishers Finery 100% Cashmere Scarf, Camel\n3. NGVRC Genuine Leather Travel Jewelry Case, Camel Brown\n4. BOONJOVIA Genuine Suede Baseball Cap, Light Brown\n5. NEST New York Reed Diffuser, Moroccan Amber\n6. Leather Village Hanging Leather Toiletry Bag, Brown\n7. Fossil Harlow Watch, Gold/Brown Leather\n8. Bedsure Faux Fur Throw, Light Brown, 50x60\n\n#feelingprettyhome #cameledit #oldmoneyaesthetic #quietluxury #neutralfashion\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-the-camel-edit-gifts-dec27",
+       "notice": "Possible duplicate: The Camel Edit is already scheduled Wed Dec 16, 11:00 AM CT. There is only one Camel board on the shop (the-camel-edit-gifts). No time was given for this slot. Check with Gina before posting so it does not go out twice.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Sun Dec 27",
+       "time": "Time TBD",
+       "label": "duplicate of Wed Dec 16 11am",
+       "when": "Sun Dec 27, time TBD"
       }
      ]
     },
     {
      "day": "Mon Dec 28",
-     "note": null,
+     "note": "No times were given for Coffee Bar Edit or Bathroom Counter; they are listed in Gina's order.",
      "items": [
+      {
+       "slug": "coffee-bar-edit",
+       "title": "Coffee Bar Edit",
+       "feed": "/ready/coffee-bar-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Coffee Bar Edit\nShop this board: https://fph-shop-next.vercel.app/b/coffee-bar-edit\n\n1. TIWPAJS Glass Coffee Syrup Dispenser 10oz, Syrup Bottles with Ribbed Design, Gold Syrup Pump, Coffee Bar Acces\n2. Solid Walnut Coffee Pod Organizer, 35-Capacity Coffee Drawer with Removable Dividers & Child-Safe Rounded Edge\n3. MyLifeUNIT Mug Holder Tree, Coffee Cup Holder with 6 Hooks (Black) | Anti-slip padded bottom, space-saving com\n4. vancasso Sabine Ceramic Canister with Airtight Wood Lid - 36 oz Kitchen Storage Container for Coffee, Tea, Sug\n5. YumiPLUS Japanese Tea Cups, Small Espresso Cups, Speckle, 5.5OZ,Set of 4 | Handless Small Coffee Mugs, Vintage\n6. Fellow Clyde Electric Kettle 1.5 Liter - Fast Boil, Drip-Free Spout | Hot Water Tea Kettle for Tea & Coffee, S\n7. Acacia Wood Serving Tray,13\n8. jessie Ceramic Storage Containers with Airtight Seal Bamboo Lids Kitchen Canisters for Tea Spice Seasoning Sug\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-coffee-bar-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Mon Dec 28",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Mon Dec 28, time TBD"
+      },
       {
        "slug": "dressed-to-prowl",
        "title": "Dressed to Prowl Reel (Week of reels, Day 5)",
@@ -950,6 +942,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "12:00 PM CT",
        "label": null,
        "when": "Mon Dec 28, 12:00 PM CT"
+      },
+      {
+       "slug": "bathroom-counter",
+       "title": "Bathroom Counter",
+       "feed": "/ready/bathroom-counter-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Bathroom Counter\nShop this board: https://fph-shop-next.vercel.app/b/bathroom-counter\n\n1. Brighter Barns amber glass soap dispenser set + tray\n2. Brighter Barns matte black shampoo/conditioner/body wash set\n3. Koville Romano travertine vanity tray 12x8\n4. Kook embossed ivory ceramic canisters, bamboo lids (set of 3)\n5. Matte black tissue box cover with bamboo lid\n6. H Halston amber glass Q-tip jar, gold lid\n7. Ribbed smoke-grey glass apothecary jar, matte black lid\n8. YAUKPH black ribbed toothbrush holder\n9. Creative Home beige marble soap dish\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-bathroom-counter",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Mon Dec 28",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Mon Dec 28, time TBD"
       },
       {
        "slug": "mcgee-and-co-vibes",
@@ -970,7 +978,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
     },
     {
      "day": "Tue Dec 29",
-     "note": null,
+     "note": "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order.",
      "items": [
       {
        "slug": "the-varley-look-for-less",
@@ -1003,13 +1011,77 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "12:00 PM CT",
        "label": null,
        "when": "Tue Dec 29, 12:00 PM CT"
+      },
+      {
+       "slug": "housewarming-gifts-that-look-expensive",
+       "title": "Housewarming Gifts That Look Expensive",
+       "feed": "/ready/housewarming-gifts-that-look-expensive-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Housewarming Gifts That Look Expensive\nShop this board: https://fph-shop-next.vercel.app/b/housewarming-gifts-that-look-expensive\n\n1. Walnut Wood Serving Tray with Gold Metal Handles, 15.75\"\n2. Tall Matte Black Ceramic Vase (Ella)\n3. White Marble Cheese & Charcuterie Board, 8x12\"\n4. Large Sandstone White Ceramic Vase, 10.8\"\n5. Lenox Curva Luxe Smoke All-Purpose Wine Glasses, Set of 4\n6. Walnut Valet / Catchall Tray\n7. Brown Emperador Marble Coasters, Set of 4\n8. HofferRuffer Travertine Candlestick Holders, Set of 2\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-housewarming-gifts-that-look-expensive",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. An older caption is on file (/workspace/fph-manual-post-kit/42-fph-housewarming-gifts-expensive-taupe-plaster-caption.txt), left off here: it links the old site (feelingprettyhome.vercel.app) instead of the shop board, has no numbered product list, and has 7 hashtags.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Tue Dec 29",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Tue Dec 29, time TBD"
+      },
+      {
+       "slug": "matte-black-kitchen-edit",
+       "title": "Matte Black Kitchen Edit",
+       "feed": "/ready/matte-black-kitchen-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Matte Black Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/matte-black-kitchen-edit\n\n1. Fellow Clyde Electric Kettle 1.5 Liter - matte black\n2. 10 Strawberry Street Marquis matte black ceramic canister set (3)\n3. LATCHHOOK matte black ceramic utensil holder\n4. Koville 16'' Black Marble Lazy Susan\n5. Restaurantware Rectangle Slate Platter\n6. YMXYJM Large Decorative Bowl (black)\n7. Vintage Black Taper Candle Holders Set of 4\n8. Large Round Black Vase with Pottery Look\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-matte-black-kitchen-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Tue Dec 29",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Tue Dec 29, time TBD"
       }
      ]
     },
     {
      "day": "Wed Dec 30",
-     "note": null,
+     "note": "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order.",
      "items": [
+      {
+       "slug": "elevated-kitchen-edit",
+       "title": "Elevated Kitchen Edit",
+       "feed": "/ready/elevated-kitchen-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Elevated Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/elevated-kitchen-edit\n\n1. Yedio Porcelain Cake Stand, 12 Inch Round Cake Stand Display, White | Stable Base, For Cakes, Cupcak\n2. Kitchen Utensil Holder, 7 Inches Large Ceramic Utensil Holder for Countertop, Lace Emboss Cooking Utensil Croc\n3. Deobath Large Decorative Bowl - Fruit Bowl for Kitchen Counter - Modern Decorative Bowl for Home Dec\n4. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n5. Marble charcuterie board: Acacia wood marble chopping board - suitable for kitchen, great gift for friends (wh\n6. Koville 16'' Black Marble Lazy Susan Marble Turntable for Kitchen Dinning, Lazy Susans Organizer for Cabinet,\n7. RedCall Universal Knife Block Without Knives - 14 Slot Wooden Knife Holder for Countertop, Large Bam\n8. DRESSOOS Wooden Bread Box Lid for Kitchen Counter, Bamboo Storage Organizer | Natural Bamboo Materia\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-elevated-kitchen-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Wed Dec 30",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Wed Dec 30, time TBD"
+      },
+      {
+       "slug": "mug-shelf-edit",
+       "title": "Mug Shelf Edit",
+       "feed": "/boards/mug-shelf-edit.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Mug Shelf Edit\nShop this board: https://fph-shop-next.vercel.app/b/mug-shelf-edit\n\n1. MORA Ceramic Large Latte Mug Set of 4, 16oz - Microwavable, Porcelain Coffee Cups With Big Hand\n2. Bosmarlin Ceramic Coffee Mug Set of 4, 17 Oz, Coffee Cups with Big Handle, Microwave Safe, Uniq\n3. DeeCoo Matte White Coffee Mugs Set of 4, 12 Ounce Mug with Handles, Ceramic Stoneware Catering\n4. JINGUS Coffee Mugs, 15 Ounce Coffee Cups Set of 6, Ceramic Mugs with Handle | Creamy White Coff\n5. MALACASA 16oz Ceramic Coffee Mugs Set of 4, Khaki White | Stackable Coffee Cups with Straight-S\n6. FUN ELEMENTS Coffee Mugs Set of 6, 12.8 oz Ceramic Speckled Coffee Cups Set | Artisan Speckled\n7. SANGO Anderson Black Coffee Mugs Set of 4, 16.5 oz Stoneware Coffee Mug Set, Big Ceramic Tea Cu\n8. Marble Creek Ceramic Campfire Mug, 15oz - Set of 4 (Sand)\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-mug-shelf-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. Image is the 2:3 (1000x1500) pin; no 4:5 crop exists on the box.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Wed Dec 30",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Wed Dec 30, time TBD"
+      },
       {
        "slug": "mcgee-and-co-vibes",
        "title": "McGee & Co. Vibes, Amazon Prices Reel (Week of reels, Day 6)",
@@ -1026,6 +1098,38 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "12:00 PM CT",
        "label": null,
        "when": "Wed Dec 30, 12:00 PM CT"
+      },
+      {
+       "slug": "light-oak-and-ivory-edit",
+       "title": "Light Oak & Ivory Edit",
+       "feed": "/ready/light-oak-ivory-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Light Oak & Ivory Edit\nShop this board: https://fph-shop-next.vercel.app/b/light-oak-and-ivory-edit\n\n1. Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bo\n2. HomePop 18\" Round Ottoman - Cream Boucle : Home & Kitchen\n3. Seagrass Storage Basket for Bathroom - Toilet Tank with Lid, Wicker Woven Narrow Basket for Organizi\n4. vancasso Sabine Ceramic Canister with Airtight Wood Lid - 36 oz Kitchen Storage Container for Coffee, Tea, Sug\n5. YESWOOD Small Vanity Stool with Backrest, Natural & White | Solid Oak Wood, Eco-Cloud Cover Upholste\n6. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n7. Battilo Cream White Ivory Throw Blanket for Couch, 51x 67 Inch, Woven Chenille Knit Throw Blanket for Chair, S\n8. Acacia Wood Serving Tray,13\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-light-oak-and-ivory-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Wed Dec 30",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Wed Dec 30, time TBD"
+      },
+      {
+       "slug": "organic-office",
+       "title": "Organic Office",
+       "feed": "/ready/organic-office-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Organic Office\nShop this board: https://fph-shop-next.vercel.app/b/organic-office\n\n1. Cream boucle shell swivel desk chair with armrests\n2. White geometric ceramic table lamp, linen shade\n3. KIRIGEN walnut-brown wood monitor riser 15.4\"\n4. Natural travertine tray 15x10\n5. Nekmit brown leather desk blotter 17x12\n6. MobileVision dark brown file folder organizer (5 slots)\n7. Jetec walnut pen/pencil holder, 6 compartments\n8. Walnut wireless charger stand (MagSafe-compatible)\n9. muso wood walnut & aluminum pen cup\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-organic-office",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Wed Dec 30",
+       "time": "Time TBD",
+       "label": null,
+       "when": "Wed Dec 30, time TBD"
       }
      ]
     },
@@ -1105,124 +1209,12 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
  "unscheduled": [
   {
    "n": null,
-   "slug": "bathroom-counter",
-   "title": "Bathroom Counter",
-   "feed": "/boards/bathroom-counter.png",
-   "story": null,
-   "caption": "Bathroom Counter\nShop this board: https://fph-shop-next.vercel.app/b/bathroom-counter\n\n1. Brighter Barns amber glass soap dispenser set + tray\n2. Brighter Barns matte black shampoo/conditioner/body wash set\n3. Koville Romano travertine vanity tray 12x8\n4. Kook embossed ivory ceramic canisters, bamboo lids (set of 3)\n5. Matte black tissue box cover with bamboo lid\n6. H Halston amber glass Q-tip jar, gold lid\n7. Ribbed smoke-grey glass apothecary jar, matte black lid\n8. YAUKPH black ribbed toothbrush holder\n9. Creative Home beige marble soap dish\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-bathroom-counter",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "coffee-bar-edit",
-   "title": "Coffee Bar Edit",
-   "feed": "/boards/coffee-bar-edit.png",
-   "story": null,
-   "caption": "Coffee Bar Edit\nShop this board: https://fph-shop-next.vercel.app/b/coffee-bar-edit\n\n1. TIWPAJS Glass Coffee Syrup Dispenser 10oz, Syrup Bottles with Ribbed Design, Gold Syrup Pump, Coffee Bar Acces\n2. Solid Walnut Coffee Pod Organizer, 35-Capacity Coffee Drawer with Removable Dividers & Child-Safe Rounded Edge\n3. MyLifeUNIT Mug Holder Tree, Coffee Cup Holder with 6 Hooks (Black) | Anti-slip padded bottom, space-saving com\n4. vancasso Sabine Ceramic Canister with Airtight Wood Lid - 36 oz Kitchen Storage Container for Coffee, Tea, Sug\n5. YumiPLUS Japanese Tea Cups, Small Espresso Cups, Speckle, 5.5OZ,Set of 4 | Handless Small Coffee Mugs, Vintage\n6. Fellow Clyde Electric Kettle 1.5 Liter - Fast Boil, Drip-Free Spout | Hot Water Tea Kettle for Tea & Coffee, S\n7. Acacia Wood Serving Tray,13\n8. jessie Ceramic Storage Containers with Airtight Seal Bamboo Lids Kitchen Canisters for Tea Spice Seasoning Sug\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-coffee-bar-edit",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "elevated-kitchen-edit",
-   "title": "Elevated Kitchen Edit",
-   "feed": "/boards/elevated-kitchen-edit.png",
-   "story": null,
-   "caption": "Elevated Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/elevated-kitchen-edit\n\n1. Yedio Porcelain Cake Stand, 12 Inch Round Cake Stand Display, White | Stable Base, For Cakes, Cupcak\n2. Kitchen Utensil Holder, 7 Inches Large Ceramic Utensil Holder for Countertop, Lace Emboss Cooking Utensil Croc\n3. Deobath Large Decorative Bowl - Fruit Bowl for Kitchen Counter - Modern Decorative Bowl for Home Dec\n4. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n5. Marble charcuterie board: Acacia wood marble chopping board - suitable for kitchen, great gift for friends (wh\n6. Koville 16'' Black Marble Lazy Susan Marble Turntable for Kitchen Dinning, Lazy Susans Organizer for Cabinet,\n7. RedCall Universal Knife Block Without Knives - 14 Slot Wooden Knife Holder for Countertop, Large Bam\n8. DRESSOOS Wooden Bread Box Lid for Kitchen Counter, Bamboo Storage Organizer | Natural Bamboo Materia\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-elevated-kitchen-edit",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
    "slug": "fall-neutral-decor",
    "title": "Fall Neutral Decor",
    "feed": "/boards/fall-neutral-decor.png",
    "story": null,
    "caption": "Fall Neutral Decor\nShop this board: https://fph-shop-next.vercel.app/b/fall-neutral-decor\n\n1. Winlyn 10 Pcs Assorted Artificial Black Pumpkins Decorative Halloween Pumpkins Black Faux Pumpkins Foam Pumpki\n2. Woration 8pcs Artificial Velvet Brown & Champagne Fabric Pumpkins Decor | Fake handmade foam pumpkins, autumn\n3. AELS Modern Ceramic Pumpkins Fall Decor Indoor, Cozy Farmhouse Tabletop Decorations, Artificial Pumpkins Decor\n4. NLBTW Black Candlestick Holders, Set of 3 Tall Metal Taper Candle Holder\n5. CozeCube Caramel Brown Seed Stitch Throw Blanket 50\"x60\", Farmhouse Decor | Blanket for Couch, Soft\n6. Pallene Chenille Soft Brown Throw Pillow Cover 18x18 Set of 2 | Fall Decorative Velvet Pillow Covers with Stit\n7. 2Pcs Black Maple Leaf Garland Halloween Artificial Fall Leave Vines | 11.8FT, Fall Floral Garlands Thanksgivin\n8. Bpole Fall Dried Flower Bouquet,92Pcs11-13inch Boho Pampas Grass Home Decor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
    "postedKey": "fph-posted-fall-neutral-decor",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "housewarming-gifts-that-look-expensive",
-   "title": "Housewarming Gifts That Look Expensive",
-   "feed": "/boards/housewarming-gifts-that-look-expensive.png",
-   "story": null,
-   "caption": "Housewarming Gifts That Look Expensive\nShop this board: https://fph-shop-next.vercel.app/b/housewarming-gifts-that-look-expensive\n\n1. Walnut Wood Serving Tray with Gold Metal Handles, 15.75\"\n2. Tall Matte Black Ceramic Vase (Ella)\n3. White Marble Cheese & Charcuterie Board, 8x12\"\n4. Large Sandstone White Ceramic Vase, 10.8\"\n5. Lenox Curva Luxe Smoke All-Purpose Wine Glasses, Set of 4\n6. Walnut Valet / Catchall Tray\n7. Brown Emperador Marble Coasters, Set of 4\n8. HofferRuffer Travertine Candlestick Holders, Set of 2\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-housewarming-gifts-that-look-expensive",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "light-oak-and-ivory-edit",
-   "title": "Light Oak & Ivory Edit",
-   "feed": "/boards/light-oak-and-ivory-edit.png",
-   "story": null,
-   "caption": "Light Oak & Ivory Edit\nShop this board: https://fph-shop-next.vercel.app/b/light-oak-and-ivory-edit\n\n1. Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bo\n2. HomePop 18\" Round Ottoman - Cream Boucle : Home & Kitchen\n3. Seagrass Storage Basket for Bathroom - Toilet Tank with Lid, Wicker Woven Narrow Basket for Organizi\n4. vancasso Sabine Ceramic Canister with Airtight Wood Lid - 36 oz Kitchen Storage Container for Coffee, Tea, Sug\n5. YESWOOD Small Vanity Stool with Backrest, Natural & White | Solid Oak Wood, Eco-Cloud Cover Upholste\n6. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n7. Battilo Cream White Ivory Throw Blanket for Couch, 51x 67 Inch, Woven Chenille Knit Throw Blanket for Chair, S\n8. Acacia Wood Serving Tray,13\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-light-oak-and-ivory-edit",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "matte-black-kitchen-edit",
-   "title": "Matte Black Kitchen Edit",
-   "feed": "/boards/matte-black-kitchen-edit.png",
-   "story": null,
-   "caption": "Matte Black Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/matte-black-kitchen-edit\n\n1. Fellow Clyde Electric Kettle 1.5 Liter - matte black\n2. 10 Strawberry Street Marquis matte black ceramic canister set (3)\n3. LATCHHOOK matte black ceramic utensil holder\n4. Koville 16'' Black Marble Lazy Susan\n5. Restaurantware Rectangle Slate Platter\n6. YMXYJM Large Decorative Bowl (black)\n7. Vintage Black Taper Candle Holders Set of 4\n8. Large Round Black Vase with Pottery Look\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-matte-black-kitchen-edit",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "mug-shelf-edit",
-   "title": "Mug Shelf Edit",
-   "feed": "/boards/mug-shelf-edit.png",
-   "story": null,
-   "caption": "Mug Shelf Edit\nShop this board: https://fph-shop-next.vercel.app/b/mug-shelf-edit\n\n1. MORA Ceramic Large Latte Mug Set of 4, 16oz - Microwavable, Porcelain Coffee Cups With Big Hand\n2. Bosmarlin Ceramic Coffee Mug Set of 4, 17 Oz, Coffee Cups with Big Handle, Microwave Safe, Uniq\n3. DeeCoo Matte White Coffee Mugs Set of 4, 12 Ounce Mug with Handles, Ceramic Stoneware Catering\n4. JINGUS Coffee Mugs, 15 Ounce Coffee Cups Set of 6, Ceramic Mugs with Handle | Creamy White Coff\n5. MALACASA 16oz Ceramic Coffee Mugs Set of 4, Khaki White | Stackable Coffee Cups with Straight-S\n6. FUN ELEMENTS Coffee Mugs Set of 6, 12.8 oz Ceramic Speckled Coffee Cups Set | Artisan Speckled\n7. SANGO Anderson Black Coffee Mugs Set of 4, 16.5 oz Stoneware Coffee Mug Set, Big Ceramic Tea Cu\n8. Marble Creek Ceramic Campfire Mug, 15oz - Set of 4 (Sand)\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-mug-shelf-edit",
-   "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
-   "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "organic-office",
-   "title": "Organic Office",
-   "feed": "/boards/organic-office.png",
-   "story": null,
-   "caption": "Organic Office\nShop this board: https://fph-shop-next.vercel.app/b/organic-office\n\n1. Cream boucle shell swivel desk chair with armrests\n2. White geometric ceramic table lamp, linen shade\n3. KIRIGEN walnut-brown wood monitor riser 15.4\"\n4. Natural travertine tray 15x10\n5. Nekmit brown leather desk blotter 17x12\n6. MobileVision dark brown file folder organizer (5 slots)\n7. Jetec walnut pen/pencil holder, 6 compartments\n8. Walnut wireless charger stand (MagSafe-compatible)\n9. muso wood walnut & aluminum pen cup\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-organic-office",
    "group": "Approved on the older site as Coming soon (not in TO SCHEDULE yet)",
    "notice": "No original posting caption was on file. This is the shop title, link, and product list only — add Gina’s intro and hashtags before posting if she wants them.",
    "when": null,

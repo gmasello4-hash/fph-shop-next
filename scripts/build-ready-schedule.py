@@ -71,10 +71,10 @@ def main() -> int:
                 "kind": "reel", "caption": read(FB / "almost-the-weekend-reel-12s" / "caption.txt"),
                 "postedKey": "fph-posted-almost-the-weekend-reel"}
 
-    def coming_post(slug: str, feed: str) -> dict:
+    def coming_post(slug: str, feed: str, extra_notice: str = "") -> dict:
         r = next(x for x in old if x["slug"] == slug and (x.get("group") or "").startswith("Approved on the older site"))
         return dict(post_card(slug, r["title"], feed, r["caption"], r.get("postedKey")),
-                    notice="No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.")
+                    notice="No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting." + extra_notice)
 
     def pink_post() -> dict:
         cap = read(FB / "the-pink-edit" / "caption.txt").split("\nPinterest title:")[0].strip() + "\n"
@@ -145,6 +145,19 @@ def main() -> int:
         "pink": pink_post,
         "burgundy": lambda: dict(file_post("the-burgundy-edit-gifts", "The Burgundy Edit", "/ready/the-burgundy-edit-gifts-post.png", FB / "the-burgundy-edit-gifts" / "caption.txt"),
                                   notice="Image is the approved square 1080x1080 arch post; no 4:5 version exists on the box."),
+        "camelDup": lambda: dict(cards["camel"](),
+                                  postedKey="fph-posted-the-camel-edit-gifts-dec27",
+                                  notice="Possible duplicate: The Camel Edit is already scheduled Wed Dec 16, 11:00 AM CT. There is only one Camel board on the shop (the-camel-edit-gifts). No time was given for this slot. Check with Gina before posting so it does not go out twice."),
+        "bathcounter": lambda: coming_post("bathroom-counter", "/ready/bathroom-counter-post.png"),
+        "coffeebaredit": lambda: coming_post("coffee-bar-edit", "/ready/coffee-bar-edit-post.png"),
+        "housewarming": lambda: coming_post("housewarming-gifts-that-look-expensive", "/ready/housewarming-gifts-that-look-expensive-post.png",
+                                             extra_notice=" An older caption is on file (/workspace/fph-manual-post-kit/42-fph-housewarming-gifts-expensive-taupe-plaster-caption.txt), left off here: it links the old site (feelingprettyhome.vercel.app) instead of the shop board, has no numbered product list, and has 7 hashtags."),
+        "matteblack": lambda: coming_post("matte-black-kitchen-edit", "/ready/matte-black-kitchen-edit-post.png"),
+        "elevkitchen": lambda: coming_post("elevated-kitchen-edit", "/ready/elevated-kitchen-edit-post.png"),
+        "mugshelf": lambda: coming_post("mug-shelf-edit", "/boards/mug-shelf-edit.png",
+                                         extra_notice=" Image is the 2:3 (1000x1500) pin; no 4:5 crop exists on the box."),
+        "lightoak": lambda: coming_post("light-oak-and-ivory-edit", "/ready/light-oak-ivory-edit-post.png"),
+        "organicoffice": lambda: coming_post("organic-office", "/ready/organic-office-post.png"),
     }
 
     confirmed = [
@@ -157,17 +170,16 @@ def main() -> int:
         ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
         ("Wed Dec 23", [("7am", "anthro"), ("11am", "midweek"), ("3pm", "college"), ("7pm", "teenboy")], None),
         ("Thu Dec 24", [("7am", "guest"), ("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide"), ("7pm", "hosting")], None),
-        ("Fri Dec 25", [("7am", "aritzia"), ("3pm", "bar"), ("7pm", "choccherry")], None),
+        ("Fri Dec 25", [("7am", "aritzia"), ("11am", "kitchen"), ("3pm", "bar"), ("7pm", "choccherry")], "Noon Reel slot empty — Candle Glow Reel skipped."),
         ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel"), ("3pm", "pink"), ("7pm", "burgundy")], None),
-        ("Sun Dec 27", [("7am", "collected"), ("11am", "darkfem")], None),
+        ("Sun Dec 27", [("7am", "collected"), ("11am", "darkfem")], "Noon Reel slot empty — Wild at Home Reel skipped."),
         ("Mon Dec 28", [("7am", "monday")], None),
     ]
     waiting = [
-        ("Fri Dec 25", [("11am", "kitchen"), ("12pm", "candleReel")], None),
-        ("Sun Dec 27", [("12pm", "wildReel"), ("3pm", "rl239")], None),
-        ("Mon Dec 28", [("12pm", "prowlReel"), ("7pm", "mcgee")], None),
-        ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel")], None),
-        ("Wed Dec 30", [("12pm", "mcgeeReel")], None),
+        ("Sun Dec 27", [("3pm", "rl239"), ("TBD", "camelDup", "duplicate of Wed Dec 16 11am")], None),
+        ("Mon Dec 28", [("TBD", "coffeebaredit"), ("12pm", "prowlReel"), ("TBD", "bathcounter"), ("7pm", "mcgee")], "No times were given for Coffee Bar Edit or Bathroom Counter; they are listed in Gina's order."),
+        ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel"), ("TBD", "housewarming"), ("TBD", "matteblack")], "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order."),
+        ("Wed Dec 30", [("TBD", "elevkitchen"), ("TBD", "mugshelf"), ("12pm", "mcgeeReel"), ("TBD", "lightoak"), ("TBD", "organicoffice")], "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order."),
         ("Thu Dec 31", [("12pm", "latteReel")], None),
         ("Fri Jan 1", [("11am", "friday")], None),
     ]
@@ -195,9 +207,13 @@ def main() -> int:
                     problems.append(f"{c['title']}: missing caption")
                 if c["kind"] == "post":
                     used_slugs_posts.add(c["slug"])
-                time = {"7am": "7:00 AM", "11am": "11:00 AM", "12pm": "12:00 PM", "3pm": "3:00 PM", "7pm": "7:00 PM"}[t]
-                c.update({"section": section_name, "day": day, "time": f"{time} CT", "label": label,
-                          "when": f"{day}, {time} CT"})
+                if t == "TBD":
+                    c.update({"section": section_name, "day": day, "time": "Time TBD", "label": label,
+                              "when": f"{day}, time TBD"})
+                else:
+                    time = {"7am": "7:00 AM", "11am": "11:00 AM", "12pm": "12:00 PM", "3pm": "3:00 PM", "7pm": "7:00 PM"}[t]
+                    c.update({"section": section_name, "day": day, "time": f"{time} CT", "label": label,
+                              "when": f"{day}, {time} CT"})
                 items.append(c)
             out_days.append({"day": day, "note": note, "items": items})
         return {"section": section_name, "days": out_days}
