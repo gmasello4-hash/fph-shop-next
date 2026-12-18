@@ -71,6 +71,16 @@ def main() -> int:
                 "kind": "reel", "caption": read(FB / "almost-the-weekend-reel-12s" / "caption.txt"),
                 "postedKey": "fph-posted-almost-the-weekend-reel"}
 
+    def coming_post(slug: str, feed: str) -> dict:
+        r = next(x for x in old if x["slug"] == slug and (x.get("group") or "").startswith("Approved on the older site"))
+        return dict(post_card(slug, r["title"], feed, r["caption"], r.get("postedKey")),
+                    notice="No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.")
+
+    def pink_post() -> dict:
+        cap = read(FB / "the-pink-edit" / "caption.txt").split("\nPinterest title:")[0].strip() + "\n"
+        return dict(post_card("the-pink-edit", "The Pink Edit", "/ready/the-pink-edit-post.png", cap),
+                    notice="Caption as on file, unchanged (Pinterest title/description lines left off): no “Shop this board” link or title line, product links are full Amazon URLs, #ad sits on the hashtag line, and the hashtags include #holidaygiftguide. The image is the approved square 1080x1080 post; no 4:5 version exists on the box.")
+
     S = Q / "still-to-post-captions"
     cards = {
         "black": lambda: file_post("the-black-edit-gifts", "The Black Edit", "/ready/the-black-edit-gifts-post.png", FB / "the-black-edit-gifts/caption.txt"),
@@ -130,6 +140,11 @@ def main() -> int:
         "mcgeeReel": lambda: week_reel(6, "McGee & Co. Vibes, Amazon Prices Reel (Week of reels, Day 6)"),
         "latteReel": lambda: week_reel(7, "The Latte Girl Wishlist Reel (Week of reels, Day 7)"),
         "friday": lambda: from_ready_post("friday-clocked-out"),
+        "guest": lambda: coming_post("luxury-guest-room", "/ready/luxury-guest-room-post.png"),
+        "hosting": lambda: coming_post("neutral-hosting", "/ready/neutral-hosting-post.png"),
+        "pink": pink_post,
+        "burgundy": lambda: dict(file_post("the-burgundy-edit-gifts", "The Burgundy Edit", "/ready/the-burgundy-edit-gifts-post.png", FB / "the-burgundy-edit-gifts" / "caption.txt"),
+                                  notice="Image is the approved square 1080x1080 arch post; no 4:5 version exists on the box."),
     }
 
     confirmed = [
@@ -141,15 +156,15 @@ def main() -> int:
         ("Mon Dec 21", [("7am", "rl"), ("11am", "zara"), ("3pm", "soho"), ("7pm", "chapter")], None),
         ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
         ("Wed Dec 23", [("7am", "anthro"), ("11am", "midweek"), ("3pm", "college"), ("7pm", "teenboy")], None),
-        ("Thu Dec 24", [("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide")], None),
-        ("Fri Dec 25", [("7am", "aritzia")], None),
-        ("Sun Dec 27", [("7am", "collected")], None),
+        ("Thu Dec 24", [("7am", "guest"), ("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide"), ("7pm", "hosting")], None),
+        ("Fri Dec 25", [("7am", "aritzia"), ("3pm", "bar"), ("7pm", "choccherry")], None),
+        ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel"), ("3pm", "pink"), ("7pm", "burgundy")], None),
+        ("Sun Dec 27", [("7am", "collected"), ("11am", "darkfem")], None),
         ("Mon Dec 28", [("7am", "monday")], None),
     ]
     waiting = [
-        ("Fri Dec 25", [("11am", "kitchen"), ("12pm", "candleReel"), ("3pm", "bar"), ("7pm", "choccherry")], None),
-        ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel")], None),
-        ("Sun Dec 27", [("11am", "darkfem"), ("12pm", "wildReel"), ("3pm", "rl239")], None),
+        ("Fri Dec 25", [("11am", "kitchen"), ("12pm", "candleReel")], None),
+        ("Sun Dec 27", [("12pm", "wildReel"), ("3pm", "rl239")], None),
         ("Mon Dec 28", [("12pm", "prowlReel"), ("7pm", "mcgee")], None),
         ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel")], None),
         ("Wed Dec 30", [("12pm", "mcgeeReel")], None),
@@ -208,6 +223,8 @@ def main() -> int:
             continue
         if g.startswith("Week of reels"):
             continue  # all 7 week reels are in the waiting section
+        if g.startswith("Approved on the older site") and r["slug"] in used_slugs_posts:
+            continue  # now scheduled (e.g. Luxury Guest Room, Neutral Hosting)
         rr = dict(r)
         rr["section"] = "Not scheduled yet"
         unscheduled.append(rr)
