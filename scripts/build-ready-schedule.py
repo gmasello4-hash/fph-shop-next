@@ -245,6 +245,13 @@ def main() -> int:
         rr["section"] = "Not scheduled yet"
         unscheduled.append(rr)
 
+    # Newly approved boards not yet scheduled (Gina approved The Luxury Bath Edit, batch 138 v7, Dec 21, 2026 1:14 PM CT).
+    unscheduled.append({"n": None, "slug": "the-luxury-bath-edit", "title": "The Luxury Bath Edit",
+                        "feed": "/ready/the-luxury-bath-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-luxury-bath-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-luxury-bath-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"

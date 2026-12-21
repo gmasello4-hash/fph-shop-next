@@ -1234,6 +1234,19 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-luxury-bath-edit",
+   "title": "The Luxury Bath Edit",
+   "feed": "/ready/the-luxury-bath-edit-post.png",
+   "story": null,
+   "caption": "Little details. Five-star feeling. ✨\n\nYou don't need a full remodel to give your bathroom that quiet, boutique-hotel luxury. Swap in warm antique brass, amber glass, carved marble, and plush Turkish cotton — every single piece here is an Amazon find that elevates your everyday routine:\n\nThe Luxury Bath Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-luxury-bath-edit\n\n1. White Waffle Bathrobe\n2. Cordless Antique Brass Table Lamp\n3. Jo Malone Lime Basil & Mandarin Diffuser\n4. Amber Etched Glass Canister with Matte Black Lid\n5. Taupe Turkish Cotton Towel Set\n6. Natural Beechwood Spa Dry Brush\n7. Square Amber Glass Soap Dispenser with Brushed Gold Pump\n8. Carved Round Marble Vanity Tray\n\nComment BATH or tap the link in bio to shop the full edit. 🤍\n\n#feelingprettyhome #luxurybathroom #bathroomdecor #amazonhomefinds #boutiquehotelstyle\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-luxury-bath-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

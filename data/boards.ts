@@ -2,6 +2,45 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-luxury-bath-edit",
+  "title": "The Luxury Bath Edit",
+  "image": "/boards/the-luxury-bath-edit.png",
+  "items": [
+    {
+      "name": "Superior Waffle Weave Cotton Unisex Bathrobe, white",
+      "url": "https://www.amazon.com/dp/B01DMV2Z8I?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Adesso 15\" Cordless Antique Brass Touch Table Lamp",
+      "url": "https://www.amazon.com/dp/B0DGRNWTBQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Jo Malone London Lime Basil & Mandarin Reed Diffuser",
+      "url": "https://www.amazon.com/dp/B007YK1JZO?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Indecor Home Amber Translucent Apothecary Etched Geometric Grid Glass Jar with Matte Black Metal Lid",
+      "url": "https://www.amazon.com/dp/B0D64LNP7R?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Madison Park 600 GSM Turkish Cotton Towel Set, Taupe",
+      "url": "https://www.amazon.com/dp/B074ZLG132?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Hydrea London Natural Beechwood Dry Body Brush",
+      "url": "https://www.amazon.com/dp/B003ZYI7HQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Kmeino Square Amber Glass Soap Dispenser with Brushed Gold Pump",
+      "url": "https://www.amazon.com/dp/B0G5WLVXGP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Creative Co-Op Round Carved Marble Vanity Tray",
+      "url": "https://www.amazon.com/dp/B084LLCN3S?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "its-in-the-bag",
   "title": "It's in the Bag",
   "image": "/boards/its-in-the-bag.png",
