@@ -257,6 +257,14 @@ def main() -> int:
                         "postedKey": "fph-posted-the-luxury-bath-edit", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved The European Apartment (batch 242 v2, Dec 21, 2026 4:20 PM CT).
+    unscheduled.append({"n": None, "slug": "the-european-apartment", "title": "The European Apartment",
+                        "feed": "/ready/the-european-apartment-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-european-apartment-caption.txt"),
+                        "postedKey": "fph-posted-the-european-apartment", "group": "Approved, not scheduled yet",
+                        "notice": "All 9 items are third-party sellers; check stock on item 8 (Marble Pedestal Bowl) before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"

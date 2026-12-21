@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-european-apartment",
+  "title": "The European Apartment",
+  "image": "/boards/the-european-apartment.png",
+  "items": [
+    {
+      "name": "Paris Bridge Framed Art (WHASAYART vintage gold framed print, Les Bains du Pont-Neuf)",
+      "url": "https://www.amazon.com/dp/B0G6Z1FS68?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ornate Gold Arched Mirror (Micasso vintage gold baroque arched mirror, 40x29)",
+      "url": "https://www.amazon.com/dp/B0DDB877VZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoky Blue Velvet Pillow Cover, Dusty Blue with cream piping",
+      "url": "https://www.amazon.com/dp/B0HDCRTS1J?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass Cordless Lamp (gold cordless rechargeable table lamp, pleated beige shade)",
+      "url": "https://www.amazon.com/dp/B0DMV9V47L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Striped Cardigan, cream with black stripes, gold buttons",
+      "url": "https://www.amazon.com/dp/B0CB66NXPC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cap-Toe Ballet Flats (Modatope, beige with black cap toe)",
+      "url": "https://www.amazon.com/dp/B0DBHDT817?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Espresso Cup & Saucer, embossed scalloped white porcelain with gold trim, 3 oz",
+      "url": "https://www.amazon.com/dp/B0FSKDJBVC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marble Pedestal Bowl (Shorken black marble footed pedestal bowl)",
+      "url": "https://www.amazon.com/dp/B0F88YKCCP?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black Croc Top-Handle Bag (Victoria Hyde, black croc embossed, gold turn-lock)",
+      "url": "https://www.amazon.com/dp/B0B1DFH87Q?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-luxury-bath-edit",
   "title": "The Luxury Bath Edit",
   "image": "/boards/the-luxury-bath-edit.png",
