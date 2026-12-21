@@ -145,9 +145,6 @@ def main() -> int:
         "pink": pink_post,
         "burgundy": lambda: dict(file_post("the-burgundy-edit-gifts", "The Burgundy Edit", "/ready/the-burgundy-edit-gifts-post.png", FB / "the-burgundy-edit-gifts" / "caption.txt"),
                                   notice="Image is the approved square 1080x1080 arch post; no 4:5 version exists on the box."),
-        "camelDup": lambda: dict(cards["camel"](),
-                                  postedKey="fph-posted-the-camel-edit-gifts-dec27",
-                                  notice="Possible duplicate: The Camel Edit is already scheduled Wed Dec 16, 11:00 AM CT. There is only one Camel board on the shop (the-camel-edit-gifts). No time was given for this slot. Check with Gina before posting so it does not go out twice."),
         "bathcounter": lambda: coming_post("bathroom-counter", "/ready/bathroom-counter-post.png"),
         "coffeebaredit": lambda: coming_post("coffee-bar-edit", "/ready/coffee-bar-edit-post.png"),
         "housewarming": lambda: coming_post("housewarming-gifts-that-look-expensive", "/ready/housewarming-gifts-that-look-expensive-post.png",
@@ -161,12 +158,10 @@ def main() -> int:
     }
 
     confirmed = [
-        ("Wed Dec 16", [("7am", "black"), ("11am", "camel"), ("12pm", "offduty"), ("3pm", "olive"), ("7pm", "espresso")], None),
-        ("Thu Dec 17", [("7am", "navy"), ("12pm", "expkitchen"), ("3pm", "footballmom")], "Plum Edit 11am is a duplicate: delete it in the app (not a post)."),
-        ("Fri Dec 18", [("7am", "toucholive"), ("11am", "afterdark"), ("12pm", "coolmom"), ("3pm", "bag"), ("7pm", "brrr")], None),
-        ("Sat Dec 19", [("7am", "hangover"), ("11am", "slate"), ("12pm", "coffeebar"), ("3pm", "newyear")], None),
-        ("Sun Dec 20", [("7am", "entry"), ("11am", "westelm"), ("12pm", "bookish"), ("3pm", "pottery"), ("7pm", "cb2", "unconfirmed")], None),
-        ("Mon Dec 21", [("7am", "rl"), ("11am", "zara"), ("3pm", "soho"), ("7pm", "chapter")], None),
+        # Dec 21, 2026 (Gina via Side Hustle): already-posted items removed from /ready; Wed Dec 16-Fri Dec 18 are now empty and dropped.
+        ("Sat Dec 19", [("7am", "hangover"), ("12pm", "coffeebar"), ("3pm", "newyear")], None),
+        ("Sun Dec 20", [("12pm", "bookish")], None),
+        ("Mon Dec 21", [("3pm", "soho"), ("7pm", "chapter")], None),
         ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
         ("Wed Dec 23", [("7am", "anthro"), ("11am", "midweek"), ("3pm", "college"), ("7pm", "teenboy")], None),
         ("Thu Dec 24", [("7am", "guest"), ("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide"), ("7pm", "hosting")], None),
@@ -176,7 +171,7 @@ def main() -> int:
         ("Mon Dec 28", [("7am", "monday")], None),
     ]
     waiting = [
-        ("Sun Dec 27", [("3pm", "rl239"), ("TBD", "camelDup", "duplicate of Wed Dec 16 11am")], None),
+        ("Sun Dec 27", [("3pm", "rl239"), ("TBD", "camel")], None),
         ("Mon Dec 28", [("TBD", "coffeebaredit"), ("12pm", "prowlReel"), ("TBD", "bathcounter"), ("7pm", "mcgee")], "No times were given for Coffee Bar Edit or Bathroom Counter; they are listed in Gina's order."),
         ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel"), ("TBD", "housewarming"), ("TBD", "matteblack")], "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order."),
         ("Wed Dec 30", [("TBD", "elevkitchen"), ("TBD", "mugshelf"), ("12pm", "mcgeeReel"), ("TBD", "lightoak"), ("TBD", "organicoffice")], "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order."),
@@ -230,8 +225,18 @@ def main() -> int:
     ]:
         posted.append({"slug": slug, "title": f"{title} (Leopard Diaries {n})", "feed": feed, "url": f"{SITE}/b/{slug}"})
 
+    # Already posted and removed from /ready (Dec 21, 2026). Their /b/<slug> shop pages stay live.
+    removed_posted = {
+        "the-black-edit-gifts", "the-off-duty-it-girl", "the-olive-edit", "the-espresso-edit-gifts",
+        "the-navy-edit", "the-expensive-looking-kitchen", "the-football-mom-edit", "a-touch-of-olive",
+        "after-dark", "the-cool-mom-starter-pack", "its-in-the-bag", "cozy-and-moody-brrr-basket",
+        "a-clean-slate", "winter-entryway", "west-elm-warm-tones", "pottery-barn-fireside",
+        "cb2-after-dark", "ralph-lauren-library", "zara-home-kitchen",
+    }
     unscheduled = []
     for r in old:
+        if r["slug"] in removed_posted:
+            continue  # posted; keep off /ready
         g = r.get("group") or ""
         if g == "Still to post" and r["slug"] in ("dressed-to-prowl", "wildest-wishes", "naturally-wild"):
             continue  # Leopard Diaries posts -> Posted
