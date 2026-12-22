@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-soft-glow-edit",
+  "title": "The Soft Glow Edit",
+  "image": "/boards/the-soft-glow-edit.png",
+  "items": [
+    {
+      "name": "Champagne Cordless Table Lamp",
+      "url": "https://www.amazon.com/dp/B0F93F4BRY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amber Ribbed Glass Table Lamp",
+      "url": "https://www.amazon.com/dp/B0FRGD2LGG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Glass Wall Sconce",
+      "url": "https://www.amazon.com/dp/B0CTCNNCJH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mini Antique Brass Cordless Lamp",
+      "url": "https://www.amazon.com/dp/B0DZ64WZMM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Wireless Picture Light",
+      "url": "https://www.amazon.com/dp/B0BWFK38SL?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Dimmable Plug-In Sconce",
+      "url": "https://www.amazon.com/dp/B0D84CXL33?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Ribbed Glass Pendant",
+      "url": "https://www.amazon.com/dp/B0GHN69RWG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass Rechargeable Wall Sconce, Amber Ribbed Glass (set of 2)",
+      "url": "https://www.amazon.com/dp/B0GZGY6SKJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Cordless Pleated-Shade Lamp (2-pack)",
+      "url": "https://www.amazon.com/dp/B0FJS5MF25?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-hardware-edit",
   "title": "The Hardware Edit",
   "image": "/boards/the-hardware-edit.png",

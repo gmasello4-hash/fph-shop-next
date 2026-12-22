@@ -1029,6 +1029,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-soft-glow-edit",
+   "title": "The Soft Glow Edit",
+   "feed": "/ready/the-soft-glow-edit-post.png",
+   "story": null,
+   "caption": "Expensive-looking homes rarely have the big light on. Cordless lamps, picture lights and smoked glass sconces in amber and champagne layer in that soft, warm glow that makes every room feel more inviting.\n\nShop the look through the link in bio.\n\nThe Soft Glow Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-soft-glow-edit\n\n1. Champagne Cordless Table Lamp\n2. Amber Ribbed Glass Table Lamp\n3. Smoked Glass Wall Sconce\n4. Mini Antique Brass Cordless Lamp\n5. Antique Brass Wireless Picture Light\n6. Gold Dimmable Plug-In Sconce\n7. Smoked Ribbed Glass Pendant\n8. Brass Rechargeable Wall Sconce, Amber Ribbed Glass (set of 2)\n9. Gold Cordless Pleated-Shade Lamp (2-pack)\n\n#AmazonHome #AmbientLighting #CozyHome #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-soft-glow-edit",
+   "group": "Approved, not scheduled yet",
+   "notice": "Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

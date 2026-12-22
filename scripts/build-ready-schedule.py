@@ -307,6 +307,13 @@ def main() -> int:
                         "postedKey": "fph-posted-the-hardware-edit", "group": "Approved, not scheduled yet",
                         "notice": "Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Soft Glow Edit (Expensive Details Series 02/06, batch 272, 4:5), Dec 22, 2026 5:00 PM CT.
+    unscheduled.append({"n": None, "slug": "the-soft-glow-edit", "title": "The Soft Glow Edit",
+                        "feed": "/ready/the-soft-glow-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-soft-glow-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-soft-glow-edit", "group": "Approved, not scheduled yet",
+                        "notice": "Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
