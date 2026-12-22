@@ -2,6 +2,41 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "moody-paneled-dining-room",
+  "title": "Moody Paneled Dining Room",
+  "image": "/boards/moody-paneled-dining-room.png",
+  "items": [
+    {
+      "name": "Fluted Natural Oak Oval Dining Table (T4TREAM 63\" fluted oval dining table for 4-6, natural oak, double fluted pedestal base)",
+      "url": "https://www.amazon.com/dp/B0G6SY35WD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tiered Alabaster and Gold Chandelier (XYLLIFY modern alabaster round chandelier, 2-tier gold drum pendant)",
+      "url": "https://www.amazon.com/dp/B0GWCJQR2Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Natural Wood and Brown Velvet Dining Armchairs, Set of 2 (Meridian Furniture Sacha velvet and rubberwood dining chair, brown velvet, natural fluted wood frame)",
+      "url": "https://www.amazon.com/dp/B0DSCFH9LR?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Fluted Oak Sideboard / Buffet (Evermagin 67\" fluted oak buffet cabinet with storage)",
+      "url": "https://www.amazon.com/dp/B0F66322VL?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Cylinder Table Lamp with White Drum Shade (Henn&Hart 24\" modern 1-light table lamp, gold)",
+      "url": "https://www.amazon.com/dp/B0F39YZZSB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Bronze Ceramic Urn Vase, large round ceramic vase for table decor",
+      "url": "https://www.amazon.com/dp/B0HKJW2LMK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold-Framed Moody Landscape Art, vintage gold framed river scenery oil painting canvas print",
+      "url": "https://www.amazon.com/dp/B0GRN8BDSD?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "moody-entryway-room",
   "title": "Moody Entryway",
   "image": "/boards/moody-entryway-room.png",

@@ -953,6 +953,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "moody-paneled-dining-room",
+   "title": "Moody Paneled Dining Room",
+   "feed": "/ready/moody-paneled-dining-room-post.png",
+   "story": null,
+   "caption": "Dinner, but make it moody. 🤎 Charcoal paneled walls, a fluted natural oak oval table on sculpted pedestals, and a glowing tiered alabaster chandelier overhead. Brown velvet armchairs in warm natural wood pull up all around, while a fluted oak sideboard holds a gold cylinder lamp beneath vintage gold-framed landscape art. An antique bronze urn filled with olive branches and soft candlelight finish the look.\n\nMoody Paneled Dining Room\nShop this board: https://fph-shop-next.vercel.app/b/moody-paneled-dining-room\n\n1. Fluted Natural Oak Oval Dining Table\n2. Tiered Alabaster and Gold Chandelier\n3. Natural Wood and Brown Velvet Dining Armchairs\n4. Fluted Oak Sideboard\n5. Gold Cylinder Table Lamp with White Drum Shade\n6. Antique Bronze Ceramic Urn Vase\n7. Gold-Framed Moody Landscape Art\n\n#diningroomdecor #moodyinteriors #flutedfurniture #organicmodern #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-moody-paneled-dining-room",
+   "group": "Approved, not scheduled yet",
+   "notice": "5 of 7 items are third-party sellers (armchairs and lamp are sold by Amazon); check stock on item 1 (Fluted Natural Oak Oval Dining Table) before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

@@ -272,6 +272,13 @@ def main() -> int:
                         "postedKey": "fph-posted-moody-entryway-room", "group": "Approved, not scheduled yet",
                         "notice": "All 7 items are third-party sellers; check stock on item 4 (Woven Rattan Wall Sconces) and item 5 (Aged Terracotta Vase) before posting.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Moody Paneled Dining Room (Room Board 03, Dec 21, 2026 7:58 PM CT).
+    unscheduled.append({"n": None, "slug": "moody-paneled-dining-room", "title": "Moody Paneled Dining Room",
+                        "feed": "/ready/moody-paneled-dining-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "moody-paneled-dining-room-caption.txt"),
+                        "postedKey": "fph-posted-moody-paneled-dining-room", "group": "Approved, not scheduled yet",
+                        "notice": "5 of 7 items are third-party sellers (armchairs and lamp are sold by Amazon); check stock on item 1 (Fluted Natural Oak Oval Dining Table) before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
