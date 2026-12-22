@@ -300,6 +300,13 @@ def main() -> int:
                         "caption": read(ROOT / "scripts" / "the-kitchen-little-luxuries-reel-caption.txt"),
                         "postedKey": "fph-posted-the-kitchen-little-luxuries-reel-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Hardware Edit (Expensive Details Series 01/06, batch 271, 4:5), Dec 22, 2026 2:59 PM CT.
+    unscheduled.append({"n": None, "slug": "the-hardware-edit", "title": "The Hardware Edit",
+                        "feed": "/ready/the-hardware-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-hardware-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-hardware-edit", "group": "Approved, not scheduled yet",
+                        "notice": "Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-hardware-edit",
+  "title": "The Hardware Edit",
+  "image": "/boards/the-hardware-edit.png",
+  "items": [
+    {
+      "name": "Knurled Antique Brass Cabinet Pulls",
+      "url": "https://www.amazon.com/dp/B0DP4Q3VD3?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Vintage Antique Brass Cabinet Knobs",
+      "url": "https://www.amazon.com/dp/B0FG82PFL9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte Black Wall Hook",
+      "url": "https://www.amazon.com/dp/B0BGN6QY5V?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Toggle Switch Plate",
+      "url": "https://www.amazon.com/dp/B0C9DHCXBJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Walnut + Brass Coat Hooks",
+      "url": "https://www.amazon.com/dp/B0FFMK6Q2K?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte Black Door Lever",
+      "url": "https://www.amazon.com/dp/B0CFZJT1XL?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass T-Bar Pulls",
+      "url": "https://www.amazon.com/dp/B09HGP86TT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Backplate Pulls",
+      "url": "https://www.amazon.com/dp/B0FH6F56DX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte Black Dummy Door Knob",
+      "url": "https://www.amazon.com/dp/B0DNSQLR1H?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-kitchen-little-luxuries-reel",
   "title": "The Kitchen Little Luxuries",
   "image": "/boards/the-kitchen-little-luxuries-reel.png",
