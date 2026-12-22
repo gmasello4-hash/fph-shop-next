@@ -175,9 +175,7 @@ def main() -> int:
     confirmed = [
         # Dec 21, 2026 (Gina via Side Hustle): already-posted items removed from /ready; Wed Dec 16-Fri Dec 18 are now empty and dropped.
         # Dec 21, 2026 10:26 PM CT (Gina): The Holiday Hangover and New Year, Better Bedroom moved off their old Sat Dec 19 slots.
-        ("Sat Dec 19", [("12pm", "coffeebar")], None),
-        ("Sun Dec 20", [("12pm", "bookish")], None),
-        ("Mon Dec 21", [("3pm", "soho"), ("7pm", "chapter")], None),
+        # Dec 21, 2026 10:31 PM CT (Gina): The Moody Coffee Bar Reel, The Bookish Girl Reel, Soho Home Vibes and One More Chapter posted; Sat Dec 19-Mon Dec 21 dropped.
         ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
         ("Wed Dec 23", [("7am", "anthro"), ("11am", "midweek"), ("3pm", "college"), ("7pm", "teenboy")], None),
         ("Thu Dec 24", [("7am", "guest"), ("11am", "atw"), ("12pm", "atwreel"), ("3pm", "decorguide"), ("7pm", "hosting")], None),
@@ -252,6 +250,8 @@ def main() -> int:
         "after-dark", "the-cool-mom-starter-pack", "its-in-the-bag", "cozy-and-moody-brrr-basket",
         "a-clean-slate", "winter-entryway", "west-elm-warm-tones", "pottery-barn-fireside",
         "cb2-after-dark", "ralph-lauren-library", "zara-home-kitchen",
+        # Posted Dec 19-21, 2026 (Gina confirmed Dec 21, 10:31 PM CT).
+        "the-moody-coffee-bar", "the-bookish-girl", "soho-home-at-home", "one-more-chapter",
     }
     unscheduled = []
     for r in old:
