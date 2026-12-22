@@ -293,6 +293,13 @@ def main() -> int:
                         "caption": read(ROOT / "scripts" / "little-things-that-make-sense-reel-caption.txt"),
                         "postedKey": "fph-posted-little-things-that-make-sense-reel-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Kitchen Little Luxuries (batch 266, Reel), Dec 22, 2026 9:54 AM CT.
+    unscheduled.append({"n": None, "slug": "the-kitchen-little-luxuries-reel", "title": "The Kitchen Little Luxuries Reel",
+                        "feed": "/ready/the-kitchen-little-luxuries-reel-cover.png", "story": None,
+                        "reel": "/ready/the-kitchen-little-luxuries-reel-reel.mp4", "poster": "/ready/the-kitchen-little-luxuries-reel-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "the-kitchen-little-luxuries-reel-caption.txt"),
+                        "postedKey": "fph-posted-the-kitchen-little-luxuries-reel-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

@@ -2,6 +2,51 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-kitchen-little-luxuries-reel",
+  "title": "The Kitchen Little Luxuries",
+  "image": "/boards/the-kitchen-little-luxuries-reel.png",
+  "items": [
+    {
+      "name": "Mini Bag Sealer",
+      "url": "https://www.amazon.com/dp/B0H5X299QN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Stainless Steel Sink Strainer",
+      "url": "https://www.amazon.com/dp/B096DJ3224?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Silicone Utensil Rest",
+      "url": "https://www.amazon.com/dp/B0GC4S5BRJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Adjustable Measuring Spoon",
+      "url": "https://www.amazon.com/dp/B0DHD9KML2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Clip-On Pot Strainer (Charcoal Gray)",
+      "url": "https://www.amazon.com/dp/B0DS4DXNR6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Jar Opener Gripper",
+      "url": "https://www.amazon.com/dp/B000X6K9J8?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Magnetic Measuring Spoons",
+      "url": "https://www.amazon.com/dp/B07QWJZ474?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bread Bag Clips",
+      "url": "https://www.amazon.com/dp/B000KKI4QC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mini Countertop Scraper",
+      "url": "https://www.amazon.com/dp/B01ISF0XGY?tag=feelingpret0e-20"
+    }
+  ],
+  "reel": "/ready/the-kitchen-little-luxuries-reel-reel.mp4",
+  "reelPoster": "/ready/the-kitchen-little-luxuries-reel-cover.png"
+},
+{
   "slug": "little-things-that-make-sense-reel",
   "title": "Little Things That Just Make Sense",
   "image": "/boards/little-things-that-make-sense-reel.png",

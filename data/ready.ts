@@ -999,6 +999,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-kitchen-little-luxuries-reel",
+   "title": "The Kitchen Little Luxuries Reel",
+   "feed": "/ready/the-kitchen-little-luxuries-reel-cover.png",
+   "story": null,
+   "reel": "/ready/the-kitchen-little-luxuries-reel-reel.mp4",
+   "poster": "/ready/the-kitchen-little-luxuries-reel-cover.png",
+   "kind": "reel",
+   "caption": "Little luxuries you didn’t know your kitchen needed. 🤎\n\nNot everything has to be expensive to make everyday life feel a little more elevated. Practical, clever Amazon finds that make cooking and cleanup just a little easier.\n\nSave this for your next Amazon order.\n\nThe Kitchen Little Luxuries\nShop this board: https://fph-shop-next.vercel.app/b/the-kitchen-little-luxuries-reel\n\n1. Mini Bag Sealer\n2. Stainless Steel Sink Strainer\n3. Silicone Utensil Rest\n4. Adjustable Measuring Spoon\n5. Clip-On Pot Strainer (Charcoal Gray)\n6. Jar Opener Gripper\n7. Magnetic Measuring Spoons\n8. Bread Bag Clips\n9. Mini Countertop Scraper\n\n#FeelingPrettyHome #LittleLuxuries #AmazonKitchenFinds #AmazonHome #KitchenGadgets\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-kitchen-little-luxuries-reel-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };
