@@ -967,6 +967,34 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "moody-fireplace-living-room",
+   "title": "Moody Fireplace Living Room",
+   "feed": "/ready/moody-fireplace-living-room-post.png",
+   "story": null,
+   "caption": "A living room made for slow evenings. 🤎 A curved cream bouclé sectional, a rust velvet swivel chair by the fire, and a round dark wood ball-leg coffee table styled with a dark stoneware vase and autumn branches. Above the black paneled fireplace, a moody river landscape in warm tones, with a vintage neutral rug underfoot and a sculptural walnut drum side table close by.\n\nMoody Fireplace Living Room\nShop this board: https://fph-shop-next.vercel.app/b/moody-fireplace-living-room\n\n1. Curved Cream Bouclé Sectional Sofa\n2. Rust Velvet Swivel Barrel Accent Chair\n3. Round Dark Wood Ball-Leg Coffee Table\n4. Moody Framed Autumn River Landscape Art\n5. Vintage Muted Neutral Distressed Area Rug\n6. Sculptural Walnut Drum Side Table\n7. Dark Stoneware Ceramic Vase\n\n#livingroomdecor #moodyinteriors #fireplacedecor #bouclesofa #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-moody-fireplace-living-room",
+   "group": "Approved, not scheduled yet",
+   "notice": "4 of 7 items are third-party sellers (sectional, swivel chair, and walnut side table are sold by Amazon); check stock on item 5 (Vintage Muted Neutral Distressed Area Rug) and check if a larger framed size is offered for item 4 (river art, listed at 12\"×16\") before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "moody-rustic-entryway",
+   "title": "Moody Rustic Entryway",
+   "feed": "/ready/moody-rustic-entryway-post.png",
+   "story": null,
+   "caption": "Warm, rustic and quietly moody. 🤎 A dark reclaimed-look wood console, olive velvet ottomans tucked underneath, and a tiered smoked amber glass chandelier glowing overhead. Framed equestrian art sits between a pair of brass and frosted glass sconces, with a textured ceramic lamp, an aged stoneware vase of olive branches, and a candle on stacked books.\n\nMoody Rustic Entryway\nShop this board: https://fph-shop-next.vercel.app/b/moody-rustic-entryway\n\n1. Rustic Dark Wood Console Table\n2. Olive Green Velvet Round Ottoman Stools, Pair\n3. Framed Moody Equestrian Folk Art\n4. Smoked Amber Glass Tiered Chandelier\n5. Textured Rustic Ceramic Table Lamp\n6. Brass and Frosted Glass Wall Sconces, Pair\n7. Aged Stoneware Ceramic Vase\n\n#entrywaydecor #moodyinteriors #rusticdecor #consoletablestyling #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-moody-rustic-entryway",
+   "group": "Approved, not scheduled yet",
+   "notice": "6 of 7 items are third-party sellers (ceramic table lamp is sold by Amazon); check new stock on item 6 (brass & frosted glass sconces) and item 7 (aged stoneware vase) before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

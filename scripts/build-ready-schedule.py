@@ -279,6 +279,20 @@ def main() -> int:
                         "postedKey": "fph-posted-moody-paneled-dining-room", "group": "Approved, not scheduled yet",
                         "notice": "5 of 7 items are third-party sellers (armchairs and lamp are sold by Amazon); check stock on item 1 (Fluted Natural Oak Oval Dining Table) before posting.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Moody Fireplace Living Room (Room Board 02, Dec 21, 2026 10:14-10:15 PM CT).
+    unscheduled.append({"n": None, "slug": "moody-fireplace-living-room", "title": "Moody Fireplace Living Room",
+                        "feed": "/ready/moody-fireplace-living-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "moody-fireplace-living-room-caption.txt"),
+                        "postedKey": "fph-posted-moody-fireplace-living-room", "group": "Approved, not scheduled yet",
+                        "notice": "4 of 7 items are third-party sellers (sectional, swivel chair, and walnut side table are sold by Amazon); check stock on item 5 (Vintage Muted Neutral Distressed Area Rug) and check if a larger framed size is offered for item 4 (river art, listed at 12\"×16\") before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Moody Rustic Entryway (Room Board 04, Dec 21, 2026 10:14-10:15 PM CT).
+    unscheduled.append({"n": None, "slug": "moody-rustic-entryway", "title": "Moody Rustic Entryway",
+                        "feed": "/ready/moody-rustic-entryway-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "moody-rustic-entryway-caption.txt"),
+                        "postedKey": "fph-posted-moody-rustic-entryway", "group": "Approved, not scheduled yet",
+                        "notice": "6 of 7 items are third-party sellers (ceramic table lamp is sold by Amazon); check new stock on item 6 (brass & frosted glass sconces) and item 7 (aged stoneware vase) before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

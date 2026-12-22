@@ -2,6 +2,76 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "moody-rustic-entryway",
+  "title": "Moody Rustic Entryway",
+  "image": "/boards/moody-rustic-entryway.png",
+  "items": [
+    {
+      "name": "Rustic Dark Wood Console Table (TRIBEWOOD 63\" solid wood farmhouse console table, dark brown, thick block legs)",
+      "url": "https://www.amazon.com/dp/B0G2SLRV9S?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Olive Green Velvet Round Ottoman Stools, Pair (SAFAVIEH Couture Maxine round velvet channel-tufted ottoman, olive, brass base; listing is one ottoman)",
+      "url": "https://www.amazon.com/dp/B091J9WVW6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Framed Moody Equestrian Folk Art, black frame (primitive abstract equestrian horse artwork)",
+      "url": "https://www.amazon.com/dp/B0HPNGNTC6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Amber Glass Tiered Chandelier (LIZZTREE 5-tier 42\" smoked amber glass chandelier, gold/brass hardware)",
+      "url": "https://www.amazon.com/dp/B0HJGLXYBY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Textured Rustic Ceramic Table Lamp with linen shade (Nourison Home 23\" greyish-brown rustic farmhouse ceramic lamp)",
+      "url": "https://www.amazon.com/dp/B0BXFS3HW9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass and Frosted Glass Wall Sconces, Pair (ZHFLT 20\" knurled brass sconces with frosted glass tube, set of 2, hardwired)",
+      "url": "https://www.amazon.com/dp/B0GRMQND17?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Aged Stoneware Ceramic Vase (Vanselia rustic vintage ceramic vase, 7.4\", retro finish)",
+      "url": "https://www.amazon.com/dp/B0DYNNJWG1?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
+  "slug": "moody-fireplace-living-room",
+  "title": "Moody Fireplace Living Room",
+  "image": "/boards/moody-fireplace-living-room.png",
+  "items": [
+    {
+      "name": "Curved Cream Bouclé Sectional Sofa (TOV Furniture Broohah cream boucle sectional)",
+      "url": "https://www.amazon.com/dp/B0C2WST6HG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Rust Velvet Swivel Barrel Accent Chair (Lexicon 360 degree swivel velvet round barrel chair)",
+      "url": "https://www.amazon.com/dp/B0DWM933YC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Round Dark Wood Ball-Leg Coffee Table (Pintots modern round coffee table, dark brown, solid wood, ball-shaped legs)",
+      "url": "https://www.amazon.com/dp/B0FQQV8S67?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Moody Framed Autumn River Landscape Art (vintage autumn landscape wall art, rustic forest river canvas print, 12\"x16\")",
+      "url": "https://www.amazon.com/dp/B0H5QQ6C14?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Vintage Muted Neutral Distressed Area Rug (Madane 8x10 washable neutral rug, beige/brown)",
+      "url": "https://www.amazon.com/dp/B0CZ493Q16?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sculptural Walnut Drum Side Table (Poly & BARK Goa side table in walnut, solid mango wood drum end table)",
+      "url": "https://www.amazon.com/dp/B082CQSNQ5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Dark Stoneware Ceramic Vase (Yamodoor ceramic flower vase, rustic farmhouse)",
+      "url": "https://www.amazon.com/dp/B0GXXY7M64?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "moody-paneled-dining-room",
   "title": "Moody Paneled Dining Room",
   "image": "/boards/moody-paneled-dining-room.png",
