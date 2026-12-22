@@ -2,6 +2,45 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-warm-modern-living-room",
+  "title": "The Warm Modern Living Room",
+  "image": "/boards/the-warm-modern-living-room.png",
+  "items": [
+    {
+      "name": "Curved Cream Bouclé Sectional Sofa (TOV Furniture Broohah cream boucle sectional)",
+      "url": "https://www.amazon.com/dp/B0C2WST6HG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Walnut Round Fluted Drum Coffee Table (SLEERWAY 31.49\" walnut round fluted drum coffee table, dark walnut fluted pedestal)",
+      "url": "https://www.amazon.com/dp/B0D8W8TF1Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Framed Burgundy & Neutral Abstract Canvas (burgundy beige brown aesthetic decor, framed 16x24 vertical abstract canvas in cream, taupe, espresso and burgundy)",
+      "url": "https://www.amazon.com/dp/B0HCZYPXGD?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Vintage Taupe Oriental Distressed Area Rug (SAFAVIEH Vintage Collection 9' x 12' taupe VTG117 oriental distressed viscose area rug)",
+      "url": "https://www.amazon.com/dp/B00PNREA4M?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sculptural Walnut Drum Side Table (Poly & BARK Goa side table in walnut, solid mango wood drum end table)",
+      "url": "https://www.amazon.com/dp/B082CQSNQ5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Burgundy Velvet Curved Swivel Accent Chair (modern swivel accent chair, velvet curved barrel chair, burgundy)",
+      "url": "https://www.amazon.com/dp/B0DLK5GMKF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Oiled Bronze Floor Lamp with Linen Drum Shade (Possini Euro Design Spenser 58\" tall oiled bronze traditional floor lamp)",
+      "url": "https://www.amazon.com/dp/B079559WXH?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tiered Linen and Brass Drum Chandelier (Saint Mossi 4 lights linen drum chandelier with brass frame, 20\" 2-layer)",
+      "url": "https://www.amazon.com/dp/B0HJW4J7SP?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "moody-rustic-entryway",
   "title": "Moody Rustic Entryway",
   "image": "/boards/moody-rustic-entryway.png",

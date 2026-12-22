@@ -272,6 +272,14 @@ def main() -> int:
 
     # Dec 21, 2026 10:26 PM CT (Gina): the six newly approved boards moved into Confirmed (Dec 31-Jan 3) or Waiting (Jan 1-2, held pending deletions).
 
+    # Gina approved The Warm Modern Living Room (Room-Concept Board 01), updated PNG, Dec 21, 2026 10:50 PM CT.
+    unscheduled.append({"n": None, "slug": "the-warm-modern-living-room", "title": "The Warm Modern Living Room",
+                        "feed": "/ready/the-warm-modern-living-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-warm-modern-living-room-caption.txt"),
+                        "postedKey": "fph-posted-the-warm-modern-living-room", "group": "Approved, not scheduled yet",
+                        "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"

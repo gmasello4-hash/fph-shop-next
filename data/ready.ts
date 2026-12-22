@@ -953,6 +953,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-warm-modern-living-room",
+   "title": "The Warm Modern Living Room",
+   "feed": "/ready/the-warm-modern-living-room-post.png",
+   "story": null,
+   "caption": "The Warm Modern Living Room 🤍\n\nSoft curves, rich texture, and a palette that feels warm from the moment you walk in. A cream bouclé sectional anchors the room, a burgundy velvet swivel chair adds depth, and fluted walnut, dark wood drums, and bronze bring that collected, grounded feel. Finish it with a vintage taupe rug, moody abstract art, and a tiered linen-and-brass chandelier overhead.\n\nSave this concept for your next living room refresh, and shop every piece through the link in our bio.\n\nThe Warm Modern Living Room\nShop this board: https://fph-shop-next.vercel.app/b/the-warm-modern-living-room\n\n1. Curved Cream Bouclé Sectional Sofa\n2. Walnut Round Fluted Drum Coffee Table\n3. Framed Burgundy & Neutral Abstract Canvas\n4. Vintage Taupe Oriental Distressed Area Rug\n5. Sculptural Walnut Drum Side Table\n6. Burgundy Velvet Curved Swivel Accent Chair\n7. Oiled Bronze Floor Lamp with Linen Drum Shade\n8. Tiered Linen and Brass Drum Chandelier\n\n#livingroomdesign #warmmodern #moodyinteriors #bouclesofa #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-warm-modern-living-room",
+   "group": "Approved, not scheduled yet",
+   "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };
