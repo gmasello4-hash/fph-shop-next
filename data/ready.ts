@@ -939,6 +939,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "moody-entryway-room",
+   "title": "Moody Entryway (Room Board 01)",
+   "feed": "/ready/moody-entryway-room-post.png",
+   "story": null,
+   "caption": "A moody, warm welcome home. 🤎 A dark walnut console, a tufted cognac leather bench tucked underneath, and woven rattan sconces glowing on either side of vintage black-and-white art. Finish it with an aged terracotta vase, a black scalloped bowl on stacked books, and a softly worn vintage runner underfoot.\n\nMoody Entryway\nShop this board: https://fph-shop-next.vercel.app/b/moody-entryway-room\n\n1. Dark Walnut Console Table\n2. Cognac Tufted Leather Bench\n3. Black-and-White Framed Country Road Art\n4. Woven Rattan Wall Sconces, Pair\n5. Aged Terracotta Wabi-Sabi Vase\n6. Black Fluted Scalloped Bowl\n7. Muted Vintage Runner Rug\n\n#entrywaydecor #moodyinteriors #consoletablestyling #warmminimalism #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-moody-entryway-room",
+   "group": "Approved, not scheduled yet",
+   "notice": "All 7 items are third-party sellers; check stock on item 4 (Woven Rattan Wall Sconces) and item 5 (Aged Terracotta Vase) before posting.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

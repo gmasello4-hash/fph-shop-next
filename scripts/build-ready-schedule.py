@@ -265,6 +265,14 @@ def main() -> int:
                         "notice": "All 9 items are third-party sellers; check stock on item 8 (Marble Pedestal Bowl) before posting.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Moody Entryway (Room Board 01, Dec 21, 2026 7:31 PM CT). Slug moody-entryway is already an older board, so this one uses moody-entryway-room.
+    unscheduled.append({"n": None, "slug": "moody-entryway-room", "title": "Moody Entryway (Room Board 01)",
+                        "feed": "/ready/moody-entryway-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "moody-entryway-room-caption.txt"),
+                        "postedKey": "fph-posted-moody-entryway-room", "group": "Approved, not scheduled yet",
+                        "notice": "All 7 items are third-party sellers; check stock on item 4 (Woven Rattan Wall Sconces) and item 5 (Aged Terracotta Vase) before posting.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"

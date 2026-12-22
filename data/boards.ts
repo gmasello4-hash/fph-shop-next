@@ -2,6 +2,41 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "moody-entryway-room",
+  "title": "Moody Entryway",
+  "image": "/boards/moody-entryway-room.png",
+  "items": [
+    {
+      "name": "Dark Walnut Console Table (Garvee 70.9\" wooden farmhouse console table, walnut, thick block legs)",
+      "url": "https://www.amazon.com/dp/B0G4GRF37H?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cognac Tufted Leather Bench (roomfitters mid-century genuine leather entryway bench, cognac and dark brown, tapered wood legs)",
+      "url": "https://www.amazon.com/dp/B0HFR4L67W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black-and-White Framed Country Road Art, vintage landscape print with barn, black frame",
+      "url": "https://www.amazon.com/dp/B0FD2CRG1Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Woven Rattan Wall Sconces, Pair, hand-woven shades, wood arm, black backplate, hardwired",
+      "url": "https://www.amazon.com/dp/B0C5JM6M4X?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Aged Terracotta Wabi-Sabi Vase (LCCCK rust wabi-sabi rustic pottery terracotta vase)",
+      "url": "https://www.amazon.com/dp/B0D6R57KLC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Black Fluted Scalloped Bowl (OAKOA black decorative bowl, fluted scalloped edge)",
+      "url": "https://www.amazon.com/dp/B0D26V5N4Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Muted Vintage Runner Rug (HUGEAR 2x6 brown vintage distressed washable runner rug)",
+      "url": "https://www.amazon.com/dp/B0FC5TKC56?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-european-apartment",
   "title": "The European Apartment",
   "image": "/boards/the-european-apartment.png",
