@@ -155,11 +155,27 @@ def main() -> int:
                                          extra_notice=" Image is the 2:3 (1000x1500) pin; no 4:5 crop exists on the box."),
         "lightoak": lambda: coming_post("light-oak-and-ivory-edit", "/ready/light-oak-ivory-edit-post.png"),
         "organicoffice": lambda: coming_post("organic-office", "/ready/organic-office-post.png"),
+        # Six boards approved Dec 21, 2026; Gina's schedule update Dec 21, 2026 10:26 PM CT placed them.
+        "bath": lambda: dict(post_card("the-luxury-bath-edit", "The Luxury Bath Edit", "/ready/the-luxury-bath-edit-post.png", read(ROOT / "scripts" / "the-luxury-bath-edit-caption.txt")),
+                             notice="Held until Gina deletes the old slot The Luxury Bath Edit, Thu Dec 31, 11am, in Instagram Scheduled content. Planned for Sat Jan 2, 11am once it is deleted."),
+        "euro": lambda: dict(post_card("the-european-apartment", "The European Apartment", "/ready/the-european-apartment-post.png", read(ROOT / "scripts" / "the-european-apartment-caption.txt")),
+                             notice="Held until Gina deletes the old slot The European Apartment, Thu Dec 31, 3pm, in Instagram Scheduled content. Planned for Sat Jan 2, 3pm once it is deleted. All 9 items are third-party sellers; check stock on item 8 (Marble Pedestal Bowl) before posting."),
+        "moodyentry": lambda: dict(post_card("moody-entryway-room", "Moody Entryway (Room Board 01)", "/ready/moody-entryway-room-post.png", read(ROOT / "scripts" / "moody-entryway-room-caption.txt")),
+                                   notice="Held until Gina deletes the old slot Moody Entryway, Thu Dec 31, 7am, in Instagram Scheduled content. Planned for Sat Jan 2, 7am once it is deleted. All 7 items are third-party sellers; check stock on item 4 (Woven Rattan Wall Sconces) and item 5 (Aged Terracotta Vase) before posting."),
+        "dining": lambda: dict(post_card("moody-paneled-dining-room", "Moody Paneled Dining Room", "/ready/moody-paneled-dining-room-post.png", read(ROOT / "scripts" / "moody-paneled-dining-room-caption.txt")),
+                               notice="5 of 7 items are third-party sellers (armchairs and lamp are sold by Amazon); check stock on item 1 (Fluted Natural Oak Oval Dining Table) before posting."),
+        "fireplace": lambda: dict(post_card("moody-fireplace-living-room", "Moody Fireplace Living Room", "/ready/moody-fireplace-living-room-post.png", read(ROOT / "scripts" / "moody-fireplace-living-room-caption.txt")),
+                                  notice="4 of 7 items are third-party sellers (sectional, swivel chair, and walnut side table are sold by Amazon); check stock on item 5 (Vintage Muted Neutral Distressed Area Rug) and check if a larger framed size is offered for item 4 (river art, listed at 12\"×16\") before posting."),
+        "rustic": lambda: dict(post_card("moody-rustic-entryway", "Moody Rustic Entryway", "/ready/moody-rustic-entryway-post.png", read(ROOT / "scripts" / "moody-rustic-entryway-caption.txt")),
+                              notice="6 of 7 items are third-party sellers (ceramic table lamp is sold by Amazon); check new stock on item 6 (brass & frosted glass sconces) and item 7 (aged stoneware vase) before posting."),
+        "hangoverheld": lambda: dict(cards["hangover"](),
+                                    notice="Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content. Planned for Fri Jan 1, 3pm once it is deleted."),
     }
 
     confirmed = [
         # Dec 21, 2026 (Gina via Side Hustle): already-posted items removed from /ready; Wed Dec 16-Fri Dec 18 are now empty and dropped.
-        ("Sat Dec 19", [("7am", "hangover"), ("12pm", "coffeebar"), ("3pm", "newyear")], None),
+        # Dec 21, 2026 10:26 PM CT (Gina): The Holiday Hangover and New Year, Better Bedroom moved off their old Sat Dec 19 slots.
+        ("Sat Dec 19", [("12pm", "coffeebar")], None),
         ("Sun Dec 20", [("12pm", "bookish")], None),
         ("Mon Dec 21", [("3pm", "soho"), ("7pm", "chapter")], None),
         ("Tue Dec 22", [("7am", "giftcloset"), ("11am", "metime"), ("3pm", "forhim"), ("7pm", "soak")], None),
@@ -169,6 +185,9 @@ def main() -> int:
         ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel"), ("3pm", "pink"), ("7pm", "burgundy")], None),
         ("Sun Dec 27", [("7am", "collected"), ("11am", "darkfem")], "Noon Reel slot empty — Wild at Home Reel skipped."),
         ("Mon Dec 28", [("7am", "monday")], None),
+        ("Thu Dec 31", [("7pm", "newyear")], None),
+        ("Sat Jan 2", [("7pm", "dining")], None),
+        ("Sun Jan 3", [("11am", "fireplace"), ("3pm", "rustic")], None),
     ]
     waiting = [
         ("Sun Dec 27", [("3pm", "rl239"), ("TBD", "camel")], None),
@@ -176,7 +195,8 @@ def main() -> int:
         ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel"), ("TBD", "housewarming"), ("TBD", "matteblack")], "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order."),
         ("Wed Dec 30", [("TBD", "elevkitchen"), ("TBD", "mugshelf"), ("12pm", "mcgeeReel"), ("TBD", "lightoak"), ("TBD", "organicoffice")], "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order."),
         ("Thu Dec 31", [("12pm", "latteReel")], None),
-        ("Fri Jan 1", [("11am", "friday")], None),
+        ("Fri Jan 1", [("11am", "friday"), ("3pm", "hangoverheld", "Held until old slot deleted")], "Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content."),
+        ("Sat Jan 2", [("7am", "moodyentry", "Held until old slot deleted"), ("11am", "bath", "Held until old slot deleted"), ("3pm", "euro", "Held until old slot deleted")], "Held until Gina deletes the old slots in Instagram Scheduled content: Moody Entryway Thu Dec 31, 7am; The Luxury Bath Edit Thu Dec 31, 11am; The European Apartment Thu Dec 31, 3pm."),
     ]
 
     out_sections = []
@@ -250,49 +270,7 @@ def main() -> int:
         rr["section"] = "Not scheduled yet"
         unscheduled.append(rr)
 
-    # Newly approved boards not yet scheduled (Gina approved The Luxury Bath Edit, batch 138 v7, Dec 21, 2026 1:14 PM CT).
-    unscheduled.append({"n": None, "slug": "the-luxury-bath-edit", "title": "The Luxury Bath Edit",
-                        "feed": "/ready/the-luxury-bath-edit-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-luxury-bath-edit-caption.txt"),
-                        "postedKey": "fph-posted-the-luxury-bath-edit", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-
-    # Gina approved The European Apartment (batch 242 v2, Dec 21, 2026 4:20 PM CT).
-    unscheduled.append({"n": None, "slug": "the-european-apartment", "title": "The European Apartment",
-                        "feed": "/ready/the-european-apartment-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-european-apartment-caption.txt"),
-                        "postedKey": "fph-posted-the-european-apartment", "group": "Approved, not scheduled yet",
-                        "notice": "All 9 items are third-party sellers; check stock on item 8 (Marble Pedestal Bowl) before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-
-    # Gina approved Moody Entryway (Room Board 01, Dec 21, 2026 7:31 PM CT). Slug moody-entryway is already an older board, so this one uses moody-entryway-room.
-    unscheduled.append({"n": None, "slug": "moody-entryway-room", "title": "Moody Entryway (Room Board 01)",
-                        "feed": "/ready/moody-entryway-room-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "moody-entryway-room-caption.txt"),
-                        "postedKey": "fph-posted-moody-entryway-room", "group": "Approved, not scheduled yet",
-                        "notice": "All 7 items are third-party sellers; check stock on item 4 (Woven Rattan Wall Sconces) and item 5 (Aged Terracotta Vase) before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved Moody Paneled Dining Room (Room Board 03, Dec 21, 2026 7:58 PM CT).
-    unscheduled.append({"n": None, "slug": "moody-paneled-dining-room", "title": "Moody Paneled Dining Room",
-                        "feed": "/ready/moody-paneled-dining-room-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "moody-paneled-dining-room-caption.txt"),
-                        "postedKey": "fph-posted-moody-paneled-dining-room", "group": "Approved, not scheduled yet",
-                        "notice": "5 of 7 items are third-party sellers (armchairs and lamp are sold by Amazon); check stock on item 1 (Fluted Natural Oak Oval Dining Table) before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved Moody Fireplace Living Room (Room Board 02, Dec 21, 2026 10:14-10:15 PM CT).
-    unscheduled.append({"n": None, "slug": "moody-fireplace-living-room", "title": "Moody Fireplace Living Room",
-                        "feed": "/ready/moody-fireplace-living-room-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "moody-fireplace-living-room-caption.txt"),
-                        "postedKey": "fph-posted-moody-fireplace-living-room", "group": "Approved, not scheduled yet",
-                        "notice": "4 of 7 items are third-party sellers (sectional, swivel chair, and walnut side table are sold by Amazon); check stock on item 5 (Vintage Muted Neutral Distressed Area Rug) and check if a larger framed size is offered for item 4 (river art, listed at 12\"×16\") before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved Moody Rustic Entryway (Room Board 04, Dec 21, 2026 10:14-10:15 PM CT).
-    unscheduled.append({"n": None, "slug": "moody-rustic-entryway", "title": "Moody Rustic Entryway",
-                        "feed": "/ready/moody-rustic-entryway-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "moody-rustic-entryway-caption.txt"),
-                        "postedKey": "fph-posted-moody-rustic-entryway", "group": "Approved, not scheduled yet",
-                        "notice": "6 of 7 items are third-party sellers (ceramic table lamp is sold by Amazon); check new stock on item 6 (brass & frosted glass sconces) and item 7 (aged stoneware vase) before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 21, 2026 10:26 PM CT (Gina): the six newly approved boards moved into Confirmed (Dec 31-Jan 3) or Waiting (Jan 1-2, held pending deletions).
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
