@@ -967,6 +967,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "last-minute-small-gifts-reel-01",
+   "title": "Small Amazon Gifts That Look Expensive Reel",
+   "feed": "/ready/last-minute-small-gifts-reel-01-cover.png",
+   "story": null,
+   "reel": "/ready/last-minute-small-gifts-reel-01-reel.mp4",
+   "poster": "/ready/last-minute-small-gifts-reel-01-cover.png",
+   "kind": "reel",
+   "caption": "Small last-minute Amazon gifts that look way more thoughtful (and expensive) than they are. From a structured black travel makeup bag to travertine stone accents, brass candle tools, and cashmere-soft socks, every piece is linked in bio.\n\nSmall Amazon Gifts That Look Expensive\nShop this board: https://fph-shop-next.vercel.app/b/last-minute-small-gifts-reel-01\n\n1. HauteHues Black Travel Makeup Bag\n2. Joeyan 22 oz Amber Ribbed Glass Tumbler\n3. Nawgnail Natural Travertine Ring Dish\n4. Airy Abode Brass Candle Care Set\n5. Hexagonal Travertine Match Holder\n6. LA JOLIE MUSE Sahara Amber Glass Candle\n7. NGVRC Brown Leather Travel Jewelry Case\n8. Cashmere Blend Cozy Socks in Gift Box\n\n#AmazonFinds #LastMinuteGifts #GiftIdeas #LuxuryOnABudget #FeelingPrettyHome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-last-minute-small-gifts-reel-01-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

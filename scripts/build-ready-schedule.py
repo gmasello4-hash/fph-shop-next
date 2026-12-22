@@ -279,6 +279,13 @@ def main() -> int:
                         "postedKey": "fph-posted-the-warm-modern-living-room", "group": "Approved, not scheduled yet",
                         "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Small Amazon Gifts That Look Expensive (Last-Minute Finds, Reel 01), Dec 22, 2026 6:42 AM CT.
+    unscheduled.append({"n": None, "slug": "last-minute-small-gifts-reel-01", "title": "Small Amazon Gifts That Look Expensive Reel",
+                        "feed": "/ready/last-minute-small-gifts-reel-01-cover.png", "story": None,
+                        "reel": "/ready/last-minute-small-gifts-reel-01-reel.mp4", "poster": "/ready/last-minute-small-gifts-reel-01-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "last-minute-small-gifts-reel-01-caption.txt"),
+                        "postedKey": "fph-posted-last-minute-small-gifts-reel-01-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

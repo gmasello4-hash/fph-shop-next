@@ -2,6 +2,47 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "last-minute-small-gifts-reel-01",
+  "title": "Small Amazon Gifts That Look Expensive",
+  "image": "/boards/last-minute-small-gifts-reel-01.png",
+  "items": [
+    {
+      "name": "HauteHues Black Travel Makeup Bag (HauteHues travel makeup bag cosmetic toiletry organizer, black)",
+      "url": "https://www.amazon.com/dp/B0HF4SCS5G?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Joeyan 22 oz Amber Ribbed Glass Tumbler with straw and lid",
+      "url": "https://www.amazon.com/dp/B0C6LG33XB?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Nawgnail Natural Travertine Ring Dish (Nawgnail natural travertine marble jewelry dish, 5.5\")",
+      "url": "https://www.amazon.com/dp/B0CB44JC1L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Airy Abode Brass Candle Care Set (Airy Abode candle wick trimmer and candle snuffer set)",
+      "url": "https://www.amazon.com/dp/B0947HHQSF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Hexagonal Travertine Match Holder (hexagonal natural stone travertine match holder with striker)",
+      "url": "https://www.amazon.com/dp/B0GTYT1CF6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "LA JOLIE MUSE Sahara Amber Glass Candle (LA JOLIE MUSE Sahara amber scented soy candle)",
+      "url": "https://www.amazon.com/dp/B099N339G7?tag=feelingpret0e-20"
+    },
+    {
+      "name": "NGVRC Brown Leather Travel Jewelry Case (NGVRC genuine leather travel jewelry organizer case, brown)",
+      "url": "https://www.amazon.com/dp/B0FF54MVG9?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cashmere Blend Cozy Socks in Gift Box, cream",
+      "url": "https://www.amazon.com/dp/B0DCPW17X8?tag=feelingpret0e-20"
+    }
+  ],
+  "reel": "/ready/last-minute-small-gifts-reel-01-reel.mp4",
+  "reelPoster": "/ready/last-minute-small-gifts-reel-01-cover.png"
+},
+{
   "slug": "the-warm-modern-living-room",
   "title": "The Warm Modern Living Room",
   "image": "/boards/the-warm-modern-living-room.png",
