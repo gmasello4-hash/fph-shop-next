@@ -983,6 +983,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "little-things-that-make-sense-reel",
+   "title": "Little Things That Just Make Sense Reel",
+   "feed": "/ready/little-things-that-make-sense-reel-cover.png",
+   "story": null,
+   "reel": "/ready/little-things-that-make-sense-reel-reel.mp4",
+   "poster": "/ready/little-things-that-make-sense-reel-cover.png",
+   "kind": "reel",
+   "caption": "It’s always the little things you end up using the most. These clever Amazon home finds solve the everyday annoyances nobody talks about.\n\nLittle Things That Just Make Sense\nShop this board: https://fph-shop-next.vercel.app/b/little-things-that-make-sense-reel\n\n1. Rechargeable Fabric Shaver\n2. Magnetic Charging Cord Clips\n3. Mini Desktop Vacuum\n4. Cord Winder for Appliances\n5. Rechargeable Motion-Sensor Closet Lights\n6. Furniture Felt Pads\n7. Velvet Hanger Connector Clips\n8. Mini Tape Measure\n9. Silicone Door Stopper\n\n#AmazonHome #CleverHomeFinds #HomeEssentials #SmallUpgrades #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-little-things-that-make-sense-reel-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

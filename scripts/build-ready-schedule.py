@@ -286,6 +286,13 @@ def main() -> int:
                         "caption": read(ROOT / "scripts" / "last-minute-small-gifts-reel-01-caption.txt"),
                         "postedKey": "fph-posted-last-minute-small-gifts-reel-01-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Little Things That Just Make Sense (batch 265, Reel), Dec 22, 2026 8:37 AM CT.
+    unscheduled.append({"n": None, "slug": "little-things-that-make-sense-reel", "title": "Little Things That Just Make Sense Reel",
+                        "feed": "/ready/little-things-that-make-sense-reel-cover.png", "story": None,
+                        "reel": "/ready/little-things-that-make-sense-reel-reel.mp4", "poster": "/ready/little-things-that-make-sense-reel-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "little-things-that-make-sense-reel-caption.txt"),
+                        "postedKey": "fph-posted-little-things-that-make-sense-reel-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

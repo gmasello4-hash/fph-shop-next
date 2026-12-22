@@ -2,6 +2,51 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "little-things-that-make-sense-reel",
+  "title": "Little Things That Just Make Sense",
+  "image": "/boards/little-things-that-make-sense-reel.png",
+  "items": [
+    {
+      "name": "Rechargeable Fabric Shaver (rechargeable fabric shaver and lint remover, 2 in 1 with lint roller, digital display, ivory)",
+      "url": "https://www.amazon.com/dp/B0G26HRHML?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Magnetic Charging Cord Clips (Art3d 8-pack black magnetic cable clips, cord organizer)",
+      "url": "https://www.amazon.com/dp/B0FWR9D7XJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mini Desktop Vacuum (ODISTAR mini desktop vacuum cleaner for table dust, white)",
+      "url": "https://www.amazon.com/dp/B07Q128V6W?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cord Winder for Appliances (appliance cord organizer, 8 pack, black, stick-on cord wraps)",
+      "url": "https://www.amazon.com/dp/B0DK4GNZP5?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Rechargeable Motion-Sensor Closet Lights (MCGOR 10 in rechargeable motion sensor light, 2 pack, magnetic, warm white light)",
+      "url": "https://www.amazon.com/dp/B0CSJRZS97?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Furniture Felt Pads (X-Protector self-adhesive felt furniture pads, 48 pcs 1 in, beige)",
+      "url": "https://www.amazon.com/dp/B082VJDK44?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Velvet Hanger Connector Clips (WARMBUY velvet cascading hanger connector hooks, black, 40 pack)",
+      "url": "https://www.amazon.com/dp/B01I4FGUTW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Mini Tape Measure (compact 2 m stainless steel mini tape measure with keychain, gold)",
+      "url": "https://www.amazon.com/dp/B0FSCNKM9P?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Silicone Door Stopper (white door stopper wedges, 3 pack, 4.8 in)",
+      "url": "https://www.amazon.com/dp/B0CLNJ7BJ6?tag=feelingpret0e-20"
+    }
+  ],
+  "reel": "/ready/little-things-that-make-sense-reel-reel.mp4",
+  "reelPoster": "/ready/little-things-that-make-sense-reel-cover.png"
+},
+{
   "slug": "last-minute-small-gifts-reel-01",
   "title": "Small Amazon Gifts That Look Expensive",
   "image": "/boards/last-minute-small-gifts-reel-01.png",
