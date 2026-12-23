@@ -360,6 +360,12 @@ def main() -> int:
                         "postedKey": "fph-posted-the-finishing-touch", "group": "Approved, not scheduled yet",
                         "notice": "Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Beautifully Set Table v2 (Expensive Details Series 05/06, 4:5), Dec 23, 2026 12:47 AM CT.
+    unscheduled.append({"n": None, "slug": "the-beautifully-set-table", "title": "The Beautifully Set Table",
+                        "feed": "/ready/the-beautifully-set-table-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-beautifully-set-table-caption.txt"),
+                        "postedKey": "fph-posted-the-beautifully-set-table", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

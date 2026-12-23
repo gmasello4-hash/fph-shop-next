@@ -1113,6 +1113,19 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-beautifully-set-table",
+   "title": "The Beautifully Set Table",
+   "feed": "/ready/the-beautifully-set-table-post.png",
+   "story": null,
+   "caption": "Dinner at home, but make it reservation-worthy. Matte black stoneware, oxblood linen and sculptural glass with brushed silver accents turn an ordinary weeknight into something worth dressing the table for.\n\nShop the look through the link in bio.\n\nThe Beautifully Set Table\nShop this board: https://fph-shop-next.vercel.app/b/the-beautifully-set-table\n\n1. Ribbed Coupe Glasses\n2. Oxblood Linen Napkins\n3. Matte Black Stoneware Dinnerware\n4. Brushed Silver Flatware\n5. Silver Taper Candle Holders\n6. Matte Black Stoneware Pitcher\n7. Brushed Silver Napkin Rings\n8. Smoked Grey Wine Glasses\n9. Silver Stainless Ice Bucket\n\n#Tablescape #AmazonHome #DinnerParty #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-beautifully-set-table",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-beautifully-set-table",
+  "title": "The Beautifully Set Table",
+  "image": "/boards/the-beautifully-set-table.png",
+  "items": [
+    {
+      "name": "Ribbed Coupe Glasses",
+      "url": "https://www.amazon.com/dp/B0G1TH7BTF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Oxblood Linen Napkins",
+      "url": "https://www.amazon.com/dp/B0DVHZPGHX?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte Black Stoneware Dinnerware",
+      "url": "https://www.amazon.com/dp/B0FJNZ4NDM?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brushed Silver Flatware",
+      "url": "https://www.amazon.com/dp/B0DS1RRJB1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Silver Taper Candle Holders",
+      "url": "https://www.amazon.com/dp/B0D3VH958Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Matte Black Stoneware Pitcher",
+      "url": "https://www.amazon.com/dp/B0FQTRMZ49?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brushed Silver Napkin Rings",
+      "url": "https://www.amazon.com/dp/B09C63X9ZT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Grey Wine Glasses",
+      "url": "https://www.amazon.com/dp/B0CT5R3RX7?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Silver Stainless Ice Bucket",
+      "url": "https://www.amazon.com/dp/B0CDZYW7G7?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-finishing-touch",
   "title": "The Finishing Touch",
   "image": "/boards/the-finishing-touch.png",
