@@ -38,3 +38,7 @@
 .rd-postedbadge{display:inline-block;padding:2px 6px;border-radius:5px;background:#2e7d32;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 .rd-unsched>summary{cursor:pointer;list-style:revert}
 .rd-unsched[open]>summary{margin-bottom:12px}
+
+.rd-nav{display:flex;gap:8px;margin-bottom:12px}
+.rd-tab{flex:1;text-align:center;padding:10px 12px;border-radius:10px;border:1px solid #ccc;text-decoration:none;color:#222;font-weight:600;font-size:.95rem;background:#fff}
+.rd-tab-active{background:#222;color:#fff;border-color:#222}

@@ -1,0 +1,88 @@
+import Link from "next/link";
+import {readySchedule,type ReadyCard as ReadyCardItem} from "@/data/ready";
+import ReadyCard from "./ReadyCard";
+import "./ready.css";
+
+const SITE="https://fph-shop-next.vercel.app";
+
+function isReelItem(item:ReadyCardItem){
+  return item.kind==="reel"||Boolean(item.reel);
+}
+
+export default function ReadyView({mode}:{mode:"posts"|"reels"}){
+  const wantReels=mode==="reels";
+  const match=(item:ReadyCardItem)=>wantReels?isReelItem(item):!isReelItem(item);
+
+  const postCount=
+    readySchedule.sections.reduce((acc,s)=>acc+s.days.reduce((da,d)=>da+d.items.filter(i=>!isReelItem(i)).length,0),0)+
+    readySchedule.unscheduled.filter(i=>!isReelItem(i)).length;
+  const reelCount=
+    readySchedule.sections.reduce((acc,s)=>acc+s.days.reduce((da,d)=>da+d.items.filter(i=>isReelItem(i)).length,0),0)+
+    readySchedule.unscheduled.filter(i=>isReelItem(i)).length;
+
+  const sections=readySchedule.sections
+    .map(s=>({
+      ...s,
+      days:s.days
+        .map(d=>({...d,items:d.items.filter(match)}))
+        .filter(d=>d.items.length>0),
+    }))
+    .filter(s=>s.days.length>0);
+
+  const unscheduled=readySchedule.unscheduled.filter(match);
+  const posted=wantReels?[]:readySchedule.posted;
+
+  return(
+    <div className="rd-wrap">
+      <nav className="rd-nav" aria-label="Ready views">
+        <Link href="/ready" className={`rd-tab${!wantReels?" rd-tab-active":""}`}>
+          Ready to Post ({postCount})
+        </Link>
+        <Link href="/ready-to-reel" className={`rd-tab${wantReels?" rd-tab-active":""}`}>
+          Ready to Reel ({reelCount})
+        </Link>
+      </nav>
+      <h1 className="rd-h">{wantReels?"Ready to Reel":"Ready to Post"}</h1>
+      <p className="rd-shift">Times may shift: the queue sometimes publishes about 2 hours early and out of order.</p>
+      <p className="rd-sub">
+        {wantReels
+          ?"All Reels in one place, grouped by day in posting order (all times CT). Download the video and cover, copy the caption and shop link, then tick Posted when you’ve scheduled it. Nothing here posts for you."
+          :"All Instagram and Pinterest posts, grouped by day in posting order (all times CT). Save the image, copy the caption and shop link, then tick Posted when you’ve scheduled it. Nothing here posts for you."}
+      </p>
+      {sections.map((s,si)=>(
+        <div key={s.section} className="rd-section">
+          <h2 className="rd-section-h">{s.section}</h2>
+          {s.days.map(d=>(
+            <div key={d.day} className="rd-day">
+              <h3 className="rd-day-h">{d.day}</h3>
+              {d.note?<p className="rd-daynote">{d.note}</p>:null}
+              {d.items.map((r,i)=>(
+                <ReadyCard key={r.postedKey||`${si}-${d.day}-${i}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats} time={r.time} label={r.label}/>
+              ))}
+            </div>
+          ))}
+        </div>
+      ))}
+      {posted.length>0?(
+        <div className="rd-section rd-postedsec">
+          <h2 className="rd-section-h">Posted</h2>
+          <p className="rd-sub">The 4 Leopard Diaries posts are already posted.</p>
+          <ul className="rd-postedlist">
+            {posted.map(p=>(
+              <li key={p.slug}>
+                {p.feed?<img src={p.feed} alt={p.title} width={1080} height={1080} loading="lazy"/>:null}
+                <span><span className="rd-postedbadge">Posted</span> {p.title}<br/><a href={p.url}>{p.url}</a></span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ):null}
+      <details className="rd-section rd-unsched" open={wantReels}>
+        <summary className="rd-section-h">Not scheduled yet ({unscheduled.length})</summary>
+        {unscheduled.map((r,i)=>(
+          <ReadyCard key={r.postedKey||`unsched-${i}-${r.slug}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats}/>
+        ))}
+      </details>
+    </div>
+  );
+}
