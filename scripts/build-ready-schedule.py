@@ -183,17 +183,21 @@ def main() -> int:
         ("Sat Dec 26", [("7am", "candlePost"), ("11am", "lodge"), ("12pm", "collectedReel"), ("3pm", "pink"), ("7pm", "burgundy")], None),
         ("Sun Dec 27", [("7am", "collected"), ("11am", "darkfem")], "Noon Reel slot empty — Wild at Home Reel skipped."),
         ("Mon Dec 28", [("7am", "monday")], None),
-        ("Thu Dec 31", [("7pm", "newyear")], None),
+        # Dec 22, 2026 7:19 PM CT (Gina): final scheduling retry; these moved from Waiting into Confirmed.
+        ("Tue Dec 29", [("12pm", "wishesReel"), ("7pm", "matteblack")], None),
+        ("Wed Dec 30", [("7am", "elevkitchen"), ("11am", "mugshelf"), ("12pm", "mcgeeReel")], None),
+        ("Thu Dec 31", [("12pm", "latteReel"), ("7pm", "newyear")], None),
+        ("Fri Jan 1", [("11am", "friday")], None),
         ("Sat Jan 2", [("7pm", "dining")], None),
         ("Sun Jan 3", [("11am", "fireplace"), ("3pm", "rustic")], None),
     ]
     waiting = [
-        ("Sun Dec 27", [("3pm", "rl239"), ("TBD", "camel")], None),
-        ("Mon Dec 28", [("TBD", "coffeebaredit"), ("12pm", "prowlReel"), ("TBD", "bathcounter"), ("7pm", "mcgee")], "No times were given for Coffee Bar Edit or Bathroom Counter; they are listed in Gina's order."),
-        ("Tue Dec 29", [("11am", "varley"), ("12pm", "wishesReel"), ("TBD", "housewarming"), ("TBD", "matteblack")], "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order."),
-        ("Wed Dec 30", [("TBD", "elevkitchen"), ("TBD", "mugshelf"), ("12pm", "mcgeeReel"), ("TBD", "lightoak"), ("TBD", "organicoffice")], "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order."),
-        ("Thu Dec 31", [("12pm", "latteReel")], None),
-        ("Fri Jan 1", [("11am", "friday"), ("3pm", "hangoverheld", "Held until old slot deleted")], "Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content."),
+        # Dec 22, 2026 7:19 PM CT (Gina): final scheduling retry. Seven items moved to Confirmed; the uncertain items stay here with their times.
+        ("Sun Dec 27", [("3pm", "rl239", "Uncertain"), ("TBD", "camel")], None),
+        ("Mon Dec 28", [("TBD", "coffeebaredit"), ("12pm", "prowlReel"), ("3pm", "bathcounter", "Uncertain"), ("7pm", "mcgee", "Uncertain")], "No time was given for Coffee Bar Edit."),
+        ("Tue Dec 29", [("11am", "varley", "Uncertain"), ("3pm", "housewarming", "Uncertain")], None),
+        ("Wed Dec 30", [("3pm", "lightoak", "Uncertain"), ("7pm", "organicoffice", "Uncertain")], None),
+        ("Fri Jan 1", [("3pm", "hangoverheld", "Held until old slot deleted")], "Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content."),
         ("Sat Jan 2", [("7am", "moodyentry", "Held until old slot deleted"), ("11am", "bath", "Held until old slot deleted"), ("3pm", "euro", "Held until old slot deleted")], "Held until Gina deletes the old slots in Instagram Scheduled content: Moody Entryway Thu Dec 31, 7am; The Luxury Bath Edit Thu Dec 31, 11am; The European Apartment Thu Dec 31, 3pm."),
     ]
 
@@ -233,6 +237,21 @@ def main() -> int:
 
     out_sections.append(build(CONFIRMED, confirmed))
     out_sections.append(build(WAITING, waiting))
+
+    # Dec 22, 2026 7:19 PM CT (Gina): uncertain slots; keep any existing card notice after the uncertain note.
+    UNCERTAIN = "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling."
+    UNCERTAIN_RL = "Uncertain since Dec 18 — check Instagram Scheduled content before rescheduling."
+    uncertain_posts = {"bathroom-counter", "mcgee-and-co-vibes", "the-varley-look-for-less",
+                       "housewarming-gifts-that-look-expensive", "light-oak-and-ivory-edit", "organic-office"}
+    for day in out_sections[1]["days"]:
+        for c in day["items"]:
+            note = None
+            if c["slug"] == "ralph-lauren-vibes-239" and c.get("kind") != "reel":
+                note = UNCERTAIN_RL
+            elif c["slug"] in uncertain_posts and c.get("kind") != "reel":
+                note = UNCERTAIN
+            if note:
+                c["notice"] = note + (" " + c["notice"] if c.get("notice") else "")
 
     posted = []
     for n, slug, title, feed, cap in [

@@ -434,9 +434,120 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
      ]
     },
     {
+     "day": "Tue Dec 29",
+     "note": null,
+     "items": [
+      {
+       "slug": "wildest-wishes",
+       "title": "Wildest Wishes Reel (Week of reels, Day 4)",
+       "feed": "/ready/wildest-wishes-225-week-reel-cover.png",
+       "story": null,
+       "reel": "/ready/wildest-wishes-225-week-reel.mp4",
+       "poster": "/ready/wildest-wishes-225-week-reel-cover.png",
+       "kind": "reel",
+       "caption": "The ultimate wishlist for the leopard-obsessed girl. Cozy little indulgences, pretty accessories and gifts that look as good as they feel. Whether you’re shopping for her or yourself, this is your sign to go a little wild.\n\nThe Leopard Diaries | 04/04\nWhich chapter was your favorite?\n\nShop this board: https://fph-shop-next.vercel.app/b/wildest-wishes\n\n1. Ekouaer satin silk long-sleeve button-down pajama set, leopard\n2. GUND Philbin classic teddy bear, chocolate brown, 12 in\n3. FEHNFBJ genuine leather croc-embossed iPhone case, dark chocolate\n4. Women's memory foam fuzzy cross-band faux fur slippers, leopard\n5. NEST New York Madagascar Vanilla perfume oil, 1 fl oz\n6. STANLEY Quencher H2.0 tumbler, 40 oz, Mahogany Gloss\n7. Coach Essential Card Case, Maple\n8. Leopard travel jewelry box, square zip case\n9. 2L hot water bottle with cable-knit cover, brown\n\n#feelingprettyhome #theleoparddiaries #leopardgifts #giftguideforher #moodygifts\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-wildest-wishes-week-reel-day4",
+       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Tue Dec 29",
+       "time": "12:00 PM CT",
+       "label": null,
+       "when": "Tue Dec 29, 12:00 PM CT"
+      },
+      {
+       "slug": "matte-black-kitchen-edit",
+       "title": "Matte Black Kitchen Edit",
+       "feed": "/ready/matte-black-kitchen-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Matte Black Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/matte-black-kitchen-edit\n\n1. Fellow Clyde Electric Kettle 1.5 Liter - matte black\n2. 10 Strawberry Street Marquis matte black ceramic canister set (3)\n3. LATCHHOOK matte black ceramic utensil holder\n4. Koville 16'' Black Marble Lazy Susan\n5. Restaurantware Rectangle Slate Platter\n6. YMXYJM Large Decorative Bowl (black)\n7. Vintage Black Taper Candle Holders Set of 4\n8. Large Round Black Vase with Pottery Look\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-matte-black-kitchen-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Tue Dec 29",
+       "time": "7:00 PM CT",
+       "label": null,
+       "when": "Tue Dec 29, 7:00 PM CT"
+      }
+     ]
+    },
+    {
+     "day": "Wed Dec 30",
+     "note": null,
+     "items": [
+      {
+       "slug": "elevated-kitchen-edit",
+       "title": "Elevated Kitchen Edit",
+       "feed": "/ready/elevated-kitchen-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Elevated Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/elevated-kitchen-edit\n\n1. Yedio Porcelain Cake Stand, 12 Inch Round Cake Stand Display, White | Stable Base, For Cakes, Cupcak\n2. Kitchen Utensil Holder, 7 Inches Large Ceramic Utensil Holder for Countertop, Lace Emboss Cooking Utensil Croc\n3. Deobath Large Decorative Bowl - Fruit Bowl for Kitchen Counter - Modern Decorative Bowl for Home Dec\n4. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n5. Marble charcuterie board: Acacia wood marble chopping board - suitable for kitchen, great gift for friends (wh\n6. Koville 16'' Black Marble Lazy Susan Marble Turntable for Kitchen Dinning, Lazy Susans Organizer for Cabinet,\n7. RedCall Universal Knife Block Without Knives - 14 Slot Wooden Knife Holder for Countertop, Large Bam\n8. DRESSOOS Wooden Bread Box Lid for Kitchen Counter, Bamboo Storage Organizer | Natural Bamboo Materia\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-elevated-kitchen-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Wed Dec 30",
+       "time": "7:00 AM CT",
+       "label": null,
+       "when": "Wed Dec 30, 7:00 AM CT"
+      },
+      {
+       "slug": "mug-shelf-edit",
+       "title": "Mug Shelf Edit",
+       "feed": "/boards/mug-shelf-edit.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Mug Shelf Edit\nShop this board: https://fph-shop-next.vercel.app/b/mug-shelf-edit\n\n1. MORA Ceramic Large Latte Mug Set of 4, 16oz - Microwavable, Porcelain Coffee Cups With Big Hand\n2. Bosmarlin Ceramic Coffee Mug Set of 4, 17 Oz, Coffee Cups with Big Handle, Microwave Safe, Uniq\n3. DeeCoo Matte White Coffee Mugs Set of 4, 12 Ounce Mug with Handles, Ceramic Stoneware Catering\n4. JINGUS Coffee Mugs, 15 Ounce Coffee Cups Set of 6, Ceramic Mugs with Handle | Creamy White Coff\n5. MALACASA 16oz Ceramic Coffee Mugs Set of 4, Khaki White | Stackable Coffee Cups with Straight-S\n6. FUN ELEMENTS Coffee Mugs Set of 6, 12.8 oz Ceramic Speckled Coffee Cups Set | Artisan Speckled\n7. SANGO Anderson Black Coffee Mugs Set of 4, 16.5 oz Stoneware Coffee Mug Set, Big Ceramic Tea Cu\n8. Marble Creek Ceramic Campfire Mug, 15oz - Set of 4 (Sand)\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-mug-shelf-edit",
+       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. Image is the 2:3 (1000x1500) pin; no 4:5 crop exists on the box.",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Wed Dec 30",
+       "time": "11:00 AM CT",
+       "label": null,
+       "when": "Wed Dec 30, 11:00 AM CT"
+      },
+      {
+       "slug": "mcgee-and-co-vibes",
+       "title": "McGee & Co. Vibes, Amazon Prices Reel (Week of reels, Day 6)",
+       "feed": "/ready/mcgee-vibes-console-183-week-reel-cover.png",
+       "story": null,
+       "reel": "/ready/mcgee-vibes-console-183-week-reel.mp4",
+       "poster": "/ready/mcgee-vibes-console-183-week-reel-cover.png",
+       "kind": "reel",
+       "caption": "Start with a landscape print and give it its own little brass light. Add a clay vase and a wood tray for keys, then hide the everyday stuff in a lidded basket. That’s the whole formula.\n\nShop this board: https://fph-shop-next.vercel.app/b/mcgee-and-co-vibes\n\n1. Countryside landscape vintage gold framed wall art, 16x24\n2. Kryoza rechargeable motion sensor picture light, brass, 24 in\n3. LB2 brown ceramic large vase, 11.8 in\n4. Kate and Laurel Lissi scalloped walnut rectangle tray, 16x12\n5. Hipiwe rattan basket with lid\n6. Fairlee 26 in antique brass candlestick table lamp\n7. Modway Soma 62 in narrow rattan console table in walnut\n\n#feelingprettyhome #mcgeeandcoinspired #consoledecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-mcgee-and-co-vibes-week-reel-day6",
+       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Wed Dec 30",
+       "time": "12:00 PM CT",
+       "label": null,
+       "when": "Wed Dec 30, 12:00 PM CT"
+      }
+     ]
+    },
+    {
      "day": "Thu Dec 31",
      "note": null,
      "items": [
+      {
+       "slug": "latte-girl-wishlist",
+       "title": "The Latte Girl Wishlist Reel (Week of reels, Day 7)",
+       "feed": "/ready/latte-girl-wishlist-212-week-reel-cover.png",
+       "story": null,
+       "reel": "/ready/latte-girl-wishlist-212-week-reel.mp4",
+       "poster": "/ready/latte-girl-wishlist-212-week-reel-cover.png",
+       "kind": "reel",
+       "caption": "A little leopard, a lot of chocolate brown and just the right amount of gold. From playful little finds to everyday luxuries, this wishlist is giving expensive taste with a side of espresso.\n\nShop this board: https://fph-shop-next.vercel.app/b/latte-girl-wishlist\n\n1. Hana Mia acetate claw clip, Mocha\n2. Jellycat Amuseables Cinnamon Bun\n3. ONEWISH glass mushroom lamp, amber tortoiseshell\n4. PAVOI 14K gold plated chunky open twist ring\n5. Crocodile glossy phone case, dark chocolate, iPhone 16 Pro\n6. YSL Libre eau de parfum, 3.0 oz\n7. L'OCCITANE 25% shea butter hand balm, 5.3 oz\n8. Juicy Couture leopard faux fur cosmetic bag\n9. Peugeot 14K gold plated tank watch, brown leather\n10. Bone china cup & saucer, leopard\n11. LANEIGE S'more Kisses set\n12. Hatch Restore 3, Putty\n\n#feelingprettyhome #lattegirl #chocolatebrown #leopardprint #giftguide2026\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-latte-girl-wishlist-week-reel-day7",
+       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Thu Dec 31",
+       "time": "12:00 PM CT",
+       "label": null,
+       "when": "Thu Dec 31, 12:00 PM CT"
+      },
       {
        "slug": "new-year-better-bedroom",
        "title": "New Year, Better Bedroom",
@@ -451,6 +562,27 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "7:00 PM CT",
        "label": null,
        "when": "Thu Dec 31, 7:00 PM CT"
+      }
+     ]
+    },
+    {
+     "day": "Fri Jan 1",
+     "note": null,
+     "items": [
+      {
+       "slug": "friday-clocked-out",
+       "title": "Friday, Clocked Out",
+       "feed": "/ready/friday-clocked-out-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "The laptop is closed, the candles are lit and the weekend officially starts now.\n\nHosting your favorite people or heading somewhere fabulous? Either way, Friday looks good on you.\n\nShop this board: https://fph-shop-next.vercel.app/b/friday-clocked-out\n\n1. Sonder Los Angeles Franklin cutting board, Black Walnut\n2. Fortessa Jupiter beaded hobnail martini glass, Storm Gray, set of 4\n3. Barillio gold bartender kit with black bamboo stand, 23-piece\n4. Denique iron taper candle holder set of 3, Black\n5. Coutgo slingback kitten heels, Suede-black\n6. Joryin woven evening clutch, Black Woven Leather & Suede\n7. WOWORAMA wide chunky cuff bangle, Gold Cuff\n8. AUTOMET oversized faux leather jacket, Black\n\n#feelingprettyhome #fridaymood #weekendedit #blackandgold #everydayluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-friday-clocked-out",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Fri Jan 1",
+       "time": "11:00 AM CT",
+       "label": null,
+       "when": "Fri Jan 1, 11:00 AM CT"
       }
      ]
     },
@@ -535,8 +667,9 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Sun Dec 27",
        "time": "3:00 PM CT",
-       "label": null,
-       "when": "Sun Dec 27, 3:00 PM CT"
+       "label": "Uncertain",
+       "when": "Sun Dec 27, 3:00 PM CT",
+       "notice": "Uncertain since Dec 18 — check Instagram Scheduled content before rescheduling."
       },
       {
        "slug": "the-camel-edit-gifts",
@@ -557,7 +690,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
     },
     {
      "day": "Mon Dec 28",
-     "note": "No times were given for Coffee Bar Edit or Bathroom Counter; they are listed in Gina's order.",
+     "note": "No time was given for Coffee Bar Edit.",
      "items": [
       {
        "slug": "coffee-bar-edit",
@@ -601,12 +734,12 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "kind": "post",
        "caption": "Bathroom Counter\nShop this board: https://fph-shop-next.vercel.app/b/bathroom-counter\n\n1. Brighter Barns amber glass soap dispenser set + tray\n2. Brighter Barns matte black shampoo/conditioner/body wash set\n3. Koville Romano travertine vanity tray 12x8\n4. Kook embossed ivory ceramic canisters, bamboo lids (set of 3)\n5. Matte black tissue box cover with bamboo lid\n6. H Halston amber glass Q-tip jar, gold lid\n7. Ribbed smoke-grey glass apothecary jar, matte black lid\n8. YAUKPH black ribbed toothbrush holder\n9. Creative Home beige marble soap dish\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
        "postedKey": "fph-posted-bathroom-counter",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling. No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Mon Dec 28",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Mon Dec 28, time TBD"
+       "time": "3:00 PM CT",
+       "label": "Uncertain",
+       "when": "Mon Dec 28, 3:00 PM CT"
       },
       {
        "slug": "mcgee-and-co-vibes",
@@ -620,14 +753,15 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Mon Dec 28",
        "time": "7:00 PM CT",
-       "label": null,
-       "when": "Mon Dec 28, 7:00 PM CT"
+       "label": "Uncertain",
+       "when": "Mon Dec 28, 7:00 PM CT",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling."
       }
      ]
     },
     {
      "day": "Tue Dec 29",
-     "note": "No times were given for Housewarming Gifts That Look Expensive or Matte Black Kitchen Edit; they are listed in Gina's order.",
+     "note": null,
      "items": [
       {
        "slug": "the-varley-look-for-less",
@@ -641,25 +775,9 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Tue Dec 29",
        "time": "11:00 AM CT",
-       "label": null,
-       "when": "Tue Dec 29, 11:00 AM CT"
-      },
-      {
-       "slug": "wildest-wishes",
-       "title": "Wildest Wishes Reel (Week of reels, Day 4)",
-       "feed": "/ready/wildest-wishes-225-week-reel-cover.png",
-       "story": null,
-       "reel": "/ready/wildest-wishes-225-week-reel.mp4",
-       "poster": "/ready/wildest-wishes-225-week-reel-cover.png",
-       "kind": "reel",
-       "caption": "The ultimate wishlist for the leopard-obsessed girl. Cozy little indulgences, pretty accessories and gifts that look as good as they feel. Whether you’re shopping for her or yourself, this is your sign to go a little wild.\n\nThe Leopard Diaries | 04/04\nWhich chapter was your favorite?\n\nShop this board: https://fph-shop-next.vercel.app/b/wildest-wishes\n\n1. Ekouaer satin silk long-sleeve button-down pajama set, leopard\n2. GUND Philbin classic teddy bear, chocolate brown, 12 in\n3. FEHNFBJ genuine leather croc-embossed iPhone case, dark chocolate\n4. Women's memory foam fuzzy cross-band faux fur slippers, leopard\n5. NEST New York Madagascar Vanilla perfume oil, 1 fl oz\n6. STANLEY Quencher H2.0 tumbler, 40 oz, Mahogany Gloss\n7. Coach Essential Card Case, Maple\n8. Leopard travel jewelry box, square zip case\n9. 2L hot water bottle with cable-knit cover, brown\n\n#feelingprettyhome #theleoparddiaries #leopardgifts #giftguideforher #moodygifts\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-wildest-wishes-week-reel-day4",
-       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Tue Dec 29",
-       "time": "12:00 PM CT",
-       "label": null,
-       "when": "Tue Dec 29, 12:00 PM CT"
+       "label": "Uncertain",
+       "when": "Tue Dec 29, 11:00 AM CT",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling."
       },
       {
        "slug": "housewarming-gifts-that-look-expensive",
@@ -670,84 +788,19 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "kind": "post",
        "caption": "Housewarming Gifts That Look Expensive\nShop this board: https://fph-shop-next.vercel.app/b/housewarming-gifts-that-look-expensive\n\n1. Walnut Wood Serving Tray with Gold Metal Handles, 15.75\"\n2. Tall Matte Black Ceramic Vase (Ella)\n3. White Marble Cheese & Charcuterie Board, 8x12\"\n4. Large Sandstone White Ceramic Vase, 10.8\"\n5. Lenox Curva Luxe Smoke All-Purpose Wine Glasses, Set of 4\n6. Walnut Valet / Catchall Tray\n7. Brown Emperador Marble Coasters, Set of 4\n8. HofferRuffer Travertine Candlestick Holders, Set of 2\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
        "postedKey": "fph-posted-housewarming-gifts-that-look-expensive",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. An older caption is on file (/workspace/fph-manual-post-kit/42-fph-housewarming-gifts-expensive-taupe-plaster-caption.txt), left off here: it links the old site (feelingprettyhome.vercel.app) instead of the shop board, has no numbered product list, and has 7 hashtags.",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling. No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. An older caption is on file (/workspace/fph-manual-post-kit/42-fph-housewarming-gifts-expensive-taupe-plaster-caption.txt), left off here: it links the old site (feelingprettyhome.vercel.app) instead of the shop board, has no numbered product list, and has 7 hashtags.",
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Tue Dec 29",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Tue Dec 29, time TBD"
-      },
-      {
-       "slug": "matte-black-kitchen-edit",
-       "title": "Matte Black Kitchen Edit",
-       "feed": "/ready/matte-black-kitchen-edit-post.png",
-       "story": null,
-       "reel": null,
-       "kind": "post",
-       "caption": "Matte Black Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/matte-black-kitchen-edit\n\n1. Fellow Clyde Electric Kettle 1.5 Liter - matte black\n2. 10 Strawberry Street Marquis matte black ceramic canister set (3)\n3. LATCHHOOK matte black ceramic utensil holder\n4. Koville 16'' Black Marble Lazy Susan\n5. Restaurantware Rectangle Slate Platter\n6. YMXYJM Large Decorative Bowl (black)\n7. Vintage Black Taper Candle Holders Set of 4\n8. Large Round Black Vase with Pottery Look\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-matte-black-kitchen-edit",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Tue Dec 29",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Tue Dec 29, time TBD"
+       "time": "3:00 PM CT",
+       "label": "Uncertain",
+       "when": "Tue Dec 29, 3:00 PM CT"
       }
      ]
     },
     {
      "day": "Wed Dec 30",
-     "note": "No times were given for Elevated Kitchen Edit, Mug Shelf Edit, Light Oak & Ivory Edit or Organic Office; they are listed in Gina's order.",
+     "note": null,
      "items": [
-      {
-       "slug": "elevated-kitchen-edit",
-       "title": "Elevated Kitchen Edit",
-       "feed": "/ready/elevated-kitchen-edit-post.png",
-       "story": null,
-       "reel": null,
-       "kind": "post",
-       "caption": "Elevated Kitchen Edit\nShop this board: https://fph-shop-next.vercel.app/b/elevated-kitchen-edit\n\n1. Yedio Porcelain Cake Stand, 12 Inch Round Cake Stand Display, White | Stable Base, For Cakes, Cupcak\n2. Kitchen Utensil Holder, 7 Inches Large Ceramic Utensil Holder for Countertop, Lace Emboss Cooking Utensil Croc\n3. Deobath Large Decorative Bowl - Fruit Bowl for Kitchen Counter - Modern Decorative Bowl for Home Dec\n4. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n5. Marble charcuterie board: Acacia wood marble chopping board - suitable for kitchen, great gift for friends (wh\n6. Koville 16'' Black Marble Lazy Susan Marble Turntable for Kitchen Dinning, Lazy Susans Organizer for Cabinet,\n7. RedCall Universal Knife Block Without Knives - 14 Slot Wooden Knife Holder for Countertop, Large Bam\n8. DRESSOOS Wooden Bread Box Lid for Kitchen Counter, Bamboo Storage Organizer | Natural Bamboo Materia\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-elevated-kitchen-edit",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Wed Dec 30",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Wed Dec 30, time TBD"
-      },
-      {
-       "slug": "mug-shelf-edit",
-       "title": "Mug Shelf Edit",
-       "feed": "/boards/mug-shelf-edit.png",
-       "story": null,
-       "reel": null,
-       "kind": "post",
-       "caption": "Mug Shelf Edit\nShop this board: https://fph-shop-next.vercel.app/b/mug-shelf-edit\n\n1. MORA Ceramic Large Latte Mug Set of 4, 16oz - Microwavable, Porcelain Coffee Cups With Big Hand\n2. Bosmarlin Ceramic Coffee Mug Set of 4, 17 Oz, Coffee Cups with Big Handle, Microwave Safe, Uniq\n3. DeeCoo Matte White Coffee Mugs Set of 4, 12 Ounce Mug with Handles, Ceramic Stoneware Catering\n4. JINGUS Coffee Mugs, 15 Ounce Coffee Cups Set of 6, Ceramic Mugs with Handle | Creamy White Coff\n5. MALACASA 16oz Ceramic Coffee Mugs Set of 4, Khaki White | Stackable Coffee Cups with Straight-S\n6. FUN ELEMENTS Coffee Mugs Set of 6, 12.8 oz Ceramic Speckled Coffee Cups Set | Artisan Speckled\n7. SANGO Anderson Black Coffee Mugs Set of 4, 16.5 oz Stoneware Coffee Mug Set, Big Ceramic Tea Cu\n8. Marble Creek Ceramic Campfire Mug, 15oz - Set of 4 (Sand)\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-mug-shelf-edit",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting. Image is the 2:3 (1000x1500) pin; no 4:5 crop exists on the box.",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Wed Dec 30",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Wed Dec 30, time TBD"
-      },
-      {
-       "slug": "mcgee-and-co-vibes",
-       "title": "McGee & Co. Vibes, Amazon Prices Reel (Week of reels, Day 6)",
-       "feed": "/ready/mcgee-vibes-console-183-week-reel-cover.png",
-       "story": null,
-       "reel": "/ready/mcgee-vibes-console-183-week-reel.mp4",
-       "poster": "/ready/mcgee-vibes-console-183-week-reel-cover.png",
-       "kind": "reel",
-       "caption": "Start with a landscape print and give it its own little brass light. Add a clay vase and a wood tray for keys, then hide the everyday stuff in a lidded basket. That’s the whole formula.\n\nShop this board: https://fph-shop-next.vercel.app/b/mcgee-and-co-vibes\n\n1. Countryside landscape vintage gold framed wall art, 16x24\n2. Kryoza rechargeable motion sensor picture light, brass, 24 in\n3. LB2 brown ceramic large vase, 11.8 in\n4. Kate and Laurel Lissi scalloped walnut rectangle tray, 16x12\n5. Hipiwe rattan basket with lid\n6. Fairlee 26 in antique brass candlestick table lamp\n7. Modway Soma 62 in narrow rattan console table in walnut\n\n#feelingprettyhome #mcgeeandcoinspired #consoledecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-mcgee-and-co-vibes-week-reel-day6",
-       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Wed Dec 30",
-       "time": "12:00 PM CT",
-       "label": null,
-       "when": "Wed Dec 30, 12:00 PM CT"
-      },
       {
        "slug": "light-oak-and-ivory-edit",
        "title": "Light Oak & Ivory Edit",
@@ -757,12 +810,12 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "kind": "post",
        "caption": "Light Oak & Ivory Edit\nShop this board: https://fph-shop-next.vercel.app/b/light-oak-and-ivory-edit\n\n1. Decorative Bowl MANGO WOOD Decorative Bowls for Home Decor - Organic Modern Home Decor Bowl Key Bowl, Candy Bo\n2. HomePop 18\" Round Ottoman - Cream Boucle : Home & Kitchen\n3. Seagrass Storage Basket for Bathroom - Toilet Tank with Lid, Wicker Woven Narrow Basket for Organizi\n4. vancasso Sabine Ceramic Canister with Airtight Wood Lid - 36 oz Kitchen Storage Container for Coffee, Tea, Sug\n5. YESWOOD Small Vanity Stool with Backrest, Natural & White | Solid Oak Wood, Eco-Cloud Cover Upholste\n6. Koville Romano Travertine Vanity Tray, 11\"x8\" Natural Stone Organizer Tray for Countertop Bathroom K\n7. Battilo Cream White Ivory Throw Blanket for Couch, 51x 67 Inch, Woven Chenille Knit Throw Blanket for Chair, S\n8. Acacia Wood Serving Tray,13\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
        "postedKey": "fph-posted-light-oak-and-ivory-edit",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling. No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Wed Dec 30",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Wed Dec 30, time TBD"
+       "time": "3:00 PM CT",
+       "label": "Uncertain",
+       "when": "Wed Dec 30, 3:00 PM CT"
       },
       {
        "slug": "organic-office",
@@ -773,35 +826,12 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "kind": "post",
        "caption": "Organic Office\nShop this board: https://fph-shop-next.vercel.app/b/organic-office\n\n1. Cream boucle shell swivel desk chair with armrests\n2. White geometric ceramic table lamp, linen shade\n3. KIRIGEN walnut-brown wood monitor riser 15.4\"\n4. Natural travertine tray 15x10\n5. Nekmit brown leather desk blotter 17x12\n6. MobileVision dark brown file folder organizer (5 slots)\n7. Jetec walnut pen/pencil holder, 6 compartments\n8. Walnut wireless charger stand (MagSafe-compatible)\n9. muso wood walnut & aluminum pen cup\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
        "postedKey": "fph-posted-organic-office",
-       "notice": "No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
+       "notice": "Uncertain — restart interrupted scheduling; check Instagram Scheduled content before rescheduling. No original posting caption was on file. This is the shop title, link, and product list only, with no intro from Gina and no hashtags. Gina's intro and hashtags are needed before posting.",
        "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
        "day": "Wed Dec 30",
-       "time": "Time TBD",
-       "label": null,
-       "when": "Wed Dec 30, time TBD"
-      }
-     ]
-    },
-    {
-     "day": "Thu Dec 31",
-     "note": null,
-     "items": [
-      {
-       "slug": "latte-girl-wishlist",
-       "title": "The Latte Girl Wishlist Reel (Week of reels, Day 7)",
-       "feed": "/ready/latte-girl-wishlist-212-week-reel-cover.png",
-       "story": null,
-       "reel": "/ready/latte-girl-wishlist-212-week-reel.mp4",
-       "poster": "/ready/latte-girl-wishlist-212-week-reel-cover.png",
-       "kind": "reel",
-       "caption": "A little leopard, a lot of chocolate brown and just the right amount of gold. From playful little finds to everyday luxuries, this wishlist is giving expensive taste with a side of espresso.\n\nShop this board: https://fph-shop-next.vercel.app/b/latte-girl-wishlist\n\n1. Hana Mia acetate claw clip, Mocha\n2. Jellycat Amuseables Cinnamon Bun\n3. ONEWISH glass mushroom lamp, amber tortoiseshell\n4. PAVOI 14K gold plated chunky open twist ring\n5. Crocodile glossy phone case, dark chocolate, iPhone 16 Pro\n6. YSL Libre eau de parfum, 3.0 oz\n7. L'OCCITANE 25% shea butter hand balm, 5.3 oz\n8. Juicy Couture leopard faux fur cosmetic bag\n9. Peugeot 14K gold plated tank watch, brown leather\n10. Bone china cup & saucer, leopard\n11. LANEIGE S'more Kisses set\n12. Hatch Restore 3, Putty\n\n#feelingprettyhome #lattegirl #chocolatebrown #leopardprint #giftguide2026\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-latte-girl-wishlist-week-reel-day7",
-       "notice": "Recheck prices before posting (boards post in January; prices are from Dec 12).",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Thu Dec 31",
-       "time": "12:00 PM CT",
-       "label": null,
-       "when": "Thu Dec 31, 12:00 PM CT"
+       "time": "7:00 PM CT",
+       "label": "Uncertain",
+       "when": "Wed Dec 30, 7:00 PM CT"
       }
      ]
     },
@@ -809,21 +839,6 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
      "day": "Fri Jan 1",
      "note": "Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content.",
      "items": [
-      {
-       "slug": "friday-clocked-out",
-       "title": "Friday, Clocked Out",
-       "feed": "/ready/friday-clocked-out-post.png",
-       "story": null,
-       "reel": null,
-       "kind": "post",
-       "caption": "The laptop is closed, the candles are lit and the weekend officially starts now.\n\nHosting your favorite people or heading somewhere fabulous? Either way, Friday looks good on you.\n\nShop this board: https://fph-shop-next.vercel.app/b/friday-clocked-out\n\n1. Sonder Los Angeles Franklin cutting board, Black Walnut\n2. Fortessa Jupiter beaded hobnail martini glass, Storm Gray, set of 4\n3. Barillio gold bartender kit with black bamboo stand, 23-piece\n4. Denique iron taper candle holder set of 3, Black\n5. Coutgo slingback kitten heels, Suede-black\n6. Joryin woven evening clutch, Black Woven Leather & Suede\n7. WOWORAMA wide chunky cuff bangle, Gold Cuff\n8. AUTOMET oversized faux leather jacket, Black\n\n#feelingprettyhome #fridaymood #weekendedit #blackandgold #everydayluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-       "postedKey": "fph-posted-friday-clocked-out",
-       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
-       "day": "Fri Jan 1",
-       "time": "11:00 AM CT",
-       "label": null,
-       "when": "Fri Jan 1, 11:00 AM CT"
-      },
       {
        "slug": "the-holiday-hangover",
        "title": "The Holiday Hangover",
