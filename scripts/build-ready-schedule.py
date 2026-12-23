@@ -361,6 +361,25 @@ def main() -> int:
                         "postedKey": "fph-posted-the-arhaus-edit", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina asked (Dec 23, 2026) for the matching 1000x1500 (2:3) Pinterest pin of each approved
+    # Designer Home Edit board on /ready so she can pin it manually. Separate "PINTEREST PIN" card
+    # right after its board. To add 02/06-06/06: copy the pin PNG to public/ready/<slug>-pinterest.png,
+    # save its pinterest-pin.txt as scripts/<slug>-pinterest-pin.txt, and append pinterest_pin(...).
+    def pinterest_pin(slug: str, title: str) -> dict:
+        txt = read(ROOT / "scripts" / f"{slug}-pinterest-pin.txt")
+        fields = {}
+        for part in re.split(r"\n(?=Pin Title:|Pin Description:|Destination URL:)", txt.strip()):
+            k, _, val = part.partition(":")
+            fields[k.strip()] = val.strip()
+        return {"n": None, "slug": slug, "title": f"{title} — Pinterest Pin",
+                "feed": None, "story": None, "caption": None, "kind": "pinterest",
+                "pin": {"image": f"/ready/{slug}-pinterest.png", "title": fields["Pin Title"],
+                        "description": fields["Pin Description"], "destination": fields["Destination URL"]},
+                "postedKey": f"fph-posted-{slug}-pinterest", "group": "Approved, not scheduled yet",
+                "when": None, "scheduled": False, "section": "Not scheduled yet"}
+
+    unscheduled.append(pinterest_pin("the-arhaus-edit", "The Arhaus Edit"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -372,7 +391,7 @@ def main() -> int:
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"
-        "caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;section?:string;day?:string;time?:string;label?:string|null};\n"
+        "caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;section?:string;day?:string;time?:string;label?:string|null;pin?:{image:string;title:string;description:string;destination:string}|null};\n"
         "export type ReadyDay={day:string;note:string|null;items:ReadyCard[]};\n"
         "export type ReadySection={section:string;days:ReadyDay[]};\n"
         "export type PostedItem={slug:string;title:string;feed:string|null;url:string};\n"

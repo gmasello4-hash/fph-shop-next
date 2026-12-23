@@ -42,3 +42,7 @@
 .rd-nav{display:flex;gap:8px;margin-bottom:12px}
 .rd-tab{flex:1;text-align:center;padding:10px 12px;border-radius:10px;border:1px solid #ccc;text-decoration:none;color:#222;font-weight:600;font-size:.95rem;background:#fff}
 .rd-tab-active{background:#222;color:#fff;border-color:#222}
+
+.rd-pincard{border-style:dashed;border-color:#b3261e}
+.rd-pinbadge{background:#b3261e}
+.rd-pincard .rd-url a{color:inherit}

@@ -7,10 +7,25 @@ async function copyText(t:string){
 }
 function Btn({text,label}:{text:string;label:string}){const[d,setD]=useState(false);
   return <button type="button" className="rd-btn" onClick={async()=>{if(await copyText(text)){setD(true);setTimeout(()=>setD(false),2000)}}}>{d?"Copied!":label}</button>}
-export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,notice,when,scheduled,reel,kind,poster,postCaption,formats,time,label,assetsNeeded}:{slug:string;title:string;feed:string|null;story:string|null;caption:string|null;url:string;postedKey?:string;notice?:string|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;time?:string|null;label?:string|null;assetsNeeded?:boolean}){
+export type ReadyPin={image:string;title:string;description:string;destination:string};
+export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,notice,when,scheduled,reel,kind,poster,postCaption,formats,time,label,assetsNeeded,pin}:{slug:string;title:string;feed:string|null;story:string|null;caption:string|null;url:string;postedKey?:string;notice?:string|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;time?:string|null;label?:string|null;assetsNeeded?:boolean;pin?:ReadyPin|null}){
   const key=postedKey||`fph-posted-${slug}`;const[p,setP]=useState(false);
-  const isReel=kind==="reel";const isPost=kind==="post";
+  const isReel=kind==="reel";const isPost=kind==="post";const isPin=kind==="pinterest"&&Boolean(pin);
   useEffect(()=>{if(!scheduled)setP(localStorage.getItem(key)==="1")},[key,scheduled]);
+  if(isPin&&pin){
+    return(<section className={`rd-card rd-pincard${p?" rd-posted":""}`}>
+      <h2 className="rd-title">{title}</h2>
+      <p className="rd-badge rd-pinbadge">PINTEREST PIN · 1000×1500</p>
+      {notice?<p className="rd-flag">{notice}</p>:null}
+      <div className="rd-imgs">
+        <figure><img src={pin.image} alt={`${title} Pinterest pin`} width={1000} height={1500} loading="lazy"/><a className="rd-dl" href={pin.image} download>Save pin image</a></figure>
+      </div>
+      <p className="rd-sublabel">Pin Title</p><pre className="rd-cap">{pin.title}</pre><Btn text={pin.title} label="Copy pin title"/>
+      <p className="rd-sublabel">Pin Description</p><pre className="rd-cap">{pin.description}</pre><Btn text={pin.description} label="Copy pin description"/>
+      <p className="rd-sublabel">Destination URL</p><p className="rd-url"><a href={pin.destination}>{pin.destination}</a></p><Btn text={pin.destination} label="Copy destination URL"/>
+      <label className="rd-check"><input type="checkbox" checked={p} onChange={e=>{setP(e.target.checked);localStorage.setItem(key,e.target.checked?"1":"0")}}/> Pinned</label>
+    </section>);
+  }
   return(<section className={`rd-card${p?" rd-posted":""}${scheduled?" rd-scheduled":""}`}>
     {time?<p className="rd-time">{time}{label?<span className="rd-label">{label}</span>:null}</p>:null}
     <h2 className="rd-title">{title}</h2>
