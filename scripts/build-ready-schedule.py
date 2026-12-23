@@ -354,6 +354,13 @@ def main() -> int:
                         "notice": "Waiting to be scheduled: blocked by Instagram\u2019s 45-post queue limit (Dec 23, 2026); slots free up as posts publish.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved The Arhaus Edit v3 (Designer Home Edit 01/06, 4:5), Dec 23, 2026.
+    unscheduled.append({"n": None, "slug": "the-arhaus-edit", "title": "The Arhaus Edit",
+                        "feed": "/ready/the-arhaus-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-arhaus-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-arhaus-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,

@@ -1150,6 +1150,19 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-arhaus-edit",
+   "title": "The Arhaus Edit",
+   "feed": "/ready/the-arhaus-edit-post.png",
+   "story": null,
+   "caption": "The Arhaus look is all about organic texture and moody warmth. A dimpled bronze lamp, an aged terracotta vase, a travertine pedestal bowl and dark wood accents bring that collected, designer feel home, all from Amazon.\n\nShop the look through the link in bio.\n\nThe Arhaus Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-arhaus-edit\n\n1. Terracotta Vase\n2. Bronze Table Lamp\n3. Moody Landscape Art\n4. Travertine Bowl\n5. Dark Wood Knot\n6. Brown Throw\n7. Marble Bookends\n8. Smoked Glass Vase\n9. Brass Candleholders\n\n#AmazonHome #OrganicModern #MoodyInteriors #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-arhaus-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

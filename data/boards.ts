@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-arhaus-edit",
+  "title": "The Arhaus Edit",
+  "image": "/boards/the-arhaus-edit.png",
+  "items": [
+    {
+      "name": "Terracotta Vase",
+      "url": "https://www.amazon.com/dp/B0H1M25W5Z?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Bronze Table Lamp",
+      "url": "https://www.amazon.com/dp/B01CBPL8JI?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Moody Landscape Art",
+      "url": "https://www.amazon.com/dp/B0FKYFYCDV?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Travertine Bowl",
+      "url": "https://www.amazon.com/dp/B0GYWQSXXK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Dark Wood Knot",
+      "url": "https://www.amazon.com/dp/B0H44NKY8Q?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brown Throw",
+      "url": "https://www.amazon.com/dp/B0GSQPSDRN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marble Bookends",
+      "url": "https://www.amazon.com/dp/B0CQY19M7R?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Glass Vase",
+      "url": "https://www.amazon.com/dp/B0BY98C6NZ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass Candleholders",
+      "url": "https://www.amazon.com/dp/B0BV9XJF8Q?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-warm-color-edit",
   "title": "The Warm Color Edit",
   "image": "/boards/the-warm-color-edit.png",
