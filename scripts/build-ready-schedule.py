@@ -170,6 +170,11 @@ def main() -> int:
                               notice="6 of 7 items are third-party sellers (ceramic table lamp is sold by Amazon); check new stock on item 6 (brass & frosted glass sconces) and item 7 (aged stoneware vase) before posting."),
         "hangoverheld": lambda: dict(cards["hangover"](),
                                     notice="Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content. Planned for Fri Jan 1, 3pm once it is deleted."),
+        # Dec 23, 2026 6:42 AM CT (Gina): boards-only scheduling. Moved out of Not scheduled yet.
+        "warmmodern": lambda: dict(post_card("the-warm-modern-living-room", "The Warm Modern Living Room", "/ready/the-warm-modern-living-room-post.png", read(ROOT / "scripts" / "the-warm-modern-living-room-caption.txt")), notice="3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting."),
+        "hardware": lambda: dict(post_card("the-hardware-edit", "The Hardware Edit", "/ready/the-hardware-edit-post.png", read(ROOT / "scripts" / "the-hardware-edit-caption.txt")), notice="Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks."),
+        "softglow": lambda: dict(post_card("the-soft-glow-edit", "The Soft Glow Edit", "/ready/the-soft-glow-edit-post.png", read(ROOT / "scripts" / "the-soft-glow-edit-caption.txt")), notice="Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting."),
+        "kathykuo": lambda: dict(post_card("the-kathy-kuo-edit", "The Kathy Kuo Edit", "/ready/the-kathy-kuo-edit-post.png", read(ROOT / "scripts" / "the-kathy-kuo-edit-caption.txt"))),
     }
 
     confirmed = [
@@ -187,9 +192,12 @@ def main() -> int:
         ("Tue Dec 29", [("12pm", "wishesReel"), ("7pm", "matteblack")], None),
         ("Wed Dec 30", [("7am", "elevkitchen"), ("11am", "mugshelf"), ("12pm", "mcgeeReel")], None),
         ("Thu Dec 31", [("12pm", "latteReel"), ("7pm", "newyear")], None),
-        ("Fri Jan 1", [("11am", "friday")], None),
+        # Dec 23, 2026 6:42 AM CT (Gina): Warm Modern Living Room Fri Jan 1 7am; The Hardware Edit Fri Jan 1 7pm.
+        ("Fri Jan 1", [("7am", "warmmodern"), ("11am", "friday"), ("7pm", "hardware")], None),
         ("Sat Jan 2", [("7pm", "dining")], None),
         ("Sun Jan 3", [("11am", "fireplace"), ("3pm", "rustic")], None),
+        # Dec 23, 2026 6:42 AM CT (Gina): The Kathy Kuo Edit Mon Jan 4 7am.
+        ("Mon Jan 4", [("7am", "kathykuo")], None),
     ]
     waiting = [
         # Dec 22, 2026 7:19 PM CT (Gina): final scheduling retry. Seven items moved to Confirmed; the uncertain items stay here with their times.
@@ -199,6 +207,8 @@ def main() -> int:
         ("Wed Dec 30", [("3pm", "lightoak", "Uncertain"), ("7pm", "organicoffice", "Uncertain")], None),
         ("Fri Jan 1", [("3pm", "hangoverheld", "Held until old slot deleted")], "Held until Gina deletes the old slot Holiday Hangover, Sat Jan 2, 11am, in Instagram Scheduled content."),
         ("Sat Jan 2", [("7am", "moodyentry", "Held until old slot deleted"), ("11am", "bath", "Held until old slot deleted"), ("3pm", "euro", "Held until old slot deleted")], "Held until Gina deletes the old slots in Instagram Scheduled content: Moody Entryway Thu Dec 31, 7am; The Luxury Bath Edit Thu Dec 31, 11am; The European Apartment Thu Dec 31, 3pm."),
+        # Dec 23, 2026 6:42 AM CT (Gina): The Soft Glow Edit Sun Jan 3 7pm — uncertain (scheduling card timed out).
+        ("Sun Jan 3", [("7pm", "softglow", "Uncertain")], None),
     ]
 
     out_sections = []
@@ -243,6 +253,7 @@ def main() -> int:
     UNCERTAIN_RL = "Uncertain since Dec 18 — check Instagram Scheduled content before rescheduling."
     uncertain_posts = {"bathroom-counter", "mcgee-and-co-vibes", "the-varley-look-for-less",
                        "housewarming-gifts-that-look-expensive", "light-oak-and-ivory-edit", "organic-office"}
+    UNCERTAIN_SG = "Uncertain — scheduling card timed out; check Instagram Scheduled content to confirm Sun Jan 3, 7pm."
     for day in out_sections[1]["days"]:
         for c in day["items"]:
             note = None
@@ -250,6 +261,8 @@ def main() -> int:
                 note = UNCERTAIN_RL
             elif c["slug"] in uncertain_posts and c.get("kind") != "reel":
                 note = UNCERTAIN
+            elif c["slug"] == "the-soft-glow-edit" and c.get("kind") != "reel":
+                note = UNCERTAIN_SG
             if note:
                 c["notice"] = note + (" " + c["notice"] if c.get("notice") else "")
 
@@ -291,13 +304,6 @@ def main() -> int:
 
     # Dec 21, 2026 10:26 PM CT (Gina): the six newly approved boards moved into Confirmed (Dec 31-Jan 3) or Waiting (Jan 1-2, held pending deletions).
 
-    # Gina approved The Warm Modern Living Room (Room-Concept Board 01), updated PNG, Dec 21, 2026 10:50 PM CT.
-    unscheduled.append({"n": None, "slug": "the-warm-modern-living-room", "title": "The Warm Modern Living Room",
-                        "feed": "/ready/the-warm-modern-living-room-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-warm-modern-living-room-caption.txt"),
-                        "postedKey": "fph-posted-the-warm-modern-living-room", "group": "Approved, not scheduled yet",
-                        "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
     # Gina approved Small Amazon Gifts That Look Expensive (Last-Minute Finds, Reel 01), Dec 22, 2026 6:42 AM CT.
     unscheduled.append({"n": None, "slug": "last-minute-small-gifts-reel-01", "title": "Small Amazon Gifts That Look Expensive Reel",
                         "feed": "/ready/last-minute-small-gifts-reel-01-cover.png", "story": None,
@@ -319,52 +325,33 @@ def main() -> int:
                         "caption": read(ROOT / "scripts" / "the-kitchen-little-luxuries-reel-caption.txt"),
                         "postedKey": "fph-posted-the-kitchen-little-luxuries-reel-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved The Hardware Edit (Expensive Details Series 01/06, batch 271, 4:5), Dec 22, 2026 2:59 PM CT.
-    unscheduled.append({"n": None, "slug": "the-hardware-edit", "title": "The Hardware Edit",
-                        "feed": "/ready/the-hardware-edit-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-hardware-edit-caption.txt"),
-                        "postedKey": "fph-posted-the-hardware-edit", "group": "Approved, not scheduled yet",
-                        "notice": "Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved The Soft Glow Edit (Expensive Details Series 02/06, batch 272, 4:5), Dec 22, 2026 5:00 PM CT.
-    unscheduled.append({"n": None, "slug": "the-soft-glow-edit", "title": "The Soft Glow Edit",
-                        "feed": "/ready/the-soft-glow-edit-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-soft-glow-edit-caption.txt"),
-                        "postedKey": "fph-posted-the-soft-glow-edit", "group": "Approved, not scheduled yet",
-                        "notice": "Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-    # Gina approved The Kathy Kuo Edit (Kathy Kuo Home Impact affiliate board, 4:5), Dec 22, 2026 8:50 PM CT.
-    unscheduled.append({"n": None, "slug": "the-kathy-kuo-edit", "title": "The Kathy Kuo Edit",
-                        "feed": "/ready/the-kathy-kuo-edit-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-kathy-kuo-edit-caption.txt"),
-                        "postedKey": "fph-posted-the-kathy-kuo-edit", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
     # Gina approved Art of the Frame (Expensive Details Series 03/06, batch 273, 4:5), Dec 22, 2026 8:50 PM CT.
     unscheduled.append({"n": None, "slug": "art-of-the-frame", "title": "Art of the Frame",
                         "feed": "/ready/art-of-the-frame-post.png", "story": None,
                         "caption": read(ROOT / "scripts" / "art-of-the-frame-caption.txt"),
                         "postedKey": "fph-posted-art-of-the-frame", "group": "Approved, not scheduled yet",
-                        "notice": "Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
+                        "notice": "Waiting to be scheduled: blocked by Instagram\u2019s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     # Gina approved The Texture Edit (Expensive Details Series 04/06, batch 274, 4:5), Dec 23, 2026 12:39 AM CT.
     unscheduled.append({"n": None, "slug": "the-texture-edit", "title": "The Texture Edit",
                         "feed": "/ready/the-texture-edit-post.png", "story": None,
                         "caption": read(ROOT / "scripts" / "the-texture-edit-caption.txt"),
                         "postedKey": "fph-posted-the-texture-edit", "group": "Approved, not scheduled yet",
-                        "notice": "Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
+                        "notice": "Waiting to be scheduled: blocked by Instagram\u2019s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     # Gina approved The Finishing Touch v2 (Expensive Details Series 06/06, batch 276, 4:5), Dec 23, 2026 12:43 AM CT.
     unscheduled.append({"n": None, "slug": "the-finishing-touch", "title": "The Finishing Touch",
                         "feed": "/ready/the-finishing-touch-post.png", "story": None,
                         "caption": read(ROOT / "scripts" / "the-finishing-touch-caption.txt"),
                         "postedKey": "fph-posted-the-finishing-touch", "group": "Approved, not scheduled yet",
-                        "notice": "Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
+                        "notice": "Waiting to be scheduled: blocked by Instagram\u2019s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     # Gina approved The Beautifully Set Table v2 (Expensive Details Series 05/06, 4:5), Dec 23, 2026 12:47 AM CT.
     unscheduled.append({"n": None, "slug": "the-beautifully-set-table", "title": "The Beautifully Set Table",
                         "feed": "/ready/the-beautifully-set-table-post.png", "story": None,
                         "caption": read(ROOT / "scripts" / "the-beautifully-set-table-caption.txt"),
                         "postedKey": "fph-posted-the-beautifully-set-table", "group": "Approved, not scheduled yet",
+                        "notice": "Waiting to be scheduled: blocked by Instagram\u2019s 45-post queue limit (Dec 23, 2026); slots free up as posts publish.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.

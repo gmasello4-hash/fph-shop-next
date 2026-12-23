@@ -570,6 +570,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
      "note": null,
      "items": [
       {
+       "slug": "the-warm-modern-living-room",
+       "title": "The Warm Modern Living Room",
+       "feed": "/ready/the-warm-modern-living-room-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "The Warm Modern Living Room 🤍\n\nSoft curves, rich texture, and a palette that feels warm from the moment you walk in. A cream bouclé sectional anchors the room, a burgundy velvet swivel chair adds depth, and fluted walnut, dark wood drums, and bronze bring that collected, grounded feel. Finish it with a vintage taupe rug, moody abstract art, and a tiered linen-and-brass chandelier overhead.\n\nSave this concept for your next living room refresh, and shop every piece through the link in our bio.\n\nThe Warm Modern Living Room\nShop this board: https://fph-shop-next.vercel.app/b/the-warm-modern-living-room\n\n1. Curved Cream Bouclé Sectional Sofa\n2. Walnut Round Fluted Drum Coffee Table\n3. Framed Burgundy & Neutral Abstract Canvas\n4. Vintage Taupe Oriental Distressed Area Rug\n5. Sculptural Walnut Drum Side Table\n6. Burgundy Velvet Curved Swivel Accent Chair\n7. Oiled Bronze Floor Lamp with Linen Drum Shade\n8. Tiered Linen and Brass Drum Chandelier\n\n#livingroomdesign #warmmodern #moodyinteriors #bouclesofa #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-the-warm-modern-living-room",
+       "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Fri Jan 1",
+       "time": "7:00 AM CT",
+       "label": null,
+       "when": "Fri Jan 1, 7:00 AM CT"
+      },
+      {
        "slug": "friday-clocked-out",
        "title": "Friday, Clocked Out",
        "feed": "/ready/friday-clocked-out-post.png",
@@ -583,6 +599,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "11:00 AM CT",
        "label": null,
        "when": "Fri Jan 1, 11:00 AM CT"
+      },
+      {
+       "slug": "the-hardware-edit",
+       "title": "The Hardware Edit",
+       "feed": "/ready/the-hardware-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "The little details that make builder-grade look custom. Aged brass pulls, knurled knobs and walnut hooks are the easiest way to give cabinets, doors and walls a more expensive, tailored finish.\n\nShop the look through the link in bio.\n\nThe Hardware Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-hardware-edit\n\n1. Knurled Antique Brass Cabinet Pulls\n2. Vintage Antique Brass Cabinet Knobs\n3. Matte Black Wall Hook\n4. Antique Brass Toggle Switch Plate\n5. Walnut + Brass Coat Hooks\n6. Matte Black Door Lever\n7. Antique Brass T-Bar Pulls\n8. Antique Brass Backplate Pulls\n9. Matte Black Dummy Door Knob\n\n#AmazonHome #HardwareUpgrade #HomeDetails #InteriorInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-the-hardware-edit",
+       "notice": "Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks.",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Fri Jan 1",
+       "time": "7:00 PM CT",
+       "label": null,
+       "when": "Fri Jan 1, 7:00 PM CT"
       }
      ]
     },
@@ -643,6 +675,27 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "time": "3:00 PM CT",
        "label": null,
        "when": "Sun Jan 3, 3:00 PM CT"
+      }
+     ]
+    },
+    {
+     "day": "Mon Jan 4",
+     "note": null,
+     "items": [
+      {
+       "slug": "the-kathy-kuo-edit",
+       "title": "The Kathy Kuo Edit",
+       "feed": "/ready/the-kathy-kuo-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "The pieces that make a room feel collected: a fringed mohair swivel chair, a dark wood side table with a drawer, pleated lamplight, and brown ceramic, teak and travertine accents in warm, earthy tones. This is the Kathy Kuo Home edit, all French-modern ease and warm neutrals.\n\nShop the look through the link in bio.\n\nThe Kathy Kuo Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-kathy-kuo-edit\n\n1. Margeaux Traditional Brown Ceramic Pleated Shade Table Lamp\n2. AERIN Calinda Modern Classic Brown Ceramic Tapered Table Vase\n3. Blanche Camel Brown Throw Pillow - 22x22\n4. Mira Modern Classic Brown Faux Mohair Barrel Swivel Chair\n5. Dover French Country Dark Brown Acacia Wood Square Side Table\n6. Vincent Updated Traditional Brown Ceramic Twisted Handle Urn\n7. Dionne Rustic Lodge Natural Teak Wood Wide Bowl\n8. Matthias Modern Classic Grey Travertine Bookends\n9. Tess Updated Traditional Brown Tortoise Glass Ruffled Table Vase\n\n#KathyKuoHome #LuxuryHomeDecor #WarmNeutralHome #HomeInspo #feelingprettyhome\n\n#ad | This post contains affiliate links. As a Kathy Kuo Home affiliate, I may earn a commission from qualifying purchases.\n",
+       "postedKey": "fph-posted-the-kathy-kuo-edit",
+       "section": "Scheduled and confirmed in the queue",
+       "day": "Mon Jan 4",
+       "time": "7:00 AM CT",
+       "label": null,
+       "when": "Mon Jan 4, 7:00 AM CT"
       }
      ]
     }
@@ -910,6 +963,28 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
        "when": "Sat Jan 2, 3:00 PM CT"
       }
      ]
+    },
+    {
+     "day": "Sun Jan 3",
+     "note": null,
+     "items": [
+      {
+       "slug": "the-soft-glow-edit",
+       "title": "The Soft Glow Edit",
+       "feed": "/ready/the-soft-glow-edit-post.png",
+       "story": null,
+       "reel": null,
+       "kind": "post",
+       "caption": "Expensive-looking homes rarely have the big light on. Cordless lamps, picture lights and smoked glass sconces in amber and champagne layer in that soft, warm glow that makes every room feel more inviting.\n\nShop the look through the link in bio.\n\nThe Soft Glow Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-soft-glow-edit\n\n1. Champagne Cordless Table Lamp\n2. Amber Ribbed Glass Table Lamp\n3. Smoked Glass Wall Sconce\n4. Mini Antique Brass Cordless Lamp\n5. Antique Brass Wireless Picture Light\n6. Gold Dimmable Plug-In Sconce\n7. Smoked Ribbed Glass Pendant\n8. Brass Rechargeable Wall Sconce, Amber Ribbed Glass (set of 2)\n9. Gold Cordless Pleated-Shade Lamp (2-pack)\n\n#AmazonHome #AmbientLighting #CozyHome #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+       "postedKey": "fph-posted-the-soft-glow-edit",
+       "notice": "Uncertain — scheduling card timed out; check Instagram Scheduled content to confirm Sun Jan 3, 7pm. Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
+       "section": "Approved, waiting on queue slots (retries Wed and Thu at 8:30pm)",
+       "day": "Sun Jan 3",
+       "time": "7:00 PM CT",
+       "label": "Uncertain",
+       "when": "Sun Jan 3, 7:00 PM CT"
+      }
+     ]
     }
    ]
   }
@@ -971,20 +1046,6 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
-   "slug": "the-warm-modern-living-room",
-   "title": "The Warm Modern Living Room",
-   "feed": "/ready/the-warm-modern-living-room-post.png",
-   "story": null,
-   "caption": "The Warm Modern Living Room 🤍\n\nSoft curves, rich texture, and a palette that feels warm from the moment you walk in. A cream bouclé sectional anchors the room, a burgundy velvet swivel chair adds depth, and fluted walnut, dark wood drums, and bronze bring that collected, grounded feel. Finish it with a vintage taupe rug, moody abstract art, and a tiered linen-and-brass chandelier overhead.\n\nSave this concept for your next living room refresh, and shop every piece through the link in our bio.\n\nThe Warm Modern Living Room\nShop this board: https://fph-shop-next.vercel.app/b/the-warm-modern-living-room\n\n1. Curved Cream Bouclé Sectional Sofa\n2. Walnut Round Fluted Drum Coffee Table\n3. Framed Burgundy & Neutral Abstract Canvas\n4. Vintage Taupe Oriental Distressed Area Rug\n5. Sculptural Walnut Drum Side Table\n6. Burgundy Velvet Curved Swivel Accent Chair\n7. Oiled Bronze Floor Lamp with Linen Drum Shade\n8. Tiered Linen and Brass Drum Chandelier\n\n#livingroomdesign #warmmodern #moodyinteriors #bouclesofa #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-the-warm-modern-living-room",
-   "group": "Approved, not scheduled yet",
-   "notice": "3 of 8 items are sold by Amazon (sofa, rug, walnut side table) and 2 are third-party sellers (coffee table, floor lamp); check stock on newer listings — item 3 (artwork B0HCZYPXGD), item 6 (armchair B0DLK5GMKF), and item 8 (chandelier B0HJW4J7SP) — before posting.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
    "slug": "last-minute-small-gifts-reel-01",
    "title": "Small Amazon Gifts That Look Expensive Reel",
    "feed": "/ready/last-minute-small-gifts-reel-01-cover.png",
@@ -1033,47 +1094,6 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
-   "slug": "the-hardware-edit",
-   "title": "The Hardware Edit",
-   "feed": "/ready/the-hardware-edit-post.png",
-   "story": null,
-   "caption": "The little details that make builder-grade look custom. Aged brass pulls, knurled knobs and walnut hooks are the easiest way to give cabinets, doors and walls a more expensive, tailored finish.\n\nShop the look through the link in bio.\n\nThe Hardware Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-hardware-edit\n\n1. Knurled Antique Brass Cabinet Pulls\n2. Vintage Antique Brass Cabinet Knobs\n3. Matte Black Wall Hook\n4. Antique Brass Toggle Switch Plate\n5. Walnut + Brass Coat Hooks\n6. Matte Black Door Lever\n7. Antique Brass T-Bar Pulls\n8. Antique Brass Backplate Pulls\n9. Matte Black Dummy Door Knob\n\n#AmazonHome #HardwareUpgrade #HomeDetails #InteriorInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-the-hardware-edit",
-   "group": "Approved, not scheduled yet",
-   "notice": "Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "the-soft-glow-edit",
-   "title": "The Soft Glow Edit",
-   "feed": "/ready/the-soft-glow-edit-post.png",
-   "story": null,
-   "caption": "Expensive-looking homes rarely have the big light on. Cordless lamps, picture lights and smoked glass sconces in amber and champagne layer in that soft, warm glow that makes every room feel more inviting.\n\nShop the look through the link in bio.\n\nThe Soft Glow Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-soft-glow-edit\n\n1. Champagne Cordless Table Lamp\n2. Amber Ribbed Glass Table Lamp\n3. Smoked Glass Wall Sconce\n4. Mini Antique Brass Cordless Lamp\n5. Antique Brass Wireless Picture Light\n6. Gold Dimmable Plug-In Sconce\n7. Smoked Ribbed Glass Pendant\n8. Brass Rechargeable Wall Sconce, Amber Ribbed Glass (set of 2)\n9. Gold Cordless Pleated-Shade Lamp (2-pack)\n\n#AmazonHome #AmbientLighting #CozyHome #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
-   "postedKey": "fph-posted-the-soft-glow-edit",
-   "group": "Approved, not scheduled yet",
-   "notice": "Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
-   "slug": "the-kathy-kuo-edit",
-   "title": "The Kathy Kuo Edit",
-   "feed": "/ready/the-kathy-kuo-edit-post.png",
-   "story": null,
-   "caption": "The pieces that make a room feel collected: a fringed mohair swivel chair, a dark wood side table with a drawer, pleated lamplight, and brown ceramic, teak and travertine accents in warm, earthy tones. This is the Kathy Kuo Home edit, all French-modern ease and warm neutrals.\n\nShop the look through the link in bio.\n\nThe Kathy Kuo Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-kathy-kuo-edit\n\n1. Margeaux Traditional Brown Ceramic Pleated Shade Table Lamp\n2. AERIN Calinda Modern Classic Brown Ceramic Tapered Table Vase\n3. Blanche Camel Brown Throw Pillow - 22x22\n4. Mira Modern Classic Brown Faux Mohair Barrel Swivel Chair\n5. Dover French Country Dark Brown Acacia Wood Square Side Table\n6. Vincent Updated Traditional Brown Ceramic Twisted Handle Urn\n7. Dionne Rustic Lodge Natural Teak Wood Wide Bowl\n8. Matthias Modern Classic Grey Travertine Bookends\n9. Tess Updated Traditional Brown Tortoise Glass Ruffled Table Vase\n\n#KathyKuoHome #LuxuryHomeDecor #WarmNeutralHome #HomeInspo #feelingprettyhome\n\n#ad | This post contains affiliate links. As a Kathy Kuo Home affiliate, I may earn a commission from qualifying purchases.\n",
-   "postedKey": "fph-posted-the-kathy-kuo-edit",
-   "group": "Approved, not scheduled yet",
-   "when": null,
-   "scheduled": false,
-   "section": "Not scheduled yet"
-  },
-  {
-   "n": null,
    "slug": "art-of-the-frame",
    "title": "Art of the Frame",
    "feed": "/ready/art-of-the-frame-post.png",
@@ -1081,7 +1101,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "caption": "Make your walls look like you've been collecting for years. Ornate antique gold frames, espresso picture ledges and vintage prints give any gallery wall that layered, collected-over-time feel.\n\nShop the look through the link in bio.\n\nArt of the Frame\nShop this board: https://fph-shop-next.vercel.app/b/art-of-the-frame\n\n1. Ornate Antique Gold Frame\n2. Vintage Bronze-Gold Gallery Frame Set\n3. Gold Framed Architecture Print\n4. Small Oval Antique Gold Frame\n5. Espresso Floating Picture Ledge\n6. Gold Framed Vintage Landscape\n7. Espresso Solid Wood Frame\n8. Gold Framed Vintage Botanical\n9. Brass Picture Rail Hangers\n\n#AmazonHome #GalleryWall #VintageFrames #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
    "postedKey": "fph-posted-art-of-the-frame",
    "group": "Approved, not scheduled yet",
-   "notice": "Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
+   "notice": "Waiting to be scheduled: blocked by Instagram’s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
@@ -1095,7 +1115,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "caption": "The secret to a room that feels expensive? Texture. Bouclé, velvet, linen and herringbone in oatmeal, charcoal and deep olive add that layered, collected look that makes a space feel finished.\n\nShop the look through the link in bio.\n\nThe Texture Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-texture-edit\n\n1. Oatmeal Bouclé Throw Pillow\n2. Charcoal Herringbone Throw\n3. Deep Olive Velvet Pillow\n4. Oatmeal Linen Pinch-Pleat Curtains\n5. Woven Water Hyacinth Basket\n6. Charcoal Waffle Knit Throw\n7. Oatmeal Bouclé Lumbar Pillow\n8. Round Woven Rattan Tray\n9. Deep Olive Linen Pillow Cover\n\n#AmazonHome #TexturedDecor #NeutralHome #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
    "postedKey": "fph-posted-the-texture-edit",
    "group": "Approved, not scheduled yet",
-   "notice": "Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
+   "notice": "Waiting to be scheduled: blocked by Instagram’s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
@@ -1109,7 +1129,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "caption": "The difference between a furnished home and a finished home is all in the details. A travertine tray, a tortoiseshell vase and a few antique brass objects are the little touches that make a room feel collected and complete.\n\nShop the look through the link in bio.\n\nThe Finishing Touch\nShop this board: https://fph-shop-next.vercel.app/b/the-finishing-touch\n\n1. Scalloped Travertine Tray\n2. Tortoiseshell Glass Vase\n3. Antique Brass Sculpture\n4. Travertine Bookends\n5. Ivory Shagreen Keepsake Box\n6. Antique Brass Magnifying Glass\n7. Tortoiseshell Glass Catchall Tray\n8. Sculptural Ivory Ceramic Vessel\n9. Antique Brass Pedestal Bowl\n\n#AmazonHome #HomeStyling #CoffeeTableDecor #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
    "postedKey": "fph-posted-the-finishing-touch",
    "group": "Approved, not scheduled yet",
-   "notice": "Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
+   "notice": "Waiting to be scheduled: blocked by Instagram’s 45-post queue limit (Dec 23, 2026); slots free up as posts publish. Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
@@ -1123,6 +1143,7 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "caption": "Dinner at home, but make it reservation-worthy. Matte black stoneware, oxblood linen and sculptural glass with brushed silver accents turn an ordinary weeknight into something worth dressing the table for.\n\nShop the look through the link in bio.\n\nThe Beautifully Set Table\nShop this board: https://fph-shop-next.vercel.app/b/the-beautifully-set-table\n\n1. Ribbed Coupe Glasses\n2. Oxblood Linen Napkins\n3. Matte Black Stoneware Dinnerware\n4. Brushed Silver Flatware\n5. Silver Taper Candle Holders\n6. Matte Black Stoneware Pitcher\n7. Brushed Silver Napkin Rings\n8. Smoked Grey Wine Glasses\n9. Silver Stainless Ice Bucket\n\n#Tablescape #AmazonHome #DinnerParty #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
    "postedKey": "fph-posted-the-beautifully-set-table",
    "group": "Approved, not scheduled yet",
+   "notice": "Waiting to be scheduled: blocked by Instagram’s 45-post queue limit (Dec 23, 2026); slots free up as posts publish.",
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
