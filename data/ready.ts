@@ -1249,6 +1249,39 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-soho-home-edit",
+   "title": "The Soho Home Edit",
+   "feed": "/ready/the-soho-home-edit-post.png",
+   "story": null,
+   "caption": "The Soho Home look is all about an eclectic, sophisticated lounge — ribbed amber glass, a glowing brass mushroom lamp, moody vintage still life art, veined green marble, warm walnut, a brown plaid throw, deep oxblood velvet pillows, and slim brass candlesticks. Every piece feels like a members-club find, all from Amazon.\n\nShop the look through the link in bio.\n\nThe Soho Home Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-soho-home-edit\n\n1. Ribbed Amber Vase\n2. Brass Mushroom Lamp\n3. Vintage Still Life Art\n4. Green Marble Bowl\n5. Walnut Keepsake Box\n6. Plaid Throw\n7. Oxblood Pillow\n8. Amber Tumbler\n9. Brass Candlesticks\n\n#feelingprettyhome #AmazonHome #SohoHomeInspired #EclecticDecor #LoungeStyle\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-soho-home-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-soho-home-edit",
+   "title": "The Soho Home Edit — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-soho-home-edit-pinterest.png",
+    "title": "The Soho Home Edit — Eclectic & Sophisticated Amazon Home Finds | Feeling Pretty Home",
+    "description": "The Soho Home Edit: eclectic and sophisticated Amazon home decor finds, designer inspired. Nine lounge-worthy pieces for a warm, collected home: a ribbed amber glass vase, brass mushroom table lamp, gold-framed vintage still life art, green marble footed pedestal bowl, walnut keepsake box, brown plaid fringe throw, deep oxblood velvet throw pillows, amber cut-crystal glass, and brass candlesticks. Soho Home-inspired decor, members-club lounge styling, and elevated Amazon home finds. #ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-soho-home-edit"
+   },
+   "postedKey": "fph-posted-the-soho-home-edit-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

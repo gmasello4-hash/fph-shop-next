@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-soho-home-edit",
+    "title": "The Soho Home Edit",
+    "image": "/boards/the-soho-home-edit.png",
+    "items": [
+      {
+        "name": "Ribbed Amber Vase",
+        "url": "https://www.amazon.com/dp/B0BQ2NN42D?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Mushroom Lamp",
+        "url": "https://www.amazon.com/dp/B087LWCGPS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Vintage Still Life Art",
+        "url": "https://www.amazon.com/dp/B0H1CR3XTY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Green Marble Bowl",
+        "url": "https://www.amazon.com/dp/B0CVLHYGFQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Keepsake Box",
+        "url": "https://www.amazon.com/dp/B00695DFFC?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Plaid Throw",
+        "url": "https://www.amazon.com/dp/B0B55VVTFX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Oxblood Pillow",
+        "url": "https://www.amazon.com/dp/B07SB4QW37?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Tumbler",
+        "url": "https://www.amazon.com/dp/B0189V10SW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Candlesticks",
+        "url": "https://www.amazon.com/dp/B0CRRLF1Q7?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-anthropologie-edit",
     "title": "The Anthropologie Edit",
     "image": "/boards/the-anthropologie-edit.png",
