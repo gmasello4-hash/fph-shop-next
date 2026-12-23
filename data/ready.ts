@@ -1099,6 +1099,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-finishing-touch",
+   "title": "The Finishing Touch",
+   "feed": "/ready/the-finishing-touch-post.png",
+   "story": null,
+   "caption": "The difference between a furnished home and a finished home is all in the details. A travertine tray, a tortoiseshell vase and a few antique brass objects are the little touches that make a room feel collected and complete.\n\nShop the look through the link in bio.\n\nThe Finishing Touch\nShop this board: https://fph-shop-next.vercel.app/b/the-finishing-touch\n\n1. Scalloped Travertine Tray\n2. Tortoiseshell Glass Vase\n3. Antique Brass Sculpture\n4. Travertine Bookends\n5. Ivory Shagreen Keepsake Box\n6. Antique Brass Magnifying Glass\n7. Tortoiseshell Glass Catchall Tray\n8. Sculptural Ivory Ceramic Vessel\n9. Antique Brass Pedestal Bowl\n\n#AmazonHome #HomeStyling #CoffeeTableDecor #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-finishing-touch",
+   "group": "Approved, not scheduled yet",
+   "notice": "Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

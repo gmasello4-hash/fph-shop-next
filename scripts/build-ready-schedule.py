@@ -353,6 +353,13 @@ def main() -> int:
                         "postedKey": "fph-posted-the-texture-edit", "group": "Approved, not scheduled yet",
                         "notice": "Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Finishing Touch v2 (Expensive Details Series 06/06, batch 276, 4:5), Dec 23, 2026 12:43 AM CT.
+    unscheduled.append({"n": None, "slug": "the-finishing-touch", "title": "The Finishing Touch",
+                        "feed": "/ready/the-finishing-touch-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-finishing-touch-caption.txt"),
+                        "postedKey": "fph-posted-the-finishing-touch", "group": "Approved, not scheduled yet",
+                        "notice": "Quick stock glance before posting: items #01, #03, and #07 are lower-review Amazon listings.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

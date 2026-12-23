@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-finishing-touch",
+  "title": "The Finishing Touch",
+  "image": "/boards/the-finishing-touch.png",
+  "items": [
+    {
+      "name": "Scalloped Travertine Tray",
+      "url": "https://www.amazon.com/dp/B0DGXCH171?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tortoiseshell Glass Vase",
+      "url": "https://www.amazon.com/dp/B0DJ2SBPX3?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Sculpture",
+      "url": "https://www.amazon.com/dp/B0DCNMS8B3?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Travertine Bookends",
+      "url": "https://www.amazon.com/dp/B0CRGR3D3S?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ivory Shagreen Keepsake Box",
+      "url": "https://www.amazon.com/dp/B0CHYBZ752?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Magnifying Glass",
+      "url": "https://www.amazon.com/dp/B00TTKU6GK?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tortoiseshell Glass Catchall Tray",
+      "url": "https://www.amazon.com/dp/B0H1MGD3TJ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Sculptural Ivory Ceramic Vessel",
+      "url": "https://www.amazon.com/dp/B0FVKF4T95?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Pedestal Bowl",
+      "url": "https://www.amazon.com/dp/B0H36LKXBD?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-texture-edit",
   "title": "The Texture Edit",
   "image": "/boards/the-texture-edit.png",
