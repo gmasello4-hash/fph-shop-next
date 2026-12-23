@@ -346,6 +346,13 @@ def main() -> int:
                         "postedKey": "fph-posted-art-of-the-frame", "group": "Approved, not scheduled yet",
                         "notice": "Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Texture Edit (Expensive Details Series 04/06, batch 274, 4:5), Dec 23, 2026 12:39 AM CT.
+    unscheduled.append({"n": None, "slug": "the-texture-edit", "title": "The Texture Edit",
+                        "feed": "/ready/the-texture-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-texture-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-texture-edit", "group": "Approved, not scheduled yet",
+                        "notice": "Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

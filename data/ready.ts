@@ -1085,6 +1085,20 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-texture-edit",
+   "title": "The Texture Edit",
+   "feed": "/ready/the-texture-edit-post.png",
+   "story": null,
+   "caption": "The secret to a room that feels expensive? Texture. Bouclé, velvet, linen and herringbone in oatmeal, charcoal and deep olive add that layered, collected look that makes a space feel finished.\n\nShop the look through the link in bio.\n\nThe Texture Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-texture-edit\n\n1. Oatmeal Bouclé Throw Pillow\n2. Charcoal Herringbone Throw\n3. Deep Olive Velvet Pillow\n4. Oatmeal Linen Pinch-Pleat Curtains\n5. Woven Water Hyacinth Basket\n6. Charcoal Waffle Knit Throw\n7. Oatmeal Bouclé Lumbar Pillow\n8. Round Woven Rattan Tray\n9. Deep Olive Linen Pillow Cover\n\n#AmazonHome #TexturedDecor #NeutralHome #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-texture-edit",
+   "group": "Approved, not scheduled yet",
+   "notice": "Item 5 is sold by Amazon; items 1, 3, 4, 6, 7, and 8 are third-party listings. Quick stock glance on items 2 and 9 before scheduling.",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-texture-edit",
+  "title": "The Texture Edit",
+  "image": "/boards/the-texture-edit.png",
+  "items": [
+    {
+      "name": "Oatmeal Bouclé Throw Pillow",
+      "url": "https://www.amazon.com/dp/B0DBQ3M31Y?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Charcoal Herringbone Throw",
+      "url": "https://www.amazon.com/dp/B00AFB8KXS?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Deep Olive Velvet Pillow",
+      "url": "https://www.amazon.com/dp/B0CVWVWFXQ?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Oatmeal Linen Pinch-Pleat Curtains",
+      "url": "https://www.amazon.com/dp/B0HC2TT9V2?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Woven Water Hyacinth Basket",
+      "url": "https://www.amazon.com/dp/B00C78TRG6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Charcoal Waffle Knit Throw",
+      "url": "https://www.amazon.com/dp/B0BJDJ1WXG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Oatmeal Bouclé Lumbar Pillow",
+      "url": "https://www.amazon.com/dp/B0F3WRWRNY?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Round Woven Rattan Tray",
+      "url": "https://www.amazon.com/dp/B0892H4PBV?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Deep Olive Linen Pillow Cover",
+      "url": "https://www.amazon.com/dp/B0F52QFC26?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-kathy-kuo-edit",
   "title": "The Kathy Kuo Edit",
   "image": "/boards/the-kathy-kuo-edit.png",
