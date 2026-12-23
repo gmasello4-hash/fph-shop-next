@@ -1126,6 +1126,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-warm-color-edit",
+   "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
+   "feed": "/ready/the-warm-color-edit-cover.png",
+   "story": null,
+   "reel": "/ready/the-warm-color-edit-reel.mp4",
+   "poster": "/ready/the-warm-color-edit-cover.png",
+   "kind": "reel",
+   "caption": "Your sign to stop being afraid of color in your space 🤎\n\nOne rich rust velvet channel-tufted bench instantly warms up a neutral entryway — especially paired with an antique gold beaded floor mirror, sculpted white marble, and the coziest amber tortoiseshell glow.\n\nComment BENCH or shop the look through the link in bio.\n\nThe Warm Color Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-warm-color-edit\n\n1. Rust Velvet Bench\n2. Beaded Floor Mirror\n3. Marble Drink Table\n4. Tortoiseshell Lamp\n5. Ribbed Ceramic Vase\n\n#feelingprettyhome #neutralhome #homeunboxing #amazonhomefinds #organicmodern\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-warm-color-edit-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

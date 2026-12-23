@@ -2,6 +2,35 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-warm-color-edit",
+  "title": "The Warm Color Edit",
+  "image": "/boards/the-warm-color-edit.png",
+  "items": [
+    {
+      "name": "Rust Velvet Bench",
+      "url": "https://www.amazon.com/dp/B0G59MCRBW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Beaded Floor Mirror",
+      "url": "https://www.amazon.com/dp/B0GGRMQ4Q4?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marble Drink Table",
+      "url": "https://www.amazon.com/dp/B0F265JCZT?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Tortoiseshell Lamp",
+      "url": "https://www.amazon.com/dp/B0H6D8XM84?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Ribbed Ceramic Vase",
+      "url": "https://www.amazon.com/dp/B0D4537YMT?tag=feelingpret0e-20"
+    }
+  ],
+  "reel": "/ready/the-warm-color-edit-reel.mp4",
+  "reelPoster": "/ready/the-warm-color-edit-cover.png"
+},
+{
   "slug": "the-beautifully-set-table",
   "title": "The Beautifully Set Table",
   "image": "/boards/the-beautifully-set-table.png",

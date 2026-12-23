@@ -367,6 +367,14 @@ def main() -> int:
                         "postedKey": "fph-posted-the-beautifully-set-table", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
+    unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
+                        "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
+                        "reel": "/ready/the-warm-color-edit-reel.mp4", "poster": "/ready/the-warm-color-edit-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "the-warm-color-edit-reel-caption.txt"),
+                        "postedKey": "fph-posted-the-warm-color-edit-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"
