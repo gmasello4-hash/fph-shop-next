@@ -333,6 +333,19 @@ def main() -> int:
                         "postedKey": "fph-posted-the-soft-glow-edit", "group": "Approved, not scheduled yet",
                         "notice": "Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting.",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved The Kathy Kuo Edit (Kathy Kuo Home Impact affiliate board, 4:5), Dec 22, 2026 8:50 PM CT.
+    unscheduled.append({"n": None, "slug": "the-kathy-kuo-edit", "title": "The Kathy Kuo Edit",
+                        "feed": "/ready/the-kathy-kuo-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-kathy-kuo-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-kathy-kuo-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Gina approved Art of the Frame (Expensive Details Series 03/06, batch 273, 4:5), Dec 22, 2026 8:50 PM CT.
+    unscheduled.append({"n": None, "slug": "art-of-the-frame", "title": "Art of the Frame",
+                        "feed": "/ready/art-of-the-frame-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "art-of-the-frame-caption.txt"),
+                        "postedKey": "fph-posted-art-of-the-frame", "group": "Approved, not scheduled yet",
+                        "notice": "Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

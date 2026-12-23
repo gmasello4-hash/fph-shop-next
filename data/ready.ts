@@ -1058,6 +1058,33 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-kathy-kuo-edit",
+   "title": "The Kathy Kuo Edit",
+   "feed": "/ready/the-kathy-kuo-edit-post.png",
+   "story": null,
+   "caption": "The pieces that make a room feel collected: a fringed mohair swivel chair, a dark wood side table with a drawer, pleated lamplight, and brown ceramic, teak and travertine accents in warm, earthy tones. This is the Kathy Kuo Home edit, all French-modern ease and warm neutrals.\n\nShop the look through the link in bio.\n\nThe Kathy Kuo Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-kathy-kuo-edit\n\n1. Margeaux Traditional Brown Ceramic Pleated Shade Table Lamp\n2. AERIN Calinda Modern Classic Brown Ceramic Tapered Table Vase\n3. Blanche Camel Brown Throw Pillow - 22x22\n4. Mira Modern Classic Brown Faux Mohair Barrel Swivel Chair\n5. Dover French Country Dark Brown Acacia Wood Square Side Table\n6. Vincent Updated Traditional Brown Ceramic Twisted Handle Urn\n7. Dionne Rustic Lodge Natural Teak Wood Wide Bowl\n8. Matthias Modern Classic Grey Travertine Bookends\n9. Tess Updated Traditional Brown Tortoise Glass Ruffled Table Vase\n\n#KathyKuoHome #LuxuryHomeDecor #WarmNeutralHome #HomeInspo #feelingprettyhome\n\n#ad | This post contains affiliate links. As a Kathy Kuo Home affiliate, I may earn a commission from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-kathy-kuo-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "art-of-the-frame",
+   "title": "Art of the Frame",
+   "feed": "/ready/art-of-the-frame-post.png",
+   "story": null,
+   "caption": "Make your walls look like you've been collecting for years. Ornate antique gold frames, espresso picture ledges and vintage prints give any gallery wall that layered, collected-over-time feel.\n\nShop the look through the link in bio.\n\nArt of the Frame\nShop this board: https://fph-shop-next.vercel.app/b/art-of-the-frame\n\n1. Ornate Antique Gold Frame\n2. Vintage Bronze-Gold Gallery Frame Set\n3. Gold Framed Architecture Print\n4. Small Oval Antique Gold Frame\n5. Espresso Floating Picture Ledge\n6. Gold Framed Vintage Landscape\n7. Espresso Solid Wood Frame\n8. Gold Framed Vintage Botanical\n9. Brass Picture Rail Hangers\n\n#AmazonHome #GalleryWall #VintageFrames #HomeInspo #feelingprettyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-art-of-the-frame",
+   "group": "Approved, not scheduled yet",
+   "notice": "Check stock on third-party listings (items 1–5 and 9) before posting. Item 2 is an 8-piece set (4 shown), item 4 is a mini 2.5×3.5\" frame, and item 5 is a set of 2 ledges (1 shown).",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

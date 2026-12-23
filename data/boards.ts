@@ -1,6 +1,101 @@
-export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[]};
+export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];retailer?:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
+{
+  "slug": "the-kathy-kuo-edit",
+  "title": "The Kathy Kuo Edit",
+  "image": "/boards/the-kathy-kuo-edit.png",
+  "items": [
+    {
+      "name": "Margeaux Traditional Brown Ceramic Pleated Shade Table Lamp",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2Fproduct%2Fdetail%2F184590-margeaux-traditional-brown-ceramic-pleated-shade-table-lamp",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "AERIN Calinda Modern Classic Brown Ceramic Tapered Table Vase",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2Fproduct%2Fdetail%2F184974-aerin-calinda-modern-classic-brown-ceramic-tapered-table-vase",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Blanche Camel Brown Throw Pillow - 22x22",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2Fproduct%2Fdetail%2F183652-blanche-camel-brown-throw-pillow-22x22",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Mira Modern Classic Brown Faux Mohair Barrel Swivel Chair",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2FProduct%2FDetail%2F173525-Mira-Modern-Classic-Brown-Faux-Mohair-Barrel-Swivel-Chair",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Dover French Country Dark Brown Acacia Wood Square Side Table",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2FProduct%2FDetail%2F181853-Dover-French-Country-Dark-Brown-Acacia-Wood-Square-Side-Table",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Vincent Updated Traditional Brown Ceramic Twisted Handle Urn",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2Fproduct%2Fdetail%2F186469-vincent-updated-traditional-brown-ceramic-twisted-handle-urn",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Dionne Rustic Lodge Natural Teak Wood Wide Bowl",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2FProduct%2FDetail%2F119216-Dionne-Rustic-Lodge-Natural-Teak-Wood-Serving-Platter",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Matthias Modern Classic Grey Travertine Bookends",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2FProduct%2FDetail%2F169518-Matthias-Modern-Classic-Grey-Travertine-Bookends",
+      "retailer": "Kathy Kuo Home"
+    },
+    {
+      "name": "Tess Updated Traditional Brown Tortoise Glass Ruffled Table Vase",
+      "url": "https://kathykuohome.pxf.io/c/8372907/3353535/14326?u=https%3A%2F%2Fwww.kathykuohome.com%2Fproduct%2Fdetail%2F186608-tess-updated-traditional-brown-tortoise-glass-ruffled-table-vase",
+      "retailer": "Kathy Kuo Home"
+    }
+  ]
+},
+{
+  "slug": "art-of-the-frame",
+  "title": "Art of the Frame",
+  "image": "/boards/art-of-the-frame.png",
+  "items": [
+    {
+      "name": "Ornate Antique Gold Frame",
+      "url": "https://www.amazon.com/dp/B0CJ9T39CF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Vintage Bronze-Gold Gallery Frame Set",
+      "url": "https://www.amazon.com/dp/B0GFDYGDHN?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Framed Architecture Print",
+      "url": "https://www.amazon.com/dp/B0CZNV56XC?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Small Oval Antique Gold Frame",
+      "url": "https://www.amazon.com/dp/B0BBRLZ8KW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Espresso Floating Picture Ledge",
+      "url": "https://www.amazon.com/dp/B01M4OWEKW?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Framed Vintage Landscape",
+      "url": "https://www.amazon.com/dp/B0GVNB9PV6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Espresso Solid Wood Frame",
+      "url": "https://www.amazon.com/dp/B00MEQJSI8?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Gold Framed Vintage Botanical",
+      "url": "https://www.amazon.com/dp/B0G7ZRSS4L?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass Picture Rail Hangers",
+      "url": "https://www.amazon.com/dp/B09MJP9T1Z?tag=feelingpret0e-20"
+    }
+  ]
+},
 {
   "slug": "the-soft-glow-edit",
   "title": "The Soft Glow Edit",
