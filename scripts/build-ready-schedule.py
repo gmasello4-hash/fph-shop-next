@@ -388,6 +388,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-rh-edit", "The RH Edit"))
 
+    # Gina approved The Anthropologie Edit v2 (Designer Home Edit 04/06, 4:5) + its 1000x1500 Pinterest pin v2, Dec 23, 2026.
+    unscheduled.append({"n": None, "slug": "the-anthropologie-edit", "title": "The Anthropologie Edit",
+                        "feed": "/ready/the-anthropologie-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-anthropologie-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-anthropologie-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-anthropologie-edit", "The Anthropologie Edit"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,

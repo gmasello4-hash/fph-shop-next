@@ -1216,6 +1216,39 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-anthropologie-edit",
+   "title": "The Anthropologie Edit",
+   "feed": "/ready/the-anthropologie-edit-post.png",
+   "story": null,
+   "caption": "The Anthropologie look is all about collected charm and lived-in romance — scalloped Calacatta Viola marble, hammered antique brass, pleated linen, moody botanical oil art, ribbed amber glass, and textured stone ceramics. Every piece feels like a boutique heirloom find, all from Amazon.\n\nShop the look through the link in bio.\n\nThe Anthropologie Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-anthropologie-edit\n\n1. Ribbed Ceramic Vase\n2. Pleated Brass Lamp\n3. Botanical Oil Art\n4. Scalloped Marble Bowl\n5. Brass Bird Vessel\n6. Waffle Throw\n7. Brass Bookends\n8. Amber Hurricane\n9. Brass Taper Holders\n\n#feelingprettyhome #AmazonHome #AnthropologieInspired #RomanticHomeDecor #CollectedHome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-anthropologie-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-anthropologie-edit",
+   "title": "The Anthropologie Edit — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-anthropologie-edit-pinterest.png",
+    "title": "The Anthropologie Edit — Collected & Romantic Amazon Home Finds | Feeling Pretty Home",
+    "description": "The Anthropologie Edit: collected and romantic Amazon home decor finds, designer inspired. Nine heirloom-style pieces for a warm, storied home: a ribbed ceramic vase, pleated antique brass table lamp, gold-framed botanical oil art, scalloped Calacatta Viola marble pedestal bowl, hammered brass bird vessel, warm taupe waffle throw, cast-iron Tree of Life bookends, fluted amber glass hurricane, and scalloped brass taper candle holders. Anthropologie-inspired decor, romantic living room styling, and elevated Amazon home finds. #ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-anthropologie-edit"
+   },
+   "postedKey": "fph-posted-the-anthropologie-edit-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

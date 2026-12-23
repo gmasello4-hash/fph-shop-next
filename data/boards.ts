@@ -1,6 +1,49 @@
 export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];retailer?:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
+  {
+    "slug": "the-anthropologie-edit",
+    "title": "The Anthropologie Edit",
+    "image": "/boards/the-anthropologie-edit.png",
+    "items": [
+      {
+        "name": "Ribbed Ceramic Vase",
+        "url": "https://www.amazon.com/dp/B0GCNVHCQC?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pleated Brass Lamp",
+        "url": "https://www.amazon.com/dp/B0FGD7V86P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Botanical Oil Art",
+        "url": "https://www.amazon.com/dp/B0GHP5LHFC?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Scalloped Marble Bowl",
+        "url": "https://www.amazon.com/dp/B0H3T9T826?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Bird Vessel",
+        "url": "https://www.amazon.com/dp/B0BV41V4XZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Waffle Throw",
+        "url": "https://www.amazon.com/dp/B0G1MRGQFM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Bookends",
+        "url": "https://www.amazon.com/dp/B0BXJCYZZR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Hurricane",
+        "url": "https://www.amazon.com/dp/B0H7NQRWD2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Taper Holders",
+        "url": "https://www.amazon.com/dp/B0HK7BZ4BC?tag=feelingpret0e-20"
+      }
+    ]
+  },
 {
   "slug": "the-rh-edit",
   "title": "The RH Edit",
