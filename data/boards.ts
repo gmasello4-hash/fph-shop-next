@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
 {
+  "slug": "the-rh-edit",
+  "title": "The RH Edit",
+  "image": "/boards/the-rh-edit.png",
+  "items": [
+    {
+      "name": "Charcoal Stone Vase",
+      "url": "https://www.amazon.com/dp/B0GQLRBZW6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Travertine Lamp",
+      "url": "https://www.amazon.com/dp/B0GGZF4FFR?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Framed Landscape Art",
+      "url": "https://www.amazon.com/dp/B0FXMJ66N1?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Travertine Tray",
+      "url": "https://www.amazon.com/dp/B0DWX56K18?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Marble Chain Link",
+      "url": "https://www.amazon.com/dp/B0FLPT89KF?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Charcoal Throw",
+      "url": "https://www.amazon.com/dp/B0BZHYBQFR?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Arch Bookends",
+      "url": "https://www.amazon.com/dp/B0H4TV6MYG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Match Cloche",
+      "url": "https://www.amazon.com/dp/B07YBJLT99?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Brass Candlesticks",
+      "url": "https://www.amazon.com/dp/B0GB94RKM8?tag=feelingpret0e-20"
+    }
+  ]
+},
+{
   "slug": "the-arhaus-edit",
   "title": "The Arhaus Edit",
   "image": "/boards/the-arhaus-edit.png",

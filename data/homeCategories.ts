@@ -9,7 +9,7 @@ export const norm=(s:string)=>s.toLowerCase().normalize("NFD").replace(/[\u0300-
 // Three older boards carry a price cutoff in their stored title; the homepage shows them without it.
 export const displayTitle=(t:string)=>t.replace(/\s*under\s*\$\s*\d+\b/i,"").trim();
 
-const DESIGNER=/\b(arhaus|mcgee|mc gee|west elm|pottery barn|cb2|zara home|soho home|ralph lauren|kathy kuo|anthropologie|varley|aritzia|restoration hardware|serena and lily|dupes?|look for less|vibes)\b/;
+const DESIGNER=/\b(arhaus|rh|mcgee|mc gee|west elm|pottery barn|cb2|zara home|soho home|ralph lauren|kathy kuo|anthropologie|varley|aritzia|restoration hardware|serena and lily|dupes?|look for less|vibes)\b/;
 
 type Room=Exclude<Category,"Designer Dupes">;
 const ROOM:Record<Room,RegExp>={
