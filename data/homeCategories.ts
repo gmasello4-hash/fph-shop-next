@@ -1,0 +1,99 @@
+import {boards} from "@/data/boards";
+
+export const CATEGORIES=["Designer Dupes","Kitchen","Living Room","Bedroom & Bath","Entryway & Styling","Hosting & Tablescapes","Gifts & Seasonal"] as const;
+export type Category=(typeof CATEGORIES)[number];
+export type HomeCard={slug:string;title:string;image:string;categories:Category[];search:string};
+
+export const norm=(s:string)=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();
+
+// Three older boards carry a price cutoff in their stored title; the homepage shows them without it.
+export const displayTitle=(t:string)=>t.replace(/\s*under\s*\$\s*\d+\b/i,"").trim();
+
+const DESIGNER=/\b(arhaus|mcgee|mc gee|west elm|pottery barn|cb2|zara home|soho home|ralph lauren|kathy kuo|anthropologie|varley|aritzia|restoration hardware|serena and lily|dupes?|look for less|vibes)\b/;
+
+type Room=Exclude<Category,"Designer Dupes">;
+const ROOM:Record<Room,RegExp>={
+ "Kitchen":/\b(kitchen|pantry|pantries|coffee bar|coffee shop|coffee ritual|countertop|counter top|canisters?|cookware|baking|bistro|mug shelf|mugs?|tea|matcha|hot cocoa|morning pour|slow mornings|dark coffee|clean slate|sunday reset|organized home|lazy susan)\b/,
+ "Living Room":/\b(living room|family room|fireplace|fireside|mantel|reading nook|library|movie night|coffee table|shelf|shelves|collected home|bookish|book lovers?|night in|lodge|apartment|room upgrade|room reset|walls|gallery|winter room|chapter|candles?|candlelight|candle glow|office|desk|dark side of home)\b/,
+ "Bedroom & Bath":/\b(bedroom|bed|bedding|bedside|bath|bathroom|powder room|shower|soak|spa|vanity|closet|guest room|guest suite|nighttime routine|laundry|hotel|dorm|throw|self care|me time|sleep)\b/,
+ "Entryway & Styling":/\b(entryway|entry|mudroom|porch|welcome|styling|accents|vases?|frames?|shelf styling|hardware|finishing touch|texture|console|bench|mirror|bookends|trays?|bowls?|taper|tapers|candlesticks?|candle holders|holders|votives?|pumpkins?|pillows?|covers|chair|mood|home decor|decor)\b/,
+ "Hosting & Tablescapes":/\b(hosting|thanksgiving table|dessert table|friendsgiving|hostess|tablescapes?|set table|dinner|dining|sideboard|entertaining|brunch|bar|bar cart|cocktail|cocktails|wine|martini|serving|serveware|boards and trays|boards trays|game night|games|party|gathering|dessert|pie|picnic|football|game day|after dinner|gratitude)\b/,
+ "Gifts & Seasonal":/\b(gifts?|gift guide|wishlist|wish list|stocking|stuffers|christmas|holiday|halloween|spooky|boo|basket|baskets|fall|autumn|winter|snow|thanksgiving|friendsgiving|galentines|birthday|wedding|bride|for him|for her|him|her|mom|moms|dad|dads|grandma|grandmas|grandpa|grandpas|teen|college|girl|girls|guy|new year|new years|black friday|favorites|little luxuries|travel|girlfriend|hangover)\b/,
+};
+
+// Hand-checked calls for boards whose titles are mood/lifestyle names.
+const OVERRIDES:Record<string,Category[]>={
+ "its-in-the-bag":["Gifts & Seasonal"],
+ "naturally-wild":["Gifts & Seasonal"],
+ "wildest-wishes":["Gifts & Seasonal"],
+ "dressed-to-prowl":["Gifts & Seasonal"],
+ "the-golden-hour-edit":["Gifts & Seasonal"],
+ "the-plum-edit":["Gifts & Seasonal"],
+ "the-navy-edit":["Gifts & Seasonal"],
+ "the-olive-edit":["Gifts & Seasonal"],
+ "the-pink-edit":["Gifts & Seasonal"],
+ "almost-the-weekend":["Gifts & Seasonal"],
+ "friday-clocked-out":["Hosting & Tablescapes"],
+ "the-monday-reset":["Gifts & Seasonal"],
+ "the-20-something-edit":["Gifts & Seasonal"],
+ "the-top-hits-beauty-edit":["Gifts & Seasonal"],
+ "the-midnight-self-care-edit":["Bedroom & Bath","Gifts & Seasonal"],
+ "better-together":["Gifts & Seasonal"],
+ "be-my-girlfriend":["Gifts & Seasonal"],
+ "dark-thoughtful":["Gifts & Seasonal"],
+ "little-things-that-make-sense-reel":[],
+ "the-most-shopped-cozy-edit":["Living Room"],
+ "home-for-the-night":["Living Room"],
+ "one-more-chapter":["Living Room"],
+ "the-dark-bloom-edit":["Entryway & Styling"],
+ "girls-night-after-dark":["Hosting & Tablescapes"],
+ "moody-bride-edit":["Gifts & Seasonal"],
+ "desk-after-dark":["Living Room"],
+ "the-moody-home-office-edit":["Living Room"],
+ "out-of-office-the-moody-lunch-hour":["Living Room"],
+ "powder-room-after-dark":["Bedroom & Bath"],
+ "cream-and-walnut-mood":["Entryway & Styling"],
+ "the-hot-cocoa-night-edit":["Kitchen","Gifts & Seasonal"],
+ "the-moody-pet-parent-edit":["Gifts & Seasonal"],
+ "elevated-pet-corner":[],
+ "the-chic-pet-edit":[],
+ "the-soft-glow-edit":["Living Room","Entryway & Styling"],
+ "gold-pleated-shade-table-lamp":["Living Room","Entryway & Styling"],
+ "the-moody-thanksgiving-table":["Hosting & Tablescapes","Gifts & Seasonal"],
+ "moody-wedding-shower-gifts":["Gifts & Seasonal"],
+ "the-dark-coquette-girl-room":["Bedroom & Bath","Gifts & Seasonal"],
+ "the-moody-hot-tub-edit":["Bedroom & Bath"],
+ "the-aritzia-look":["Designer Dupes","Gifts & Seasonal"],
+ "the-varley-look-for-less":["Designer Dupes","Gifts & Seasonal"],
+};
+
+const ROOMS=CATEGORIES.filter((c):c is Room=>c!=="Designer Dupes");
+
+export function categorize(slug:string,title:string,items:string[]):Category[]{
+ const head=norm(title+" "+slug.replace(/-/g," "));
+ const out:Category[]=[];
+ if(DESIGNER.test(head)) out.push("Designer Dupes");
+ const rooms=ROOMS.filter(c=>ROOM[c].test(head));
+ if(rooms.length===0){
+  const all=norm(items.join(" "));
+  // generic titles: use item names, keep the two strongest room signals
+  const scored=ROOMS.map(c=>({c,n:(all.match(new RegExp(ROOM[c].source,"g"))||[]).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);
+  scored.slice(0,2).forEach(x=>rooms.push(x.c));
+ }
+ const base=[...out,...ROOMS.filter(c=>rooms.includes(c))];
+ const ov=OVERRIDES[slug];
+ if(!ov) return base;
+ const merged=[...base.filter(c=>c==="Designer Dupes"),...ov];
+ return CATEGORIES.filter(c=>merged.includes(c));
+}
+
+export function homeCards():HomeCard[]{
+ return boards.map(b=>({
+  slug:b.slug,
+  title:displayTitle(b.title),
+  image:b.image,
+  categories:categorize(b.slug,b.title,b.items.map(i=>i.name)),
+  // compact: unique words only (substring matching still works), keeps the client payload small
+  search:[...new Set(norm([b.title,b.slug.replace(/-/g," "),...b.items.map(i=>i.name)].join(" ")).replace(/\bunder \d+\b/g,"").split(" ").filter(Boolean))].join(" "),
+ }));
+}
