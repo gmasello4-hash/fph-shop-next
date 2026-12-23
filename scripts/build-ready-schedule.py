@@ -69,9 +69,7 @@ def main() -> int:
         return {"slug": "almost-the-weekend", "title": "Almost the Weekend Reel", "feed": "/ready/almost-the-weekend-cover.png",
                 "story": None, "reel": "/ready/almost-the-weekend-reel.mp4", "poster": "/ready/almost-the-weekend-cover.png",
                 "kind": "reel", "caption": read(FB / "almost-the-weekend-reel-12s" / "caption.txt"),
-                "postedKey": "fph-posted-almost-the-weekend-reel",
-                # Gina, Dec 23, 2026: no prices. This reel's frames still show $ prices.
-                "notice": "Re-rendering without prices now — wait for the clean price-free version before posting."}
+                "postedKey": "fph-posted-almost-the-weekend-reel"}
 
     def coming_post(slug: str, feed: str, extra_notice: str = "") -> dict:
         r = next(x for x in old if x["slug"] == slug and (x.get("group") or "").startswith("Approved on the older site"))
