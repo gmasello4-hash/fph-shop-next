@@ -8,7 +8,7 @@ async function copyText(t:string){
 function Btn({text,label}:{text:string;label:string}){const[d,setD]=useState(false);
   return <button type="button" className="rd-btn" onClick={async()=>{if(await copyText(text)){setD(true);setTimeout(()=>setD(false),2000)}}}>{d?"Copied!":label}</button>}
 export type ReadyPin={image:string;title:string;description:string;destination:string};
-export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,notice,when,scheduled,reel,kind,poster,postCaption,formats,time,label,assetsNeeded,pin}:{slug:string;title:string;feed:string|null;story:string|null;caption:string|null;url:string;postedKey?:string;notice?:string|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;time?:string|null;label?:string|null;assetsNeeded?:boolean;pin?:ReadyPin|null}){
+export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,notice,when,scheduled,reel,kind,poster,postCaption,formats,time,label,assetsNeeded,pin}:{slug:string;title:string;feed:string|null;story:string|null;caption:string|null;url:string|null;postedKey?:string;notice?:string|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;time?:string|null;label?:string|null;assetsNeeded?:boolean;pin?:ReadyPin|null}){
   const key=postedKey||`fph-posted-${slug}`;const[p,setP]=useState(false);
   const isReel=kind==="reel";const isPost=kind==="post";const isPin=kind==="pinterest"&&Boolean(pin);
   useEffect(()=>{if(!scheduled)setP(localStorage.getItem(key)==="1")},[key,scheduled]);
@@ -40,7 +40,7 @@ export default function ReadyCard({slug,title,feed,story,caption,url,postedKey,n
     </div>
     {caption?<><p className="rd-sublabel">{postCaption?"Reel caption":"Caption"}</p><pre className="rd-cap">{caption}</pre><Btn text={caption} label="Copy caption"/></>:<p className="rd-need">Caption needed</p>}
     {postCaption?<><p className="rd-sublabel">Post caption (static board)</p><pre className="rd-cap">{postCaption}</pre><Btn text={postCaption} label="Copy post caption"/></>:null}
-    <p className="rd-url">{url}</p><Btn text={url} label="Copy link"/>
+    {url?<><p className="rd-url">{url}</p><Btn text={url} label="Copy link"/></>:null}
     {scheduled?null:<label className="rd-check"><input type="checkbox" checked={p} onChange={e=>{setP(e.target.checked);localStorage.setItem(key,e.target.checked?"1":"0")}}/> Posted</label>}
   </section>);
 }

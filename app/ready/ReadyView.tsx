@@ -57,7 +57,7 @@ export default function ReadyView({mode}:{mode:"posts"|"reels"}){
               <h3 className="rd-day-h">{d.day}</h3>
               {d.note?<p className="rd-daynote">{d.note}</p>:null}
               {d.items.map((r,i)=>(
-                <ReadyCard key={r.postedKey||`${si}-${d.day}-${i}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats} time={r.time} label={r.label}/>
+                <ReadyCard key={r.postedKey||`${si}-${d.day}-${i}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={r.hasShopPage===false?null:`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats} time={r.time} label={r.label}/>
               ))}
             </div>
           ))}
@@ -80,7 +80,7 @@ export default function ReadyView({mode}:{mode:"posts"|"reels"}){
       <details className="rd-section rd-unsched" open={wantReels}>
         <summary className="rd-section-h">Not scheduled yet ({unscheduled.length})</summary>
         {unscheduled.map((r,i)=>(
-          <ReadyCard key={r.postedKey||`unsched-${i}-${r.slug}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats} pin={r.pin}/>
+          <ReadyCard key={r.postedKey||`unsched-${i}-${r.slug}`} slug={r.slug} title={r.title} feed={r.feed} story={r.story} caption={r.caption} url={r.hasShopPage===false?null:`${SITE}/b/${r.slug}`} postedKey={r.postedKey} notice={r.notice} when={r.when} scheduled={r.scheduled} reel={r.reel} kind={r.kind} poster={r.poster} postCaption={r.postCaption} formats={r.formats} pin={r.pin}/>
         ))}
       </details>
     </div>

@@ -428,10 +428,21 @@ def main() -> int:
                         "postedKey": "fph-posted-the-warm-color-edit-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Merry Christmas 2026 v3 (standalone Instagram greeting post, 4:5), Dec 24, 2026.
+    # No shop page, no product links, no #ad, no Pinterest pin. Sits at the top of Not scheduled yet
+    # so Gina can grab it for Christmas Day (Dec 25). hasShopPage False hides the /b/<slug> shop link.
+    unscheduled.insert(0, {"n": None, "slug": "merry-christmas-2026", "title": "Merry Christmas 2026",
+                        "feed": "/ready/merry-christmas-2026-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "merry-christmas-2026-caption.txt"),
+                        "postedKey": "fph-posted-merry-christmas-2026", "group": "Approved, not scheduled yet",
+                        "notice": "Christmas Day greeting — Instagram feed (no shop page)",
+                        "hasShopPage": False,
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"
-        "caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;section?:string;day?:string;time?:string;label?:string|null;pin?:{image:string;title:string;description:string;destination:string}|null};\n"
+        "caption:string|null;postedKey?:string;group?:string;notice?:string|null;n?:number|null;when?:string|null;scheduled?:boolean;reel?:string|null;kind?:string|null;poster?:string|null;postCaption?:string|null;formats?:string[]|null;section?:string;day?:string;time?:string;label?:string|null;hasShopPage?:boolean;pin?:{image:string;title:string;description:string;destination:string}|null};\n"
         "export type ReadyDay={day:string;note:string|null;items:ReadyCard[]};\n"
         "export type ReadySection={section:string;days:ReadyDay[]};\n"
         "export type PostedItem={slug:string;title:string;feed:string|null;url:string};\n"
