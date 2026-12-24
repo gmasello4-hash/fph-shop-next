@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-ralph-lauren-edit",
+    "title": "The Ralph Lauren Edit",
+    "image": "/boards/the-ralph-lauren-edit.png",
+    "items": [
+      {
+        "name": "Chinoiserie Jar",
+        "url": "https://www.amazon.com/dp/B08NH8JP4D?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Pleated Lamp",
+        "url": "https://www.amazon.com/dp/B0DKN843L4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Equestrian Oil Art",
+        "url": "https://www.amazon.com/dp/B0GFW8515T?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Leather Serving Tray",
+        "url": "https://www.amazon.com/dp/B0DPYKBMP8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bronze Horse Statue",
+        "url": "https://www.amazon.com/dp/B0B2JWHGQ7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Tartan Throw",
+        "url": "https://www.amazon.com/dp/B0786MRDMC?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Leather Pillow",
+        "url": "https://www.amazon.com/dp/B093S37672?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Crystal Decanter",
+        "url": "https://www.amazon.com/dp/B002IT6X4I?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Candlesticks",
+        "url": "https://www.amazon.com/dp/B0GVHD58Q4?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-cb2-edit",
+    "title": "The CB2 Edit",
+    "image": "/boards/the-cb2-edit.png",
+    "items": [
+      {
+        "name": "Fluted Black Vase",
+        "url": "https://www.amazon.com/dp/B0FZC9TTR1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black & Brass Lamp",
+        "url": "https://www.amazon.com/dp/B09XXBZ1D8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Framed Abstract Art",
+        "url": "https://www.amazon.com/dp/B0F1MFCDFV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Marble Bowl",
+        "url": "https://www.amazon.com/dp/B0G6T5SY4W?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Knot Sculpture",
+        "url": "https://www.amazon.com/dp/B0FV2RBF32?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bouclé Throw",
+        "url": "https://www.amazon.com/dp/B0D6C35CBK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Bookends",
+        "url": "https://www.amazon.com/dp/B0DR2QQRW2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Smoked Hurricane",
+        "url": "https://www.amazon.com/dp/B0D1LLJ63V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Taper Holders",
+        "url": "https://www.amazon.com/dp/B07ZPQ2CZY?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-soho-home-edit",
     "title": "The Soho Home Edit",
     "image": "/boards/the-soho-home-edit.png",

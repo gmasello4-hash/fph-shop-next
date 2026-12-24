@@ -1282,6 +1282,72 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-cb2-edit",
+   "title": "The CB2 Edit",
+   "feed": "/ready/the-cb2-edit-post.png",
+   "story": null,
+   "caption": "The CB2 look is all about bold contrast and gallery-worthy drama — matte black architectural ceramics, Nero Marquina veined marble, fluted smoked glass, chunky bouclé, and warm sculptural brass. Every piece feels sharp, modern, and curated straight from a designer showroom, all from Amazon.\n\nShop the look through the link in bio.\n\nThe CB2 Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-cb2-edit\n\n1. Fluted Black Vase\n2. Black & Brass Lamp\n3. Framed Abstract Art\n4. Black Marble Bowl\n5. Knot Sculpture\n6. Bouclé Throw\n7. Marble Bookends\n8. Smoked Hurricane\n9. Taper Holders\n\n#feelingprettyhome #AmazonHome #CB2Inspired #ModernHomeDecor #MoodyInteriors\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-cb2-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-cb2-edit",
+   "title": "The CB2 Edit — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-cb2-edit-pinterest.png",
+    "title": "The CB2 Edit — Modern & Dramatic Amazon Home Finds | Feeling Pretty Home",
+    "description": "The CB2 Edit: modern and dramatic Amazon home decor finds, designer inspired. Nine bold, gallery-worthy pieces: a fluted black vase, black and brass table lamp, framed abstract art, black marble bowl, knot sculpture, black and ivory bouclé throw, marble bookends, smoked hurricane and taper holders. Modern home decor, moody interiors and CB2-inspired home finds. #ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-cb2-edit"
+   },
+   "postedKey": "fph-posted-the-cb2-edit-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-ralph-lauren-edit",
+   "title": "The Ralph Lauren Edit",
+   "feed": "/ready/the-ralph-lauren-edit-post.png",
+   "story": null,
+   "caption": "The Ralph Lauren Edit — Heritage & Luxury ✨\n\nClosing out The Designer Home Edit series with timeless estate warmth: dark navy chinoiserie porcelain, saddle-brown leather, antique brass, hunter green tartan plaid, equestrian oil art, and heavy cut crystal. Every single piece is an Amazon find curated to bring that storied, collected Ralph Lauren Home feel into your space.\n\n01. Chinoiserie Ginger Jar\n02. Brass Pleated Table Lamp\n03. Framed Equestrian Oil Art\n04. Saddle Leather & Brass Serving Trays\n05. Bronze Horse & Rider Sculpture\n06. Hunter Green Tartan Plaid Throw\n07. Cognac Leather Throw Pillows\n08. Cut-Crystal Whiskey Decanter\n09. Antique Brass Candlesticks\n\nShop the look through the link in bio.\n\nThe Ralph Lauren Edit\nShop this board: https://fph-shop-next.vercel.app/b/the-ralph-lauren-edit\n\n#feelingprettyhome #ralphlaurenhome #heritagehome #amazonhomefinds #equestriandecor\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-ralph-lauren-edit",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-ralph-lauren-edit",
+   "title": "The Ralph Lauren Edit — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-ralph-lauren-edit-pinterest.png",
+    "title": "The Ralph Lauren Edit: Heritage & Luxury Amazon Home Finds (06/06)",
+    "description": "Get the timeless Ralph Lauren Home look for less with these 9 elevated Amazon home decor finds — featuring a dark navy chinoiserie ginger jar, antique brass pleated table lamp, vintage gold-framed equestrian horse oil painting, brown leather & brass serving trays, bronze horse & rider statue, hunter green tartan plaid throw blanket, cognac leather throw pillows, diamond cut-crystal whiskey decanter, and antique brass candlesticks. Classic heritage luxury, old-money library warmth, and collected equestrian style for your living room, study, or bar cart.\n\n01. Chinoiserie Jar\n02. Brass Pleated Lamp\n03. Equestrian Oil Art\n04. Leather Serving Tray\n05. Bronze Horse Statue\n06. Tartan Throw\n07. Leather Pillow\n08. Crystal Decanter\n09. Brass Candlesticks\n\n#ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-ralph-lauren-edit"
+   },
+   "postedKey": "fph-posted-the-ralph-lauren-edit-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

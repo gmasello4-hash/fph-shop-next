@@ -404,6 +404,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-soho-home-edit", "The Soho Home Edit"))
 
+    # Gina approved The CB2 Edit v2 (Designer Home Edit 03/06, 4:5) + its 1000x1500 Pinterest pin v2, Dec 24, 2026.
+    unscheduled.append({"n": None, "slug": "the-cb2-edit", "title": "The CB2 Edit",
+                        "feed": "/ready/the-cb2-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-cb2-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-cb2-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-cb2-edit", "The CB2 Edit"))
+
+    # Gina approved The Ralph Lauren Edit v1 (Designer Home Edit 06/06, 4:5) + its 1000x1500 Pinterest pin v1, Dec 24, 2026.
+    unscheduled.append({"n": None, "slug": "the-ralph-lauren-edit", "title": "The Ralph Lauren Edit",
+                        "feed": "/ready/the-ralph-lauren-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-ralph-lauren-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-ralph-lauren-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-ralph-lauren-edit", "The Ralph Lauren Edit"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
