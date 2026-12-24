@@ -1363,6 +1363,39 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "pretty-little-vanity-upgrades",
+   "title": "Pretty Little Vanity Upgrades",
+   "feed": "/ready/pretty-little-vanity-upgrades-post.png",
+   "story": null,
+   "caption": "The little details that make getting ready feel a little more put together. Pretty, practical and easy to add to your everyday routine.\n\n01. Lighted Compact Mirror\n02. Silicone Brush Cleaning Mat\n03. Mini Beauty Spatulas\n04. Makeup Sponge Holder\n05. Wrist Wash Bands\n06. No-Crease Hair Clips\n07. Mini Ring Dish\n08. Hair Tie Organizer\n09. Clear Cotton Swab Dispenser\n\nShop the look through the link in bio.\n\nPretty Little Vanity Upgrades\nShop this board: https://fph-shop-next.vercel.app/b/pretty-little-vanity-upgrades\n\n#BeautyFinds #VanityOrganization #AmazonBeauty #PrettyAndPractical #feelingprettyhome\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-pretty-little-vanity-upgrades",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "pretty-little-vanity-upgrades",
+   "title": "Pretty Little Vanity Upgrades — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/pretty-little-vanity-upgrades-pinterest.png",
+    "title": "Pretty Little Vanity Upgrades: Amazon Beauty Finds for an Organized Vanity",
+    "description": "Little beauty finds that make getting ready so much easier. Pretty, practical Amazon vanity upgrades: a lighted LED compact mirror, nude taupe silicone makeup brush cleaning mat, mini black silicone beauty spatulas, breathable makeup sponge holder, white microfiber wrist wash bands, tortoiseshell no-crease hair clips, a scalloped white ceramic ring dish with gold rim, dusty pink hair tie organizer cases, and a clear acrylic cotton swab dispenser with lid. Soft ivory, dusty rose and champagne beauty-counter styling for a prettier, more organized vanity.\n\n01. Lighted Mirror\n02. Brush Cleaning Mat\n03. Beauty Spatulas\n04. Sponge Holder\n05. Wrist Wash Bands\n06. No-Crease Clips\n07. Mini Ring Dish\n08. Hair Tie Organizer\n09. Cotton Swab Jar\n\n#ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/pretty-little-vanity-upgrades"
+   },
+   "postedKey": "fph-posted-pretty-little-vanity-upgrades-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

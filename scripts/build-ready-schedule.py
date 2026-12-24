@@ -420,6 +420,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-ralph-lauren-edit", "The Ralph Lauren Edit"))
 
+    # Gina approved 01/04 Pretty Little Vanity Upgrades v3 (The Little Upgrades Edit, 4:5) + its 1000x1500 Pinterest pin v3, Dec 24, 2026.
+    unscheduled.append({"n": None, "slug": "pretty-little-vanity-upgrades", "title": "Pretty Little Vanity Upgrades",
+                        "feed": "/ready/pretty-little-vanity-upgrades-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "pretty-little-vanity-upgrades-caption.txt"),
+                        "postedKey": "fph-posted-pretty-little-vanity-upgrades", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("pretty-little-vanity-upgrades", "Pretty Little Vanity Upgrades"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,

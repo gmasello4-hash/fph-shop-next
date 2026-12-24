@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "pretty-little-vanity-upgrades",
+    "title": "Pretty Little Vanity Upgrades",
+    "image": "/boards/pretty-little-vanity-upgrades.png",
+    "items": [
+      {
+        "name": "Lighted Mirror",
+        "url": "https://www.amazon.com/dp/B0F1XJNGQ8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brush Cleaning Mat",
+        "url": "https://www.amazon.com/dp/B0H3HGP97S?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Beauty Spatulas",
+        "url": "https://www.amazon.com/dp/B096L1SXSS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sponge Holder",
+        "url": "https://www.amazon.com/dp/B0BK86N8DL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Wrist Wash Bands",
+        "url": "https://www.amazon.com/dp/B0BXKX38T7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "No-Crease Clips",
+        "url": "https://www.amazon.com/dp/B0BLSCZQ5H?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Mini Ring Dish",
+        "url": "https://www.amazon.com/dp/B0GMP2PDJG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hair Tie Organizer",
+        "url": "https://www.amazon.com/dp/B0C8M8J6HT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cotton Swab Jar",
+        "url": "https://www.amazon.com/dp/B0BHNL2FWM?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-ralph-lauren-edit",
     "title": "The Ralph Lauren Edit",
     "image": "/boards/the-ralph-lauren-edit.png",
