@@ -444,6 +444,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-little-goodnight-things", "The Little Goodnight Things"))
 
+    # Gina approved 04/04 The Just-In-Case Bag v2 (The Little Upgrades Edit finale, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "the-just-in-case-bag", "title": "The Just-In-Case Bag",
+                        "feed": "/ready/the-just-in-case-bag-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-just-in-case-bag-caption.txt"),
+                        "postedKey": "fph-posted-the-just-in-case-bag", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-just-in-case-bag", "The Just-In-Case Bag"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,

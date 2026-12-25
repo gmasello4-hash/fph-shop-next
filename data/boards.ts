@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-just-in-case-bag",
+    "title": "The Just-In-Case Bag",
+    "image": "/boards/the-just-in-case-bag.png",
+    "items": [
+      {
+        "name": "Lint Roller",
+        "url": "https://www.amazon.com/dp/B01D2JEH0Y?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Stain Remover Pen",
+        "url": "https://www.amazon.com/dp/B0GKLWY6GR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Purse Hook",
+        "url": "https://www.amazon.com/dp/B0CKFJ2MPP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sewing Kit",
+        "url": "https://www.amazon.com/dp/B0DPLX8G8H?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Folding Hairbrush",
+        "url": "https://www.amazon.com/dp/B07WT1BLL1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glasses Cloth Case",
+        "url": "https://www.amazon.com/dp/B0F214JDRM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Charging Cable",
+        "url": "https://www.amazon.com/dp/B0FP2BCDQ1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Perfume Atomizer",
+        "url": "https://www.amazon.com/dp/B0H9DCGKVD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Jewelry Pouch",
+        "url": "https://www.amazon.com/dp/B0HKSDTVVW?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-car-essentials-edit",
     "title": "The Car Essentials Edit",
     "image": "/boards/the-car-essentials-edit.png",
