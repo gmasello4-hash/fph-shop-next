@@ -428,23 +428,28 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("pretty-little-vanity-upgrades", "Pretty Little Vanity Upgrades"))
 
+    # Gina approved 02/04 The Car Essentials Edit v2 (The Little Upgrades Edit, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "the-car-essentials-edit", "title": "The Car Essentials Edit",
+                        "feed": "/ready/the-car-essentials-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-car-essentials-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-car-essentials-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-car-essentials-edit", "The Car Essentials Edit"))
+
+    # Gina approved 03/04 The Little Goodnight Things v2 (The Little Upgrades Edit, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "the-little-goodnight-things", "title": "The Little Goodnight Things",
+                        "feed": "/ready/the-little-goodnight-things-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-little-goodnight-things-caption.txt"),
+                        "postedKey": "fph-posted-the-little-goodnight-things", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-little-goodnight-things", "The Little Goodnight Things"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
                         "reel": "/ready/the-warm-color-edit-reel.mp4", "poster": "/ready/the-warm-color-edit-cover.png", "kind": "reel",
                         "caption": read(ROOT / "scripts" / "the-warm-color-edit-reel-caption.txt"),
                         "postedKey": "fph-posted-the-warm-color-edit-reel", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
-
-    # Gina approved Merry Christmas 2026 v3 (standalone Instagram greeting post, 4:5), Dec 24, 2026.
-    # No shop page, no product links, no #ad, no Pinterest pin. Sits at the top of Not scheduled yet
-    # so Gina can grab it for Christmas Day (Dec 25). hasShopPage False hides the /b/<slug> shop link.
-    unscheduled.insert(0, {"n": None, "slug": "merry-christmas-2026", "title": "Merry Christmas 2026",
-                        "feed": "/ready/merry-christmas-2026-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "merry-christmas-2026-caption.txt"),
-                        "postedKey": "fph-posted-merry-christmas-2026", "group": "Approved, not scheduled yet",
-                        "notice": "Christmas Day greeting — Instagram feed (no shop page)",
-                        "hasShopPage": False,
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}

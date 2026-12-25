@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-car-essentials-edit",
+    "title": "The Car Essentials Edit",
+    "image": "/boards/the-car-essentials-edit.png",
+    "items": [
+      {
+        "name": "Travel Umbrella",
+        "url": "https://www.amazon.com/dp/B078PD34VG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Tissue Holder",
+        "url": "https://www.amazon.com/dp/B094ZM58Y1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Headrest Hooks",
+        "url": "https://www.amazon.com/dp/B07Q1H39QT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cleaning Cloths",
+        "url": "https://www.amazon.com/dp/B08BRJHJF9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Car Trash Bin",
+        "url": "https://www.amazon.com/dp/B08NT45VZL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ice Scraper",
+        "url": "https://www.amazon.com/dp/B0HHM31JNM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Document Holder",
+        "url": "https://www.amazon.com/dp/B09B7DMRG5?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Detail Brush",
+        "url": "https://www.amazon.com/dp/B0BXXHMD42?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Shopping Bags",
+        "url": "https://www.amazon.com/dp/B088R6VV8G?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-little-goodnight-things",
+    "title": "The Little Goodnight Things",
+    "image": "/boards/the-little-goodnight-things.png",
+    "items": [
+      {
+        "name": "Water Carafe",
+        "url": "https://www.amazon.com/dp/B0B1WCJM4F?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Reading Light",
+        "url": "https://www.amazon.com/dp/B08LDHRD8S?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silk Sleep Mask",
+        "url": "https://www.amazon.com/dp/B07PJS594X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Catchall Tray",
+        "url": "https://www.amazon.com/dp/B0GKNCXMFR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glasses Stand",
+        "url": "https://www.amazon.com/dp/B0FK1LYH7L?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Alarm Clock",
+        "url": "https://www.amazon.com/dp/B07ZGFWSJ2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Satin Scrunchies",
+        "url": "https://www.amazon.com/dp/B0DS4WTHC3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Slim Phone Stand",
+        "url": "https://www.amazon.com/dp/B0H117NK45?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pocket Journal",
+        "url": "https://www.amazon.com/dp/B0CWLV3RCQ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "pretty-little-vanity-upgrades",
     "title": "Pretty Little Vanity Upgrades",
     "image": "/boards/pretty-little-vanity-upgrades.png",
