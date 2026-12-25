@@ -2,6 +2,104 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "first-class-energy",
+    "title": "First Class Energy",
+    "image": "/boards/first-class-energy.png",
+    "items": [
+      {
+        "name": "Carry-On",
+        "url": "https://www.amazon.com/dp/B07R9ZRXY5?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Weekender",
+        "url": "https://www.amazon.com/dp/B0DZX125HS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Passport & Luggage Tag",
+        "url": "https://www.amazon.com/dp/B0C622Y56L?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cashmere Wrap",
+        "url": "https://www.amazon.com/dp/B0C42T9NDQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Headphones",
+        "url": "https://www.amazon.com/dp/B0GV1VS2MN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Packing Cubes",
+        "url": "https://www.amazon.com/dp/B0FLDM19TS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Toiletry Bag",
+        "url": "https://www.amazon.com/dp/B0HF4SCS5G?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Jewelry Case",
+        "url": "https://www.amazon.com/dp/B000Q56TZY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sunglasses",
+        "url": "https://www.amazon.com/dp/B08HCWBJ6J?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silk Sleep Mask",
+        "url": "https://www.amazon.com/dp/B00KAJOKCA?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Charger",
+        "url": "https://www.amazon.com/dp/B0GLX4YL4T?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Travel Lounge Set",
+        "url": "https://www.amazon.com/dp/B0D86WBJKL?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "glossed-over",
+    "title": "Glossed Over",
+    "image": "/boards/glossed-over.png",
+    "items": [
+      {
+        "name": "Lacquer Side Table",
+        "url": "https://www.amazon.com/dp/B0HGR16MKV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Lacquer Jewelry Box",
+        "url": "https://www.amazon.com/dp/B07R17LBFF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glossy Vase",
+        "url": "https://www.amazon.com/dp/B0HCP42MZG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Chrome Candlesticks",
+        "url": "https://www.amazon.com/dp/B0B357F4TB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lacquer Tray",
+        "url": "https://www.amazon.com/dp/B0CGTM78P1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Knot Sculpture",
+        "url": "https://www.amazon.com/dp/B0FSRP1LLH?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Chrome Tissue Box",
+        "url": "https://www.amazon.com/dp/B005I0KHMI?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Patent Mary Janes",
+        "url": "https://www.amazon.com/dp/B0F93S6QC9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Patent Handbag",
+        "url": "https://www.amazon.com/dp/B094CZ1J1C?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-just-in-case-bag",
     "title": "The Just-In-Case Bag",
     "image": "/boards/the-just-in-case-bag.png",

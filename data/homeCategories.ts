@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // First Class Energy is a travel board; "sleep" in Silk Sleep Mask would otherwise add Bedroom & Bath.
+ "first-class-energy":["Gifts & Seasonal"],
  "its-in-the-bag":["Gifts & Seasonal"],
  "naturally-wild":["Gifts & Seasonal"],
  "wildest-wishes":["Gifts & Seasonal"],

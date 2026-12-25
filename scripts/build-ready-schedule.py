@@ -368,9 +368,15 @@ def main() -> int:
     def pinterest_pin(slug: str, title: str) -> dict:
         txt = read(ROOT / "scripts" / f"{slug}-pinterest-pin.txt")
         fields = {}
-        for part in re.split(r"\n(?=Pin Title:|Pin Description:|Destination URL:)", txt.strip()):
+        # Accept both "Pin Title:"/"Pin Description:" and plain "Title:"/"Description:".
+        for part in re.split(r"\n(?=(?:Pin )?(?:Title|Description):|Destination URL:)", txt.strip()):
             k, _, val = part.partition(":")
-            fields[k.strip()] = val.strip()
+            k = k.strip()
+            if k in ("Title", "Pin Title"):
+                k = "Pin Title"
+            elif k in ("Description", "Pin Description"):
+                k = "Pin Description"
+            fields[k] = val.strip()
         return {"n": None, "slug": slug, "title": f"{title} — Pinterest Pin",
                 "feed": None, "story": None, "caption": None, "kind": "pinterest",
                 "pin": {"image": f"/ready/{slug}-pinterest.png", "title": fields["Pin Title"],
@@ -451,6 +457,22 @@ def main() -> int:
                         "postedKey": "fph-posted-the-just-in-case-bag", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-just-in-case-bag", "The Just-In-Case Bag"))
+
+    # Gina approved Glossed Over v3 (The Moody Lifestyle Edit, Collection V, 4:5) + its 1000x1500 Pinterest pin v3, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "glossed-over", "title": "Glossed Over",
+                        "feed": "/ready/glossed-over-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "glossed-over-caption.txt"),
+                        "postedKey": "fph-posted-glossed-over", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("glossed-over", "Glossed Over"))
+
+    # Gina approved 01/03 First Class Energy v2 (The Pretty Passport Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "first-class-energy", "title": "First Class Energy",
+                        "feed": "/ready/first-class-energy-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "first-class-energy-caption.txt"),
+                        "postedKey": "fph-posted-first-class-energy", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("first-class-energy", "First Class Energy"))
 
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
