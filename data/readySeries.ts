@@ -1,0 +1,51 @@
+// Series / collection lookup for the /ready search & filter bar.
+// Mapped by slug so an Instagram post and its Pinterest pin always land in the same series.
+export type ReadySeries={id:string;label:string;short:string;aliases:string};
+
+export const READY_SERIES:ReadySeries[]=[
+ {id:"five-senses",label:"The Five Senses Collection",short:"The Five Senses",aliases:"five senses senses"},
+ {id:"five-star",label:"The Five-Star Collection",short:"The Five-Star",aliases:"five star five-star fivestar hotel"},
+ {id:"corners",label:"The Pretty Little Corners Collection",short:"Pretty Little Corners",aliases:"pretty little corners corners"},
+ {id:"material-girls",label:"The Material Girls",short:"The Material Girls",aliases:"material girls material"},
+ {id:"pattern-play",label:"Pattern Play",short:"Pattern Play",aliases:"pattern play pattern"},
+ {id:"designer-home",label:"The Designer Home Edit",short:"The Designer Home Edit",aliases:"designer home edit designer"},
+ {id:"little-upgrades",label:"The Little Upgrades Edit",short:"The Little Upgrades Edit",aliases:"little upgrades upgrades"},
+ {id:"expensive-details",label:"The Expensive Details",short:"The Expensive Details",aliases:"expensive details series"},
+ {id:"pretty-passport",label:"The Pretty Passport",short:"The Pretty Passport",aliases:"pretty passport travel"},
+ {id:"moody-lifestyle",label:"The Moody Lifestyle Edit",short:"The Moody Lifestyle Edit",aliases:"moody lifestyle collection v"},
+ {id:"leopard-diaries",label:"The Leopard Diaries",short:"The Leopard Diaries",aliases:"leopard diaries leopard"},
+ {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
+];
+
+const SLUG_SERIES:Record<string,string>={
+ // The Five Senses Collection (01/05-05/05)
+ "the-art-of-seeing":"five-senses","the-art-of-touch":"five-senses","the-art-of-scent":"five-senses","the-art-of-sound":"five-senses","the-art-of-taste":"five-senses",
+ // The Five-Star Collection (01/06-06/06)
+ "the-suite":"five-star","the-lobby":"five-star","the-spa":"five-star","the-minibar":"five-star","the-dressing-room":"five-star","turndown-service":"five-star",
+ // The Pretty Little Corners Collection (01/06-06/06)
+ "the-coffee-corner":"corners","the-vanity-corner":"corners","the-reading-corner":"corners","the-entryway-corner":"corners","the-cocktail-corner":"corners","the-bedside-corner":"corners",
+ // The Material Girls
+ "marble-obsession":"material-girls","through-the-glass":"material-girls","velvet-underground":"material-girls","into-the-woods":"material-girls","heavy-metal":"material-girls","leather-and-suede":"material-girls",
+ // Pattern Play (01/04-04/04)
+ "simply-solid":"pattern-play","between-the-lines":"pattern-play","spot-on":"pattern-play","shape-of-things":"pattern-play",
+ // The Designer Home Edit (01/06-06/06)
+ "the-arhaus-edit":"designer-home","the-rh-edit":"designer-home","the-cb2-edit":"designer-home","the-anthropologie-edit":"designer-home","the-soho-home-edit":"designer-home","the-ralph-lauren-edit":"designer-home",
+ // The Little Upgrades Edit (01/04-04/04)
+ "pretty-little-vanity-upgrades":"little-upgrades","the-car-essentials-edit":"little-upgrades","the-little-goodnight-things":"little-upgrades","the-just-in-case-bag":"little-upgrades",
+ // The Expensive Details (01/06-06/06)
+ "the-hardware-edit":"expensive-details","the-soft-glow-edit":"expensive-details","art-of-the-frame":"expensive-details","the-texture-edit":"expensive-details","the-beautifully-set-table":"expensive-details","the-finishing-touch":"expensive-details",
+ // The Pretty Passport (01/03-03/03)
+ "first-class-energy":"pretty-passport","boarding-pretty":"pretty-passport","little-jetsetters":"pretty-passport",
+ // The Moody Lifestyle Edit
+ "glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
+ // The Leopard Diaries (01/04-04/04)
+ "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
+};
+
+export function seriesIdForSlug(slug:string):string{
+ return SLUG_SERIES[slug]||"other";
+}
+export function seriesForSlug(slug:string):ReadySeries{
+ const id=seriesIdForSlug(slug);
+ return READY_SERIES.find(s=>s.id===id)||READY_SERIES[READY_SERIES.length-1];
+}
