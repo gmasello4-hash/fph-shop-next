@@ -531,6 +531,30 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-art-of-taste", "The Art of Taste"))
 
+    # Gina approved 01/06 The Coffee Corner v3 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-coffee-corner", "title": "The Coffee Corner",
+                        "feed": "/ready/the-coffee-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-coffee-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-coffee-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-coffee-corner", "The Coffee Corner"))
+
+    # Gina approved 06/06 The Bedside Corner v3 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-bedside-corner", "title": "The Bedside Corner",
+                        "feed": "/ready/the-bedside-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-bedside-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-bedside-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-bedside-corner", "The Bedside Corner"))
+
+    # Gina approved 05/06 The Dressing Room v3 (The Five-Star Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-dressing-room", "title": "The Dressing Room",
+                        "feed": "/ready/the-dressing-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-dressing-room-caption.txt"),
+                        "postedKey": "fph-posted-the-dressing-room", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-dressing-room", "The Dressing Room"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -554,6 +578,39 @@ def main() -> int:
     ny_pin["notice"] = "New Year greeting — Pinterest pin (no shop page)"
     unscheduled.insert(0, ny_pin)
     unscheduled.insert(0, ny_post)
+
+    # Gina's standing rule (Dec 26, 2026): series/collections on /ready stay grouped together and in
+    # sequential order (01/N -> N/N), each board's IG post immediately followed by its Pinterest pin.
+    # Happy New Year 2027 (IG + pin) stays at the very top. Standalone boards keep their places.
+    # The Expensive Details Series 01/06 Hardware Edit and 02/06 Soft Glow Edit are in scheduled slots.
+    SERIES_ORDER = [
+        "happy-new-year-2027",
+        "fall-neutral-decor", "sunday-reset",
+        "last-minute-small-gifts-reel-01", "little-things-that-make-sense-reel", "the-kitchen-little-luxuries-reel",
+        # The Expensive Details Series: 03/06, 04/06, 05/06, 06/06
+        "art-of-the-frame", "the-texture-edit", "the-beautifully-set-table", "the-finishing-touch",
+        # The Designer Home Edit: 01/06 -> 06/06
+        "the-arhaus-edit", "the-rh-edit", "the-cb2-edit", "the-anthropologie-edit", "the-soho-home-edit", "the-ralph-lauren-edit",
+        # The Little Upgrades Edit: 01/04 -> 04/04
+        "pretty-little-vanity-upgrades", "the-car-essentials-edit", "the-little-goodnight-things", "the-just-in-case-bag",
+        "glossed-over",
+        # The Pretty Passport Collection: 01/03
+        "first-class-energy",
+        # Pattern Play — The Collection: 01/04 -> 04/04
+        "simply-solid", "between-the-lines", "spot-on", "shape-of-things",
+        # The Five Senses Collection: 04/05, 05/05
+        "the-art-of-sound", "the-art-of-taste",
+        # The Pretty Little Corners Collection: 01/06, 06/06
+        "the-coffee-corner", "the-bedside-corner",
+        # The Five-Star Collection: 05/06
+        "the-dressing-room",
+        "the-warm-color-edit",
+    ]
+    rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
+    unknown = sorted({c["slug"] for c in unscheduled} - set(rank))
+    if unknown:
+        problems.append(f"Not scheduled yet cards missing from SERIES_ORDER: {unknown}")
+    unscheduled = sorted(unscheduled, key=lambda c: rank.get(c["slug"], len(rank)))
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

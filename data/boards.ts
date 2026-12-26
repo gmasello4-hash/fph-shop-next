@@ -2,6 +2,135 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-coffee-corner",
+    "title": "The Coffee Corner",
+    "image": "/boards/the-coffee-corner.png",
+    "items": [
+      {
+        "name": "Espresso Machine",
+        "url": "https://www.amazon.com/dp/B01K9TMAX6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Tray",
+        "url": "https://www.amazon.com/dp/B0GSB13Y4W?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Striped Mugs",
+        "url": "https://www.amazon.com/dp/B0G7XRP961?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bean Canister",
+        "url": "https://www.amazon.com/dp/B09QKXLGJ4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Coffee Scoop",
+        "url": "https://www.amazon.com/dp/B0CQTVR763?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Milk Frother",
+        "url": "https://www.amazon.com/dp/B0HN75V17X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Syrup Dispensers",
+        "url": "https://www.amazon.com/dp/B073XTQQYT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Framed Artwork",
+        "url": "https://www.amazon.com/dp/B0FT87VKL3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Countertop Lamp",
+        "url": "https://www.amazon.com/dp/B0DCFYCYT1?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-bedside-corner",
+    "title": "The Bedside Corner",
+    "image": "/boards/the-bedside-corner.png",
+    "items": [
+      {
+        "name": "Fluted Nightstand",
+        "url": "https://www.amazon.com/dp/B0HPN4RPX3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bedside Lamp",
+        "url": "https://www.amazon.com/dp/B0D9Y5F8T2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hatch Restore 2",
+        "url": "https://www.amazon.com/dp/B0C67ZDQLX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silk Sleep Mask",
+        "url": "https://www.amazon.com/dp/B0FHFHZ1TJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glass Carafe",
+        "url": "https://www.amazon.com/dp/B0B983QV2V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Dish",
+        "url": "https://www.amazon.com/dp/B0F3X7455H?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Candle Warmer",
+        "url": "https://www.amazon.com/dp/B0CQKX68XT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pillow Spray",
+        "url": "https://www.amazon.com/dp/B0FZY6M2WT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Gratitude Journal",
+        "url": "https://www.amazon.com/dp/B0B15DMKTZ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-dressing-room",
+    "title": "The Dressing Room",
+    "image": "/boards/the-dressing-room.png",
+    "items": [
+      {
+        "name": "Gold Floor Mirror",
+        "url": "https://www.amazon.com/dp/B0D6VP1KM6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Velvet Vanity Stool",
+        "url": "https://www.amazon.com/dp/B0775556XX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Feather Satin Robe",
+        "url": "https://www.amazon.com/dp/B08ZMXDZVF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Mirrored Tray",
+        "url": "https://www.amazon.com/dp/B074W23HBV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lacquer Jewelry Box",
+        "url": "https://www.amazon.com/dp/B01M70WVLF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Perfume",
+        "url": "https://www.amazon.com/dp/B09MZXJ9GW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Velvet Bust Stand",
+        "url": "https://www.amazon.com/dp/B0BJZRGC46?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Crystal Atomizer",
+        "url": "https://www.amazon.com/dp/B0CB8FKH8X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bow Slippers",
+        "url": "https://www.amazon.com/dp/B0G6KCJ1SM?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-art-of-sound",
     "title": "The Art of Sound",
     "image": "/boards/the-art-of-sound.png",

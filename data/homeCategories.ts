@@ -23,6 +23,12 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Pretty Little Corners: The Coffee Corner is a coffee-station board; keep it in Kitchen only.
+ "the-coffee-corner":["Kitchen"],
+ // The Bedside Corner is a nightstand board; "gratitude" in Gratitude Journal would otherwise add Hosting & Tablescapes.
+ "the-bedside-corner":["Bedroom & Bath"],
+ // Five-Star Collection: The Dressing Room is a vanity/getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.
+ "the-dressing-room":["Bedroom & Bath"],
  // First Class Energy is a travel board; "sleep" in Silk Sleep Mask would otherwise add Bedroom & Bath.
  "first-class-energy":["Gifts & Seasonal"],
  // Five Senses boards: The Art of Sound is a listening-room board; "basket" in Leather Record Basket would otherwise add Gifts & Seasonal.
