@@ -174,6 +174,49 @@ export const boards:Board[]=[
     ]
   },
   {
+    "slug": "the-vanity-corner",
+    "title": "The Vanity Corner",
+    "image": "/boards/the-vanity-corner.png",
+    "items": [
+      {
+        "name": "Arched Vanity Mirror",
+        "url": "https://www.amazon.com/dp/B0FB9GKFTX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Velvet Stool",
+        "url": "https://www.amazon.com/dp/B0FQBLKLF8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Tray",
+        "url": "https://www.amazon.com/dp/B0D4F55946?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glass Jewelry Dish",
+        "url": "https://www.amazon.com/dp/B0DV5QX15C?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Jewelry Box",
+        "url": "https://www.amazon.com/dp/B0C8QHK88P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "YSL Libre Parfum",
+        "url": "https://www.amazon.com/dp/B07X55R8LL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brush Holder",
+        "url": "https://www.amazon.com/dp/B0HJW43TDN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "French Hairbrush",
+        "url": "https://www.amazon.com/dp/B0DRMGTX54?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cosmetic Bag",
+        "url": "https://www.amazon.com/dp/B0HMHNQP5H?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-bedside-corner",
     "title": "The Bedside Corner",
     "image": "/boards/the-bedside-corner.png",

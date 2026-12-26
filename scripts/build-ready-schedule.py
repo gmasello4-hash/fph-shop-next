@@ -539,6 +539,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-coffee-corner", "The Coffee Corner"))
 
+    # Gina approved 02/06 The Vanity Corner v4 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-vanity-corner", "title": "The Vanity Corner",
+                        "feed": "/ready/the-vanity-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-vanity-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-vanity-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-vanity-corner", "The Vanity Corner"))
+
     # Gina approved 06/06 The Bedside Corner v3 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
     unscheduled.append({"n": None, "slug": "the-bedside-corner", "title": "The Bedside Corner",
                         "feed": "/ready/the-bedside-corner-post.png", "story": None,
@@ -624,8 +632,8 @@ def main() -> int:
         "simply-solid", "between-the-lines", "spot-on", "shape-of-things",
         # The Five Senses Collection: 02/05, 03/05, 04/05, 05/05
         "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
-        # The Pretty Little Corners Collection: 01/06, 06/06
-        "the-coffee-corner", "the-bedside-corner",
+        # The Pretty Little Corners Collection: 01/06, 02/06, 06/06
+        "the-coffee-corner", "the-vanity-corner", "the-bedside-corner",
         # The Five-Star Collection: 03/06, 05/06
         "the-spa", "the-dressing-room",
         "the-warm-color-edit",

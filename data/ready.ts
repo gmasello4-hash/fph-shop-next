@@ -1880,6 +1880,39 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-vanity-corner",
+   "title": "The Vanity Corner",
+   "feed": "/ready/the-vanity-corner-post.png",
+   "story": null,
+   "caption": "Beautiful perfume bottles, delicate jewelry, soft lighting and a little space that’s entirely yours.\n\nGetting ready should feel just as pretty as the plans you’re getting ready for.\n\nThe Pretty Little Corners Collection.\n02/06 — The Vanity Corner.\n\nComment VANITY for the links.\n\nThe Vanity Corner\nShop this board: https://fph-shop-next.vercel.app/b/the-vanity-corner\n\n01 Arched Vanity Mirror\n02 Velvet Stool\n03 Marble Tray\n04 Glass Jewelry Dish\n05 Jewelry Box\n06 YSL Libre Parfum\n07 Brush Holder\n08 French Hairbrush\n09 Cosmetic Bag\n\n#feelingprettyhome #prettylittlecorners #vanitycorner #vanitydecor #darkfeminine\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-vanity-corner",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-vanity-corner",
+   "title": "The Vanity Corner — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-vanity-corner-pinterest.png",
+    "title": "The Vanity Corner | The Pretty Little Corners Collection",
+    "description": "Little things that make getting ready feel luxurious. An antique gold arched vanity mirror, a burgundy velvet scalloped vanity stool, a cream marble perfume tray, a ribbed glass pedestal jewelry dish, a burgundy saffiano leather jewelry box, YSL Libre Eau de Parfum, a cream and gold makeup brush holder, a tortoiseshell French hairbrush and a burgundy and cream striped cosmetic bag, styled like a luxury Parisian dressing room. The Pretty Little Corners Collection, 02/06 — The Vanity Corner. Getting Ready, Beautifully.\n\n01 Arched vanity mirror\n02 Velvet vanity stool\n03 Marble perfume tray\n04 Pedestal jewelry dish\n05 Burgundy jewelry box\n06 YSL Libre parfum\n07 Makeup brush holder\n08 French hairbrush\n09 Striped cosmetic bag\n\n#feelingprettyhome #prettylittlecorners #vanitycorner #vanitydecor #darkfeminine\n\n#ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-vanity-corner"
+   },
+   "postedKey": "fph-posted-the-vanity-corner-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-bedside-corner",
    "title": "The Bedside Corner",
    "feed": "/ready/the-bedside-corner-post.png",

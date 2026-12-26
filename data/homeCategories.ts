@@ -27,6 +27,8 @@ const OVERRIDES:Record<string,Category[]>={
  "the-coffee-corner":["Kitchen"],
  // The Bedside Corner is a nightstand board; "gratitude" in Gratitude Journal would otherwise add Hosting & Tablescapes.
  "the-bedside-corner":["Bedroom & Bath"],
+ // Pretty Little Corners: The Vanity Corner is a getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.
+ "the-vanity-corner":["Bedroom & Bath"],
  // Five-Star Collection: The Dressing Room is a vanity/getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.
  "the-dressing-room":["Bedroom & Bath"],
  // Five Senses boards: The Art of Touch is a cozy texture board (chair, throw, pillows, ottoman); "chair" and "pillow" would otherwise add Entryway & Styling.
