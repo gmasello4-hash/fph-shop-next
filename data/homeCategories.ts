@@ -29,6 +29,8 @@ const OVERRIDES:Record<string,Category[]>={
  "the-bedside-corner":["Bedroom & Bath"],
  // Five-Star Collection: The Dressing Room is a vanity/getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.
  "the-dressing-room":["Bedroom & Bath"],
+ // Five Senses boards: The Art of Touch is a cozy texture board (chair, throw, pillows, ottoman); "chair" and "pillow" would otherwise add Entryway & Styling.
+ "the-art-of-touch":["Living Room","Bedroom & Bath"],
  // First Class Energy is a travel board; "sleep" in Silk Sleep Mask would otherwise add Bedroom & Bath.
  "first-class-energy":["Gifts & Seasonal"],
  // Five Senses boards: The Art of Sound is a listening-room board; "basket" in Leather Record Basket would otherwise add Gifts & Seasonal.

@@ -2,6 +2,135 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-spa",
+    "title": "The Spa",
+    "image": "/boards/the-spa.png",
+    "items": [
+      {
+        "name": "Waffle Bathrobe",
+        "url": "https://www.amazon.com/dp/B08BCMRDRN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Spa Diffuser",
+        "url": "https://www.amazon.com/dp/B0F23L8X2H?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Spa Slippers",
+        "url": "https://www.amazon.com/dp/B008MXBZBU?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Eucalyptus Towels",
+        "url": "https://www.amazon.com/dp/B01MG9D9RB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Stone Bath Set",
+        "url": "https://www.amazon.com/dp/B0FC6QJS8X?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Pump Dispensers",
+        "url": "https://www.amazon.com/dp/B0D1Y8FF1J?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Teak Shower Bench",
+        "url": "https://www.amazon.com/dp/B0H44X1SB5?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Eucalyptus Steamers",
+        "url": "https://www.amazon.com/dp/B0F6MN4176?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Black Stone Bath Mat",
+        "url": "https://www.amazon.com/dp/B0FJ99P53V?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-art-of-touch",
+    "title": "The Art of Touch",
+    "image": "/boards/the-art-of-touch.png",
+    "items": [
+      {
+        "name": "Shearling Accent Chair",
+        "url": "https://www.amazon.com/dp/B0DBL97FNH?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sherpa Fleece Jacket",
+        "url": "https://www.amazon.com/dp/B0CLGSQDV3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Faux Fur Throw",
+        "url": "https://www.amazon.com/dp/B0HJ5X16GJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Forest Velvet Pillow",
+        "url": "https://www.amazon.com/dp/B0894S6J1P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cashmere Sweater",
+        "url": "https://www.amazon.com/dp/B0HC745TPL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Suede Lumbar",
+        "url": "https://www.amazon.com/dp/B015UT4ZG0?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Platform Slippers",
+        "url": "https://www.amazon.com/dp/B0DMGT8PRQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bouclé Ottoman",
+        "url": "https://www.amazon.com/dp/B0CKQY3WJR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silk Pillowcase",
+        "url": "https://www.amazon.com/dp/B0D1VNWLWZ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-art-of-scent",
+    "title": "The Art of Scent",
+    "image": "/boards/the-art-of-scent.png",
+    "items": [
+      {
+        "name": "Amber Candle Warmer",
+        "url": "https://www.amazon.com/dp/B0DM1P9G14?tag=feelingpret0e-20"
+      },
+      {
+        "name": "NEST Moroccan Amber",
+        "url": "https://www.amazon.com/dp/B003U2CXVO?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Scent Diffuser",
+        "url": "https://www.amazon.com/dp/B0GLZ6223G?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Fragrance Oil",
+        "url": "https://www.amazon.com/dp/B0H4WM4CFJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Reed Diffuser",
+        "url": "https://www.amazon.com/dp/B073YLZMBR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Amber Room Spray",
+        "url": "https://www.amazon.com/dp/B0FRPJBBRV?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Aesop Hand Wash",
+        "url": "https://www.amazon.com/dp/B09JTSVZQG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Replica By the Fireplace",
+        "url": "https://www.amazon.com/dp/B075JLRQV2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Scented Drawer Sachets",
+        "url": "https://www.amazon.com/dp/B0HM9KVNGZ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-coffee-corner",
     "title": "The Coffee Corner",
     "image": "/boards/the-coffee-corner.png",

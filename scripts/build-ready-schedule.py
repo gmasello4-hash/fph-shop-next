@@ -555,6 +555,30 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-dressing-room", "The Dressing Room"))
 
+    # Gina approved 03/06 The Spa v4 (The Five-Star Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-spa", "title": "The Spa",
+                        "feed": "/ready/the-spa-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-spa-caption.txt"),
+                        "postedKey": "fph-posted-the-spa", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-spa", "The Spa"))
+
+    # Gina approved 02/05 The Art of Touch v3 (The Five Senses Collection · Touch, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-art-of-touch", "title": "The Art of Touch",
+                        "feed": "/ready/the-art-of-touch-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-art-of-touch-caption.txt"),
+                        "postedKey": "fph-posted-the-art-of-touch", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-art-of-touch", "The Art of Touch"))
+
+    # Gina approved 03/05 The Art of Scent v3 (The Five Senses Collection · Scent, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-art-of-scent", "title": "The Art of Scent",
+                        "feed": "/ready/the-art-of-scent-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-art-of-scent-caption.txt"),
+                        "postedKey": "fph-posted-the-art-of-scent", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-art-of-scent", "The Art of Scent"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -598,12 +622,12 @@ def main() -> int:
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04
         "simply-solid", "between-the-lines", "spot-on", "shape-of-things",
-        # The Five Senses Collection: 04/05, 05/05
-        "the-art-of-sound", "the-art-of-taste",
+        # The Five Senses Collection: 02/05, 03/05, 04/05, 05/05
+        "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
         # The Pretty Little Corners Collection: 01/06, 06/06
         "the-coffee-corner", "the-bedside-corner",
-        # The Five-Star Collection: 05/06
-        "the-dressing-room",
+        # The Five-Star Collection: 03/06, 05/06
+        "the-spa", "the-dressing-room",
         "the-warm-color-edit",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
