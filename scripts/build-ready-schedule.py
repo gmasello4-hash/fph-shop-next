@@ -365,11 +365,12 @@ def main() -> int:
     # Designer Home Edit board on /ready so she can pin it manually. Separate "PINTEREST PIN" card
     # right after its board. To add 02/06-06/06: copy the pin PNG to public/ready/<slug>-pinterest.png,
     # save its pinterest-pin.txt as scripts/<slug>-pinterest-pin.txt, and append pinterest_pin(...).
-    def pinterest_pin(slug: str, title: str) -> dict:
+    def pinterest_pin(slug: str, title: str, has_shop_page: bool = True) -> dict:
         txt = read(ROOT / "scripts" / f"{slug}-pinterest-pin.txt")
         fields = {}
         # Accept both "Pin Title:"/"Pin Description:" and plain "Title:"/"Description:".
-        for part in re.split(r"\n(?=(?:Pin )?(?:Title|Description):|Destination URL:)", txt.strip()):
+        # "Board suggestion:" is a note for Gina, not part of the pin description.
+        for part in re.split(r"\n(?=(?:Pin )?(?:Title|Description):|Destination URL:|Board suggestion:)", txt.strip()):
             k, _, val = part.partition(":")
             k = k.strip()
             if k in ("Title", "Pin Title"):
@@ -377,12 +378,20 @@ def main() -> int:
             elif k in ("Description", "Pin Description"):
                 k = "Pin Description"
             fields[k] = val.strip()
-        return {"n": None, "slug": slug, "title": f"{title} — Pinterest Pin",
+        # Greeting pins with no shop page have no Destination URL. Do not invent /b/<slug>.
+        if has_shop_page:
+            destination = fields["Destination URL"]
+        else:
+            destination = ""
+        card = {"n": None, "slug": slug, "title": f"{title} — Pinterest Pin",
                 "feed": None, "story": None, "caption": None, "kind": "pinterest",
                 "pin": {"image": f"/ready/{slug}-pinterest.png", "title": fields["Pin Title"],
-                        "description": fields["Pin Description"], "destination": fields["Destination URL"]},
+                        "description": fields["Pin Description"], "destination": destination},
                 "postedKey": f"fph-posted-{slug}-pinterest", "group": "Approved, not scheduled yet",
                 "when": None, "scheduled": False, "section": "Not scheduled yet"}
+        if not has_shop_page:
+            card["hasShopPage"] = False
+        return card
 
     unscheduled.append(pinterest_pin("the-arhaus-edit", "The Arhaus Edit"))
 
@@ -513,6 +522,22 @@ def main() -> int:
                         "caption": read(ROOT / "scripts" / "the-warm-color-edit-reel-caption.txt"),
                         "postedKey": "fph-posted-the-warm-color-edit-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
+    # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
+    # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
+    # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
+    # hasShopPage False hides the /b/<slug> shop link and the pin Destination URL.
+    ny_post = {"n": None, "slug": "happy-new-year-2027", "title": "Happy New Year 2027",
+               "feed": "/ready/happy-new-year-2027-post.png", "story": None,
+               "caption": read(ROOT / "scripts" / "happy-new-year-2027-caption.txt"),
+               "postedKey": "fph-posted-happy-new-year-2027", "group": "Approved, not scheduled yet",
+               "notice": "New Year greeting — Instagram feed (no shop page)",
+               "hasShopPage": False,
+               "when": None, "scheduled": False, "section": "Not scheduled yet"}
+    ny_pin = pinterest_pin("happy-new-year-2027", "Happy New Year 2027", has_shop_page=False)
+    ny_pin["notice"] = "New Year greeting — Pinterest pin (no shop page)"
+    unscheduled.insert(0, ny_pin)
+    unscheduled.insert(0, ny_post)
 
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (

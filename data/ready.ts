@@ -1018,6 +1018,43 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
  "unscheduled": [
   {
    "n": null,
+   "slug": "happy-new-year-2027",
+   "title": "Happy New Year 2027",
+   "feed": "/ready/happy-new-year-2027-post.png",
+   "story": null,
+   "caption": "Here’s to beautiful beginnings. 🥂\nMidnight sparkle, crystal champagne coupes, and a little golden glow to welcome 2027.\nWishing you a year filled with beautiful moments, quiet joy, and the people you love most.\n\n#feelingprettyhome #happynewyear #newyear2027 #midnighttoast #newyearwishes\n",
+   "postedKey": "fph-posted-happy-new-year-2027",
+   "group": "Approved, not scheduled yet",
+   "notice": "New Year greeting — Instagram feed (no shop page)",
+   "hasShopPage": false,
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "happy-new-year-2027",
+   "title": "Happy New Year 2027 — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/happy-new-year-2027-pinterest.png",
+    "title": "Happy New Year 2027 | Midnight Wishes from Feeling Pretty Home",
+    "description": "Happy New Year 2027. A moody midnight greeting set on a black marble cocktail table with crystal champagne coupes, brushed silver accents, scattered metallic confetti, and soft golden reflections, like midnight at a luxury hotel. Here’s to beautiful beginnings.",
+    "destination": ""
+   },
+   "postedKey": "fph-posted-happy-new-year-2027-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet",
+   "hasShopPage": false,
+   "notice": "New Year greeting — Pinterest pin (no shop page)"
+  },
+  {
+   "n": null,
    "slug": "fall-neutral-decor",
    "title": "Fall Neutral Decor",
    "feed": "/boards/fall-neutral-decor.png",
