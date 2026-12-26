@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-art-of-sound",
+    "title": "The Art of Sound",
+    "image": "/boards/the-art-of-sound.png",
+    "items": [
+      {
+        "name": "Walnut Turntable",
+        "url": "https://www.amazon.com/dp/B07N3RHHVY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marshall Speaker",
+        "url": "https://www.amazon.com/dp/B0BBYF2SXX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bill Evans Vinyl LP",
+        "url": "https://www.amazon.com/dp/B0C37HWPRD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Vinyl Record Stand",
+        "url": "https://www.amazon.com/dp/B086MYKGLS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Champagne Headphones",
+        "url": "https://www.amazon.com/dp/B0GG9ZT1QS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Jazz Club Framed Art",
+        "url": "https://www.amazon.com/dp/B0HGXVVGKM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hatch Restore 2",
+        "url": "https://www.amazon.com/dp/B0C5S7K1JK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Leather Record Basket",
+        "url": "https://www.amazon.com/dp/B017AIF36K?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Earplugs",
+        "url": "https://www.amazon.com/dp/B0D3V61JC8?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-art-of-taste",
+    "title": "The Art of Taste",
+    "image": "/boards/the-art-of-taste.png",
+    "items": [
+      {
+        "name": "Espresso Machine",
+        "url": "https://www.amazon.com/dp/B09HLB4DP4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Espresso Cups",
+        "url": "https://www.amazon.com/dp/B0HQ5NLXDD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Oil",
+        "url": "https://www.amazon.com/dp/B07G4C73FR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Dark Chocolate",
+        "url": "https://www.amazon.com/dp/B0CLT9Y2ZK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Board",
+        "url": "https://www.amazon.com/dp/B0HFMCSKQM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cheese Knives",
+        "url": "https://www.amazon.com/dp/B0DZ4WZS94?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Dish",
+        "url": "https://www.amazon.com/dp/B002SVU16M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Coupe Glasses",
+        "url": "https://www.amazon.com/dp/B0FPQQQYNW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Scalloped Plates",
+        "url": "https://www.amazon.com/dp/B0GHCWZZJK?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "simply-solid",
     "title": "Simply Solid",
     "image": "/boards/simply-solid.png",

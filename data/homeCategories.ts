@@ -25,6 +25,10 @@ const ROOM:Record<Room,RegExp>={
 const OVERRIDES:Record<string,Category[]>={
  // First Class Energy is a travel board; "sleep" in Silk Sleep Mask would otherwise add Bedroom & Bath.
  "first-class-energy":["Gifts & Seasonal"],
+ // Five Senses boards: The Art of Sound is a listening-room board; "basket" in Leather Record Basket would otherwise add Gifts & Seasonal.
+ "the-art-of-sound":["Living Room"],
+ // The Art of Taste is espresso, olive oil and tabletop serving pieces; keep it in Kitchen and Hosting & Tablescapes.
+ "the-art-of-taste":["Kitchen","Hosting & Tablescapes"],
  // Pattern Play boards are home-styling boards; item words ("throw", "mug") would otherwise add Bedroom & Bath or Kitchen.
  "simply-solid":["Entryway & Styling"],
  "between-the-lines":["Entryway & Styling"],

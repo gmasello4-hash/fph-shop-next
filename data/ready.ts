@@ -1715,6 +1715,72 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
   },
   {
    "n": null,
+   "slug": "the-art-of-sound",
+   "title": "The Art of Sound",
+   "feed": "/ready/the-art-of-sound-post.png",
+   "story": null,
+   "caption": "The soft crackle of vinyl, jazz playing in the background, rain against the windows and a moment of uninterrupted quiet.\n\nSometimes the prettiest thing about home is how it sounds.\n\nThe Five Senses Collection.\nChapter 04 — Sound.\n\nComment SOUND for the links.\n\nThe Art of Sound\nShop this board: https://fph-shop-next.vercel.app/b/the-art-of-sound\n\n#feelingprettyhome #thefivesensescollection #theartofsound #listeningroom #vinylaesthetic\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-art-of-sound",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-art-of-sound",
+   "title": "The Art of Sound — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-art-of-sound-pinterest.png",
+    "title": "The Art of Sound | The Five Senses Collection",
+    "description": "Every beautiful home needs a soundtrack. A walnut Audio-Technica turntable, a cream Marshall Acton III speaker, the Bill Evans Trio Sunday at the Village Vanguard vinyl LP, a walnut vinyl record stand, champagne noise-canceling headphones, a gold-framed Blue Note Club jazz print, a Hatch Restore 2 sunrise alarm clock, a black woven leather record basket and black Loop Quiet 2 noise-reducing earplugs, styled like a Soho House listening room meets a vintage jazz club. The Five Senses Collection, 04/05 — The Art of Sound. The Soundtrack to Staying In.\n\n01 Walnut turntable\n02 Marshall speaker\n03 Bill Evans vinyl LP\n04 Vinyl record stand\n05 Champagne headphones\n06 Jazz club framed art\n07 Hatch Restore 2\n08 Leather record basket\n09 Earplugs\n\n#feelingprettyhome #thefivesensescollection #theartofsound #listeningroom #vinylaesthetic\n\n#ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-art-of-sound"
+   },
+   "postedKey": "fph-posted-the-art-of-sound-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-art-of-taste",
+   "title": "The Art of Taste",
+   "feed": "/ready/the-art-of-taste-post.png",
+   "story": null,
+   "caption": "The first sip of espresso. A square of dark chocolate. Beautiful glassware, fresh olive oil and something delicious served on a pretty little plate.\n\nA reminder to slow down and savor the everyday.\n\nThe Five Senses Collection.\nChapter 05 — Taste.\n\nComment TASTE for the links.\n\nThe Art of Taste\nShop this board: https://fph-shop-next.vercel.app/b/the-art-of-taste\n\n#feelingprettyhome #thefivesensescollection #theartoftaste #everydayindulgence #coffeecorner\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-art-of-taste",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-art-of-taste",
+   "title": "The Art of Taste — Pinterest Pin",
+   "feed": null,
+   "story": null,
+   "caption": null,
+   "kind": "pinterest",
+   "pin": {
+    "image": "/ready/the-art-of-taste-pinterest.png",
+    "title": "The Art of Taste | The Five Senses Collection",
+    "description": "The first sip of espresso. A square of dark chocolate. Beautiful glassware, fresh olive oil and something delicious served on a pretty little plate. A De'Longhi Dedica espresso machine, burgundy and cream espresso cups, a Guylian dark chocolate assortment, a Dell'Orto dark glass olive oil, a burgundy marble serving board, vintage gold cheese knives, smoked amber ribbed coupe glasses, an olive green olive serving dish and black and cream scalloped dessert plates. The Five Senses Collection, 05/05 — The Art of Taste. A Little Everyday Indulgence. Dining & tabletop finds.\n\n01 Espresso machine\n02 Espresso cups\n03 Olive oil\n04 Dark chocolate\n05 Marble board\n06 Cheese knives\n07 Olive dish\n08 Coupe glasses\n09 Scalloped plates\n\n#feelingprettyhome #thefivesensescollection #theartoftaste #everydayindulgence #coffeecorner\n\n#ad | As an Amazon Associate I earn from qualifying purchases.",
+    "destination": "https://fph-shop-next.vercel.app/b/the-art-of-taste"
+   },
+   "postedKey": "fph-posted-the-art-of-taste-pinterest",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
    "slug": "the-warm-color-edit",
    "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
    "feed": "/ready/the-warm-color-edit-cover.png",

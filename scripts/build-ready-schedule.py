@@ -515,6 +515,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("shape-of-things", "Shape of Things"))
 
+    # Gina approved 04/05 The Art of Sound v3 (The Five Senses Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-art-of-sound", "title": "The Art of Sound",
+                        "feed": "/ready/the-art-of-sound-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-art-of-sound-caption.txt"),
+                        "postedKey": "fph-posted-the-art-of-sound", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-art-of-sound", "The Art of Sound"))
+
+    # Gina approved 05/05 The Art of Taste v2 (The Five Senses Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-art-of-taste", "title": "The Art of Taste",
+                        "feed": "/ready/the-art-of-taste-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-art-of-taste-caption.txt"),
+                        "postedKey": "fph-posted-the-art-of-taste", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-art-of-taste", "The Art of Taste"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
