@@ -2,6 +2,178 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "simply-solid",
+    "title": "Simply Solid",
+    "image": "/boards/simply-solid.png",
+    "items": [
+      {
+        "name": "Velvet Chair",
+        "url": "https://www.amazon.com/dp/B0DBXC9YYB?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ceramic Vase",
+        "url": "https://www.amazon.com/dp/B0H9SV7LYY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Knit Throw",
+        "url": "https://www.amazon.com/dp/B0GVS964D3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pedestal Bowl",
+        "url": "https://www.amazon.com/dp/B0DLWCNJCT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Linen Ottoman",
+        "url": "https://www.amazon.com/dp/B0FNRCB2P8?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Velvet Pillow",
+        "url": "https://www.amazon.com/dp/B0BTGQ2H8H?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Knit Sweater",
+        "url": "https://www.amazon.com/dp/B00FWG9HDS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Suede Bag",
+        "url": "https://www.amazon.com/dp/B0DFM6L9DY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Gold Cuff",
+        "url": "https://www.amazon.com/dp/B0H36BH5C5?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "between-the-lines",
+    "title": "Between the Lines",
+    "image": "/boards/between-the-lines.png",
+    "items": [
+      {
+        "name": "Striped Chair",
+        "url": "https://www.amazon.com/dp/B0B824XY8N?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Striped Throw",
+        "url": "https://www.amazon.com/dp/B075FB8G1M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Striped Mug",
+        "url": "https://www.amazon.com/dp/B0BPM5PCKH?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Storage Boxes",
+        "url": "https://www.amazon.com/dp/B078YQW1C6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Lumbar Pillows",
+        "url": "https://www.amazon.com/dp/B0HJQX95MD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Table Lamp",
+        "url": "https://www.amazon.com/dp/B0HQBWZFJP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Striped Cardigan",
+        "url": "https://www.amazon.com/dp/B0H2YVV3SG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cosmetic Bag",
+        "url": "https://www.amazon.com/dp/B0CFTJYQHW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ballet Flats",
+        "url": "https://www.amazon.com/dp/B0GWPWCTL4?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "spot-on",
+    "title": "Spot On",
+    "image": "/boards/spot-on.png",
+    "items": [
+      {
+        "name": "Dot Pillow",
+        "url": "https://www.amazon.com/dp/B003VSXKV4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ceramic Vase",
+        "url": "https://www.amazon.com/dp/B0GWJ989NQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Polka Dot Mug",
+        "url": "https://www.amazon.com/dp/B01MTBUN7M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Serving Tray",
+        "url": "https://www.amazon.com/dp/B0FQTPKK5P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Knit Throw",
+        "url": "https://www.amazon.com/dp/B0FVLFXJ6V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Framed Art",
+        "url": "https://www.amazon.com/dp/B0HP5YJ3FR?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Polka Dot Top",
+        "url": "https://www.amazon.com/dp/B0HDS1TKPZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cosmetic Bag",
+        "url": "https://www.amazon.com/dp/B0GZ32BLBG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Satin Scarf",
+        "url": "https://www.amazon.com/dp/B0FWRNP7SQ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "shape-of-things",
+    "title": "Shape of Things",
+    "image": "/boards/shape-of-things.png",
+    "items": [
+      {
+        "name": "Check Ottoman",
+        "url": "https://www.amazon.com/dp/B0DHY5PNM3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Geometric Rug",
+        "url": "https://www.amazon.com/dp/B081D6PJWF?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Throw Pillow",
+        "url": "https://www.amazon.com/dp/B0GFNBC5T6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Tray",
+        "url": "https://www.amazon.com/dp/B0D1V7XBY2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Bookends",
+        "url": "https://www.amazon.com/dp/B0CPP3NCQZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Framed Art",
+        "url": "https://www.amazon.com/dp/B0FLPCXVT7?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Argyle Cardigan",
+        "url": "https://www.amazon.com/dp/B0H298YFPJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Makeup Bag",
+        "url": "https://www.amazon.com/dp/B0BQ3DF7SW?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Gold Earrings",
+        "url": "https://www.amazon.com/dp/B0D8VCRKTV?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "first-class-energy",
     "title": "First Class Energy",
     "image": "/boards/first-class-energy.png",

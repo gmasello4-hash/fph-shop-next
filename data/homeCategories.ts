@@ -25,6 +25,11 @@ const ROOM:Record<Room,RegExp>={
 const OVERRIDES:Record<string,Category[]>={
  // First Class Energy is a travel board; "sleep" in Silk Sleep Mask would otherwise add Bedroom & Bath.
  "first-class-energy":["Gifts & Seasonal"],
+ // Pattern Play boards are home-styling boards; item words ("throw", "mug") would otherwise add Bedroom & Bath or Kitchen.
+ "simply-solid":["Entryway & Styling"],
+ "between-the-lines":["Entryway & Styling"],
+ "spot-on":["Entryway & Styling"],
+ "shape-of-things":["Entryway & Styling"],
  "its-in-the-bag":["Gifts & Seasonal"],
  "naturally-wild":["Gifts & Seasonal"],
  "wildest-wishes":["Gifts & Seasonal"],

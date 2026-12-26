@@ -474,6 +474,38 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("first-class-energy", "First Class Energy"))
 
+    # Gina approved 01/04 Simply Solid v2 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "simply-solid", "title": "Simply Solid",
+                        "feed": "/ready/simply-solid-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "simply-solid-caption.txt"),
+                        "postedKey": "fph-posted-simply-solid", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("simply-solid", "Simply Solid"))
+
+    # Gina approved 02/04 Between the Lines v4 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "between-the-lines", "title": "Between the Lines",
+                        "feed": "/ready/between-the-lines-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "between-the-lines-caption.txt"),
+                        "postedKey": "fph-posted-between-the-lines", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("between-the-lines", "Between the Lines"))
+
+    # Gina approved 03/04 Spot On v3 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "spot-on", "title": "Spot On",
+                        "feed": "/ready/spot-on-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "spot-on-caption.txt"),
+                        "postedKey": "fph-posted-spot-on", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("spot-on", "Spot On"))
+
+    # Gina approved 04/04 Shape of Things v2 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
+    unscheduled.append({"n": None, "slug": "shape-of-things", "title": "Shape of Things",
+                        "feed": "/ready/shape-of-things-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "shape-of-things-caption.txt"),
+                        "postedKey": "fph-posted-shape-of-things", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("shape-of-things", "Shape of Things"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
