@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-lobby",
+    "title": "The Lobby",
+    "image": "/boards/the-lobby.png",
+    "items": [
+      {
+        "name": "Olive Chair",
+        "url": "https://www.amazon.com/dp/B0DWN1RD6M?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Table",
+        "url": "https://www.amazon.com/dp/B0HKJ58C46?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Lamp",
+        "url": "https://www.amazon.com/dp/B0FKF2582P?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Moody Landscape Art",
+        "url": "https://www.amazon.com/dp/B0H21NHJBK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Bowl",
+        "url": "https://www.amazon.com/dp/B0H35HP9T9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Burgundy Pillow",
+        "url": "https://www.amazon.com/dp/B088CP4BTX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hotel Scent Diffuser",
+        "url": "https://www.amazon.com/dp/B0GS8Z4KXD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Design Book",
+        "url": "https://www.amazon.com/dp/B0H8X2XFWZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Vintage Rug",
+        "url": "https://www.amazon.com/dp/B07K1K72Z5?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-spa",
     "title": "The Spa",
     "image": "/boards/the-spa.png",
