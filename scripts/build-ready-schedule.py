@@ -635,6 +635,30 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("turndown-service", "Turndown Service"))
 
+    # Gina approved 01/06 The Suite v4 (The Five-Star Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-suite", "title": "The Suite",
+                        "feed": "/ready/the-suite-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-suite-caption.txt"),
+                        "postedKey": "fph-posted-the-suite", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-suite", "The Suite"))
+
+    # Gina approved 01/05 The Art of Seeing v5 (The Five Senses Collection, 4:5) + its 1000x1500 Pinterest pin v5, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-art-of-seeing", "title": "The Art of Seeing",
+                        "feed": "/ready/the-art-of-seeing-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-art-of-seeing-caption.txt"),
+                        "postedKey": "fph-posted-the-art-of-seeing", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-art-of-seeing", "The Art of Seeing"))
+
+    # Gina approved 04/06 Into the Woods v4 (The Material Girls, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "into-the-woods", "title": "Into the Woods",
+                        "feed": "/ready/into-the-woods-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "into-the-woods-caption.txt"),
+                        "postedKey": "fph-posted-into-the-woods", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("into-the-woods", "Into the Woods"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -678,12 +702,14 @@ def main() -> int:
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04
         "simply-solid", "between-the-lines", "spot-on", "shape-of-things",
-        # The Five Senses Collection: 02/05, 03/05, 04/05, 05/05
-        "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
+        # The Five Senses Collection: 01/05 -> 05/05
+        "the-art-of-seeing", "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
         # The Pretty Little Corners Collection: 01/06 -> 06/06
         "the-coffee-corner", "the-vanity-corner", "the-reading-corner", "the-entryway-corner", "the-cocktail-corner", "the-bedside-corner",
-        # The Five-Star Collection: 02/06 -> 06/06
-        "the-lobby", "the-spa", "the-minibar", "the-dressing-room", "turndown-service",
+        # The Five-Star Collection: 01/06 -> 06/06
+        "the-suite", "the-lobby", "the-spa", "the-minibar", "the-dressing-room", "turndown-service",
+        # The Material Girls: 04/06 (Glossed Over is The Moody Lifestyle Edit, not part of this collection)
+        "into-the-woods",
         "the-warm-color-edit",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}

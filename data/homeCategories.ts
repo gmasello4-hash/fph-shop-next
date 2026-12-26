@@ -39,6 +39,12 @@ const OVERRIDES:Record<string,Category[]>={
  "the-cocktail-corner":["Hosting & Tablescapes"],
  // Five-Star Collection: The Minibar is a hotel minibar board; "tray" would otherwise file it under Entryway & Styling.
  "the-minibar":["Hosting & Tablescapes"],
+ // Five-Star Collection: The Suite is a hotel bedroom board; "pillow" in Hotel Bed Pillows and Velvet Lumbar Pillow would otherwise add Entryway & Styling.
+ "the-suite":["Bedroom & Bath"],
+ // Five Senses Collection: The Art of Seeing is a gallery and decor board (mirror, art, sculpture, picture light, design book); "mirror" and "bowl" would otherwise file it under Entryway & Styling only.
+ "the-art-of-seeing":["Living Room","Entryway & Styling"],
+ // The Material Girls: Into the Woods is a burl and walnut decor board; "serving" in Burl Serving Tray would otherwise add Hosting & Tablescapes ("bowl", "frame", "bookends", "tray" file it under Entryway & Styling).
+ "into-the-woods":["Living Room","Entryway & Styling"],
  // Five-Star Collection: Turndown Service is a bedtime board; keep it in Bedroom & Bath only ("tray" would otherwise add Entryway & Styling).
  "turndown-service":["Bedroom & Bath"],
  // Five-Star Collection: The Dressing Room is a vanity/getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.

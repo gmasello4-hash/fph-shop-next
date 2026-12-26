@@ -2,6 +2,135 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-suite",
+    "title": "The Suite",
+    "image": "/boards/the-suite.png",
+    "items": [
+      {
+        "name": "Velvet Headboard",
+        "url": "https://www.amazon.com/dp/B0GS9FY4YM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hotel Bed Pillows",
+        "url": "https://www.amazon.com/dp/B01LYNW421?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Hotel Embroidered Duvet",
+        "url": "https://www.amazon.com/dp/B008ZIRUHA?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Mushroom Quilt",
+        "url": "https://www.amazon.com/dp/B0DD79JDFN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Velvet Lumbar Pillow",
+        "url": "https://www.amazon.com/dp/B0HDT1BQF1?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Architectural Art",
+        "url": "https://www.amazon.com/dp/B09ZP5814R?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Brass Sconces",
+        "url": "https://www.amazon.com/dp/B074P4SVBL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Luggage Rack",
+        "url": "https://www.amazon.com/dp/B0D9GCV95V?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Waffle Blanket",
+        "url": "https://www.amazon.com/dp/B07MHM248Q?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-art-of-seeing",
+    "title": "The Art of Seeing",
+    "image": "/boards/the-art-of-seeing.png",
+    "items": [
+      {
+        "name": "Asymmetrical Mirror",
+        "url": "https://www.amazon.com/dp/B0DGQDKJRS?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Landscape Art",
+        "url": "https://www.amazon.com/dp/B0FM2YTWHQ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Sculptural Ceramic",
+        "url": "https://www.amazon.com/dp/B0D2RCYN1Y?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Picture Light",
+        "url": "https://www.amazon.com/dp/B0GR1J4X5N?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Design Book",
+        "url": "https://www.amazon.com/dp/0847868486?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Travertine Bowl",
+        "url": "https://www.amazon.com/dp/B0GYWQSXXK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Smoked Glass Lamp",
+        "url": "https://www.amazon.com/dp/B0FBLPH1J5?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Olive Glass Orb",
+        "url": "https://www.amazon.com/dp/B0GCKD2ZYD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Architectural Prints",
+        "url": "https://www.amazon.com/dp/B0CB2MR76H?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "into-the-woods",
+    "title": "Into the Woods",
+    "image": "/boards/into-the-woods.png",
+    "items": [
+      {
+        "name": "Burl Wood Cube Table",
+        "url": "https://www.amazon.com/dp/B0CHGLX5CY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Wood Pedestal Bowl",
+        "url": "https://www.amazon.com/dp/B0D9WGBL49?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Burl Picture Frame",
+        "url": "https://www.amazon.com/dp/B07BQBCBYK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Bookends",
+        "url": "https://www.amazon.com/dp/B0CPP3BN48?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Fluted Wood Box",
+        "url": "https://www.amazon.com/dp/B0HGHDY6NN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Burl Serving Tray",
+        "url": "https://www.amazon.com/dp/B0FFCSPB6Z?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Table Lamp",
+        "url": "https://www.amazon.com/dp/B0F9FY2PVK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Wooden Statement Bangle",
+        "url": "https://www.amazon.com/dp/B095MR5TQP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Wood-Handle Handbag",
+        "url": "https://www.amazon.com/dp/B0H5KDJH97?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-reading-corner",
     "title": "The Reading Corner",
     "image": "/boards/the-reading-corner.png",
