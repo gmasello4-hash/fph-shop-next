@@ -595,6 +595,46 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-art-of-scent", "The Art of Scent"))
 
+    # Gina approved 03/06 The Reading Corner v5 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v5, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-reading-corner", "title": "The Reading Corner",
+                        "feed": "/ready/the-reading-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-reading-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-reading-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-reading-corner", "The Reading Corner"))
+
+    # Gina approved 04/06 The Entryway Corner v6 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v6, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-entryway-corner", "title": "The Entryway Corner",
+                        "feed": "/ready/the-entryway-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-entryway-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-entryway-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-entryway-corner", "The Entryway Corner"))
+
+    # Gina approved 05/06 The Cocktail Corner v6 (The Pretty Little Corners Collection, 4:5) + its 1000x1500 Pinterest pin v6, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-cocktail-corner", "title": "The Cocktail Corner",
+                        "feed": "/ready/the-cocktail-corner-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-cocktail-corner-caption.txt"),
+                        "postedKey": "fph-posted-the-cocktail-corner", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-cocktail-corner", "The Cocktail Corner"))
+
+    # Gina approved 04/06 The Minibar v4 (The Five-Star Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "the-minibar", "title": "The Minibar",
+                        "feed": "/ready/the-minibar-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-minibar-caption.txt"),
+                        "postedKey": "fph-posted-the-minibar", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-minibar", "The Minibar"))
+
+    # Gina approved 06/06 Turndown Service v5 (The Five-Star Collection, 4:5) + its 1000x1500 Pinterest pin v5, Dec 26, 2026.
+    unscheduled.append({"n": None, "slug": "turndown-service", "title": "Turndown Service",
+                        "feed": "/ready/turndown-service-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "turndown-service-caption.txt"),
+                        "postedKey": "fph-posted-turndown-service", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("turndown-service", "Turndown Service"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -640,10 +680,10 @@ def main() -> int:
         "simply-solid", "between-the-lines", "spot-on", "shape-of-things",
         # The Five Senses Collection: 02/05, 03/05, 04/05, 05/05
         "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
-        # The Pretty Little Corners Collection: 01/06, 02/06, 06/06
-        "the-coffee-corner", "the-vanity-corner", "the-bedside-corner",
-        # The Five-Star Collection: 02/06, 03/06, 05/06
-        "the-lobby", "the-spa", "the-dressing-room",
+        # The Pretty Little Corners Collection: 01/06 -> 06/06
+        "the-coffee-corner", "the-vanity-corner", "the-reading-corner", "the-entryway-corner", "the-cocktail-corner", "the-bedside-corner",
+        # The Five-Star Collection: 02/06 -> 06/06
+        "the-lobby", "the-spa", "the-minibar", "the-dressing-room", "turndown-service",
         "the-warm-color-edit",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}

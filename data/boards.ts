@@ -2,6 +2,221 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
   {
+    "slug": "the-reading-corner",
+    "title": "The Reading Corner",
+    "image": "/boards/the-reading-corner.png",
+    "items": [
+      {
+        "name": "Velvet Reading Chair",
+        "url": "https://www.amazon.com/dp/B0B41XTVYL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Arched Floor Lamp",
+        "url": "https://www.amazon.com/dp/B0FBRPJ4B9?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Walnut Side Table",
+        "url": "https://www.amazon.com/dp/B073JBN3WX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Plaid Throw",
+        "url": "https://www.amazon.com/dp/B0CK9QDWNZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Book Basket",
+        "url": "https://www.amazon.com/dp/B0CQKF99H2?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kindle Paperwhite",
+        "url": "https://www.amazon.com/dp/B0CTMS2G6S?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Kindle Case",
+        "url": "https://www.amazon.com/dp/B0GQZP8GDK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Reading Light",
+        "url": "https://www.amazon.com/dp/B08LDHRD8S?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Tea Mug",
+        "url": "https://www.amazon.com/dp/B0CMQS8434?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-entryway-corner",
+    "title": "The Entryway Corner",
+    "image": "/boards/the-entryway-corner.png",
+    "items": [
+      {
+        "name": "Fluted Console Table",
+        "url": "https://www.amazon.com/dp/B0H8C5TDMT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Beaded Wall Mirror",
+        "url": "https://www.amazon.com/dp/B09B8V43Y4?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ceramic Table Lamp",
+        "url": "https://www.amazon.com/dp/B0DSGHBRGX?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Travertine Catchall",
+        "url": "https://www.amazon.com/dp/B0GF29BNBD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Charcoal Ceramic Vase",
+        "url": "https://www.amazon.com/dp/B0H7426HLY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Faux Olive Branches",
+        "url": "https://www.amazon.com/dp/B0BG7P3TQT?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Coffee Table Books",
+        "url": "https://www.amazon.com/dp/B0GKXZZ8VJ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Woven Storage Basket",
+        "url": "https://www.amazon.com/dp/B0GT8RFJDL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Vintage Runner Rug",
+        "url": "https://www.amazon.com/dp/B0HKGG8ZTP?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-cocktail-corner",
+    "title": "The Cocktail Corner",
+    "image": "/boards/the-cocktail-corner.png",
+    "items": [
+      {
+        "name": "Brass Bar Cart",
+        "url": "https://www.amazon.com/dp/B07YZTW7T6?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Ribbed Goblets",
+        "url": "https://www.amazon.com/dp/B0BXLQ9J6R?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Tortoise Glasses",
+        "url": "https://www.amazon.com/dp/B0FKL958DN?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Tray",
+        "url": "https://www.amazon.com/dp/B0FL7MPKVY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bar Tool Set",
+        "url": "https://www.amazon.com/dp/B0GB6C9GLZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pedestal Ice Bucket",
+        "url": "https://www.amazon.com/dp/B0CHQB6WJL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Cocktail Napkins",
+        "url": "https://www.amazon.com/dp/B0CFJXJGBP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Martini Wall Art",
+        "url": "https://www.amazon.com/dp/B0GT2V5G2G?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Burgundy Mini Lamp",
+        "url": "https://www.amazon.com/dp/B0HJWJ8XRQ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "the-minibar",
+    "title": "The Minibar",
+    "image": "/boards/the-minibar.png",
+    "items": [
+      {
+        "name": "Espresso Machine",
+        "url": "https://www.amazon.com/dp/B01MFC73AZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silver Ice Bucket",
+        "url": "https://www.amazon.com/dp/B00009XQBL?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Marble Tray",
+        "url": "https://www.amazon.com/dp/B0DS1PBBMK?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Smoked Glasses",
+        "url": "https://www.amazon.com/dp/B0HHN4BZDM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Bottle Opener",
+        "url": "https://www.amazon.com/dp/B00TQ0Z7X0?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Dark Chocolates",
+        "url": "https://www.amazon.com/dp/B08MN45KKZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Snack Jars",
+        "url": "https://www.amazon.com/dp/B0FCYZP77Q?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Espresso Cup Set",
+        "url": "https://www.amazon.com/dp/B0HQ5NLXDD?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Beverage Fridge",
+        "url": "https://www.amazon.com/dp/B0HMCHGNHQ?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
+    "slug": "turndown-service",
+    "title": "Turndown Service",
+    "image": "/boards/turndown-service.png",
+    "items": [
+      {
+        "name": "Navy Satin Pajamas",
+        "url": "https://www.amazon.com/dp/B0CZ42FBPM?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silk Pillowcase",
+        "url": "https://www.amazon.com/dp/B0C6G5KZ93?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Navy Sleep Mask",
+        "url": "https://www.amazon.com/dp/B0788MD5W3?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Glass Carafe",
+        "url": "https://www.amazon.com/dp/B08Z2V5WSZ?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pillow Mist",
+        "url": "https://www.amazon.com/dp/B0855CRYXP?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silver Bedside Clock",
+        "url": "https://www.amazon.com/dp/B01FIL2OT0?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Quilted Slippers",
+        "url": "https://www.amazon.com/dp/B0H7HY8NXG?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Pillow Chocolates",
+        "url": "https://www.amazon.com/dp/B002OKY0BY?tag=feelingpret0e-20"
+      },
+      {
+        "name": "Silver Tray",
+        "url": "https://www.amazon.com/dp/B001FYY8XU?tag=feelingpret0e-20"
+      }
+    ]
+  },
+  {
     "slug": "the-lobby",
     "title": "The Lobby",
     "image": "/boards/the-lobby.png",

@@ -31,6 +31,16 @@ const OVERRIDES:Record<string,Category[]>={
  "the-vanity-corner":["Bedroom & Bath"],
  // Five-Star Collection: The Lobby is a hotel-lobby entryway board ("Make an Entrance"); "hotel" in Hotel Scent Diffuser would otherwise file it under Bedroom & Bath.
  "the-lobby":["Entryway & Styling"],
+ // Pretty Little Corners: The Reading Corner is a reading-nook board; "chair" would otherwise file it under Entryway & Styling, and "throw"/"mug"/"basket" would add Bedroom & Bath, Kitchen or Gifts & Seasonal.
+ "the-reading-corner":["Living Room"],
+ // Pretty Little Corners: The Entryway Corner is an entryway board; keep it in Entryway & Styling only.
+ "the-entryway-corner":["Entryway & Styling"],
+ // Pretty Little Corners: The Cocktail Corner is a home-bar board; keep it in Hosting & Tablescapes only.
+ "the-cocktail-corner":["Hosting & Tablescapes"],
+ // Five-Star Collection: The Minibar is a hotel minibar board; "tray" would otherwise file it under Entryway & Styling.
+ "the-minibar":["Hosting & Tablescapes"],
+ // Five-Star Collection: Turndown Service is a bedtime board; keep it in Bedroom & Bath only ("tray" would otherwise add Entryway & Styling).
+ "turndown-service":["Bedroom & Bath"],
  // Five-Star Collection: The Dressing Room is a vanity/getting-ready board; "mirror" and "tray" would otherwise file it under Entryway & Styling.
  "the-dressing-room":["Bedroom & Bath"],
  // Five Senses boards: The Art of Touch is a cozy texture board (chair, throw, pillows, ottoman); "chair" and "pillow" would otherwise add Entryway & Styling.
