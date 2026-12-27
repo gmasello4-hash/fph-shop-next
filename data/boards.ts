@@ -2,6 +2,178 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "espresso-martini",
+  "title": "Espresso Martini",
+  "image": "/boards/espresso-martini.png",
+  "items": [
+   {
+    "name": "Smoked Brown Martini Glasses — Amber coupe glasses, hand-blown brown martini glasses, set of 6",
+    "url": "https://www.amazon.com/dp/B0DRCKPDG3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Chocolate Striped Ottoman — HomePop 19 in square ottoman, brown stripe",
+    "url": "https://www.amazon.com/dp/B0HQ933FTG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Brown Marble Tray — Dark brown marble decorative tray, 12 x 8 in",
+    "url": "https://www.amazon.com/dp/B0CPTW249T?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique Gold Cocktail Shaker Set — Highball & Chaser 6-piece mixology bartender kit, antique gold",
+    "url": "https://www.amazon.com/dp/B0BRDBZRYV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Cream And Brown Checkered Throw — Checkered fleece throw blanket, brown and white, 50 x 60 in",
+    "url": "https://www.amazon.com/dp/B0HBQ6MJV6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Espresso Martini Framed Art — Vintage gold framed martini bar wall art, dark espresso martini and chess painting",
+    "url": "https://www.amazon.com/dp/B0GHNMDJ4F?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Espresso Vanilla Candle — Espresso Obsesso scented soy candle, espresso, caramel and vanilla, 9 oz",
+    "url": "https://www.amazon.com/dp/B0FK8BTF3W?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Chocolate Brown Satin Camisole — Women's silk satin V-neck camisole, chocolate brown",
+    "url": "https://www.amazon.com/dp/B0DPPN7QLS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Cream Faux Fur Shoulder Bag — Fluffy faux fur shoulder bag, cream",
+    "url": "https://www.amazon.com/dp/B0DN6NM4DM?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "coastal-after-dark",
+  "title": "Coastal After Dark",
+  "image": "/boards/coastal-after-dark.png",
+  "items": [
+   {
+    "name": "Striped Chair — HULALA HOME farmhouse accent chair, wide stripe, Navy",
+    "url": "https://www.amazon.com/dp/B0B2NN7CNN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Storm Ocean Art — Stormy navy ocean canvas wall art, framed, 24x48 in",
+    "url": "https://www.amazon.com/dp/B0FL1RG7CN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Navy Ceramic Lamp — JUNNAI 24.5 in navy blue textured ceramic table lamp, 3-way dimmable",
+    "url": "https://www.amazon.com/dp/B0CL4W31VC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Sea-glass Vase — Torre & Tagus Marina mouth-blown blue-teal glass vase with gold flecks, 10 in",
+    "url": "https://www.amazon.com/dp/B0D8CC5FJN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Throw — DII braided stripe cotton throw blanket with fringe, 50x60 in, Navy",
+    "url": "https://www.amazon.com/dp/B075F9HK75?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Walnut Pedestal Bowl — EDHAS hand-carved mango wood decorative pedestal bowl",
+    "url": "https://www.amazon.com/dp/B0BSXJQS9H?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Sweater — Women's oversized striped knit sweater, navy and ivory",
+    "url": "https://www.amazon.com/dp/B0FDKWQ4QZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Navy Shoulder Bag — HOXIS soft vegan leather hobo shoulder bag, Navy",
+    "url": "https://www.amazon.com/dp/B0D99P25QH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Cream + Navy Sneakers — Gola women's Badminton sneakers, Off White/Navy",
+    "url": "https://www.amazon.com/dp/B0CGVKXLYM?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "smells-like-money",
+  "title": "Smells Like Money",
+  "image": "/boards/smells-like-money.png",
+  "items": [
+   {
+    "name": "Amber glass candle warmer lamp with timer, brass-tone arm and wood base",
+    "url": "https://www.amazon.com/dp/B0FKMSRX2S?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NEST New York Scented 3-Wick Candle, Moroccan Amber",
+    "url": "https://www.amazon.com/dp/B0050FUZLO?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Hotel Collection My Way Fragrance Oil, 120 mL",
+    "url": "https://www.amazon.com/dp/B08SW4HFV8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Airscent black waterless cold-air scent diffuser",
+    "url": "https://www.amazon.com/dp/B0DXHGTMQL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "P.F. Candle Co. Teakwood & Tobacco reed diffuser, 3.5 oz",
+    "url": "https://www.amazon.com/dp/B071WQSLYH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "By Velcheva Santal Room Fragrance Spray, 50 mL amber glass",
+    "url": "https://www.amazon.com/dp/B0GLF3MN35?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Ornate Brass Incense Burner with Pierced Butterfly and Floral Lid",
+    "url": "https://www.amazon.com/dp/B0HQ7GF6TZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Aesop Resurrection & Reverence Hand Wash Duo",
+    "url": "https://www.amazon.com/dp/B0DPGKNLRH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Maison Margiela Replica By The Fireplace Eau de Toilette, 1 oz",
+    "url": "https://www.amazon.com/dp/B08NZ4KR9T?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-collected-living-room",
+  "title": "The Collected Living Room",
+  "image": "/boards/the-collected-living-room.png",
+  "items": [
+   {
+    "name": "Cream Linen Sofa — Oversized 85 in deep seat 3-seater natural linen sofa, Oatmeal",
+    "url": "https://www.amazon.com/dp/B0DH2PFGLN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Walnut Coffee Table — Henn&Hart 36 in Scandinavian fluted coffee table, Rich Brown",
+    "url": "https://www.amazon.com/dp/B0DQRFDTFG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Cognac Leather Accent Chair — Yaheetech Mid Century accent chair, retro brown, button tufted",
+    "url": "https://www.amazon.com/dp/B0C693K8QL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Olive Velvet Pillow Covers — JUSPURBET 22x22 velvet throw pillow covers, olive green, set of 2",
+    "url": "https://www.amazon.com/dp/B08BKLMZB6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage Framed Landscape Art — Extra large framed vintage landscape wall art, 60x30 in, gold frame",
+    "url": "https://www.amazon.com/dp/B0FRFPS18D?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Brass Ceramic Table Lamp — PoKat 23 in brass gold ceramic table lamp with linen drum shade",
+    "url": "https://www.amazon.com/dp/B0HF31Y649?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Neutral Woven Area Rug — Scalloped natural jute area rug, natural base with off-white trim, 8x10 ft",
+    "url": "https://www.amazon.com/dp/B09HSDBK5B?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Travertine Decorative Bowl — Beige travertine decorative bowl, 7.8 in, organic modern",
+    "url": "https://www.amazon.com/dp/B0D3TG15CY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Wood Candle Holders — Farmhouse wooden pillar candle holders, set of 3, rustic dark wood",
+    "url": "https://www.amazon.com/dp/B0CY531YP9?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "rich-aunt-aesthetic",
   "title": "Rich Aunt Aesthetic",
   "image": "/boards/rich-aunt-aesthetic.png",

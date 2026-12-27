@@ -23,6 +23,12 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Espresso Martini v2 (Moody Lifestyle Edit II, 04/06): a chocolate-brown decor and style board (glasses, ottoman, tray, art, candle); "martini" in the title would otherwise file it under Hosting & Tablescapes.
+ "espresso-martini":["Living Room","Entryway & Styling"],
+ // Coastal After Dark v2 (Home Meets Style, Collection III): a moody navy coastal decor and style board (striped chair, ocean art, lamp, sea-glass vase); "throw" in Striped Throw would otherwise add Bedroom & Bath.
+ "coastal-after-dark":["Living Room","Entryway & Styling"],
+ // Smells Like Money v2: a home fragrance board (candle warmer, candle, diffuser, incense burner); "hotel" in Hotel Collection Fragrance Oil would otherwise add Bedroom & Bath.
+ "smells-like-money":["Living Room","Entryway & Styling"],
  // Rich Aunt Aesthetic (batch 243, Home Meets Style Collection II): a decor and accessories board (lamp, coffee table book, sculpture, bowl, diffuser); "throw" in Striped throw would otherwise add Bedroom & Bath, and "bowl" files it under Entryway & Styling.
  "rich-aunt-aesthetic":["Living Room","Entryway & Styling"],
  // House of Stripes (The Moody Lifestyle Edit, Collection II, 05/06): a striped decor and style board (pouf, vase, lampshade, storage box, coasters); "pillow" in Olive Velvet Pillow would otherwise be the only room signal.

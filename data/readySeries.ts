@@ -13,6 +13,7 @@ export const READY_SERIES:ReadySeries[]=[
  {id:"expensive-details",label:"The Expensive Details",short:"The Expensive Details",aliases:"expensive details series"},
  {id:"pretty-passport",label:"The Pretty Passport",short:"The Pretty Passport",aliases:"pretty passport travel"},
  {id:"moody-lifestyle",label:"The Moody Lifestyle Edit",short:"The Moody Lifestyle Edit",aliases:"moody lifestyle collection v"},
+ {id:"moody-home",label:"The Moody Home Collection",short:"The Moody Home Collection",aliases:"moody home collection"},
  {id:"leopard-diaries",label:"The Leopard Diaries",short:"The Leopard Diaries",aliases:"leopard diaries leopard"},
  {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
 ];
@@ -37,7 +38,9 @@ const SLUG_SERIES:Record<string,string>={
  // The Pretty Passport (01/03-03/03)
  "first-class-energy":"pretty-passport","boarding-pretty":"pretty-passport","little-jetsetters":"pretty-passport",
  // The Moody Lifestyle Edit
- "rich-aunt-aesthetic":"moody-lifestyle","house-of-stripes":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
+ "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","smells-like-money":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
+ // The Moody Home Collection (01/06-06/06)
+ "the-collected-living-room":"moody-home",
  // The Leopard Diaries (01/04-04/04)
  "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
 };

@@ -657,6 +657,38 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("house-of-stripes", "House of Stripes"))
 
+    # Gina approved Espresso Martini v2 (Moody Lifestyle Edit II, 04/06) + its 1000x1500 Pinterest pin, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "espresso-martini", "title": "Espresso Martini",
+                        "feed": "/ready/espresso-martini-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "espresso-martini-caption.txt"),
+                        "postedKey": "fph-posted-espresso-martini", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("espresso-martini", "Espresso Martini"))
+
+    # Gina approved Coastal After Dark v2 (Home Meets Style, Collection III; grouped with The Moody Lifestyle Edit) + its 1000x1500 Pinterest pin, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "coastal-after-dark", "title": "Coastal After Dark",
+                        "feed": "/ready/coastal-after-dark-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "coastal-after-dark-caption.txt"),
+                        "postedKey": "fph-posted-coastal-after-dark", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("coastal-after-dark", "Coastal After Dark"))
+
+    # Gina approved Smells Like Money v2 (grouped with The Moody Lifestyle Edit) + its 1000x1500 Pinterest pin, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "smells-like-money", "title": "Smells Like Money",
+                        "feed": "/ready/smells-like-money-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "smells-like-money-caption.txt"),
+                        "postedKey": "fph-posted-smells-like-money", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("smells-like-money", "Smells Like Money"))
+
+    # Gina approved The Collected Living Room v1 (The Moody Home Collection 01/06) + its 1000x1500 Pinterest pin, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-collected-living-room", "title": "The Collected Living Room",
+                        "feed": "/ready/the-collected-living-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-collected-living-room-caption.txt"),
+                        "postedKey": "fph-posted-the-collected-living-room", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-collected-living-room", "The Collected Living Room"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -703,9 +735,13 @@ def main() -> int:
         "the-arhaus-edit", "the-rh-edit", "the-cb2-edit", "the-anthropologie-edit", "the-soho-home-edit", "the-ralph-lauren-edit",
         # The Little Upgrades Edit: 01/04 -> 04/04
         "pretty-little-vanity-upgrades", "the-car-essentials-edit", "the-little-goodnight-things", "the-just-in-case-bag",
-        # The Moody Lifestyle Edit: Rich Aunt Aesthetic (batch 243) and House of Stripes (Collection II, 05/06), then Glossed Over (Collection V) Pinterest pin
-        "rich-aunt-aesthetic", "house-of-stripes",
+        # The Moody Lifestyle Edit: Rich Aunt Aesthetic (batch 243), Espresso Martini (Collection II, 04/06) and House of Stripes (Collection II, 05/06),
+        # then Coastal After Dark (Home Meets Style, Collection III) and Smells Like Money, then Glossed Over (Collection V) Pinterest pin
+        "rich-aunt-aesthetic", "espresso-martini", "house-of-stripes",
+        "coastal-after-dark", "smells-like-money",
         "glossed-over",
+        # The Moody Home Collection: 01/06
+        "the-collected-living-room",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04
