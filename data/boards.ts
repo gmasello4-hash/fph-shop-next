@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-jewel-box-powder-room",
+  "title": "The Jewel-Box Powder Room",
+  "image": "/boards/the-jewel-box-powder-room.png",
+  "items": [
+   {
+    "name": "Antique Gold Arched Mirror — Vintage gold arched antique baroque mirror, 30x19 in",
+    "url": "https://www.amazon.com/dp/B0DM94W4TY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique Brass Wall Sconces — Pathson set of 2 vintage wall sconces, linen fabric shades, antique brass",
+    "url": "https://www.amazon.com/dp/B07QRSJBMJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Walnut Bathroom Vanity — OVE Decors Indy 24 in freestanding bathroom vanity, dark walnut, brushed gold pulls, white quartz-look top",
+    "url": "https://www.amazon.com/dp/B0DP7VWP6R?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black Marble Soap Dispenser — Black marble soap dispenser",
+    "url": "https://www.amazon.com/dp/B09XLRW55B?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black Marble Vanity Tray — Marble bathroom vanity tray, black, 12x5x1.2 in",
+    "url": "https://www.amazon.com/dp/B0CDC6ZSNR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Burgundy Faux Stems — Auihiay 14 pcs burgundy artificial roses",
+    "url": "https://www.amazon.com/dp/B0G2BJQLBD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Stoneware Vase — Large ceramic flower vase, 11 in, dark brown rustic",
+    "url": "https://www.amazon.com/dp/B0H1LGFL69?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Ivory Scalloped Embroidered Hand Towels — Gem Turkish cotton scallop hand towel, beige/ivory with gold embroidered trim, 2 pcs",
+    "url": "https://www.amazon.com/dp/B0GT27BB2S?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Framed Black-and-White Photography — Old Paris cafe street framed print, black and white vintage photography, 14x11 in, black frame",
+    "url": "https://www.amazon.com/dp/B0H2QKNNFY?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-sunday-reading-room",
+  "title": "The Sunday Reading Room",
+  "image": "/boards/the-sunday-reading-room.png",
+  "items": [
+   {
+    "name": "Cognac Leather Club Chair — Lucine traditional Chesterfield club chair, cognac brown",
+    "url": "https://www.amazon.com/dp/B08C7M7MQJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark Walnut Bookcase — TVU 6 tier wooden bookshelf, 77.2 in tall farmhouse style open bookcase, walnut brown",
+    "url": "https://www.amazon.com/dp/B0GZMBVWKH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique Brass Floor Lamp — Spenser 58 in tall brushed antique brass traditional floor lamp",
+    "url": "https://www.amazon.com/dp/B079536BVF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Muted Heritage Tartan Throw — Moon Wool plaid throw blanket, pure new wool, tartan Antique Dress Stewart, made in UK",
+    "url": "https://www.amazon.com/dp/B07JX732PD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage Oriental Area Rug — SAFAVIEH Vintage Overdye Area Rug 5x8, Persian Allover Brown VOD804T",
+    "url": "https://www.amazon.com/dp/B0FJPPRGQK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Hardcover Coffee Table Book Stack — Decorative coffee table books, set of 3, real pages, natural linen covers",
+    "url": "https://www.amazon.com/dp/B0D9Y3VMY8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black-and-White Countryside Photography — Monem Art rural road black and white photography print, 8x10 black framed",
+    "url": "https://www.amazon.com/dp/B0GZHV4V6X?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique Brass Bookends — Tree of Life bookends, antique brass, cast iron, set of 2",
+    "url": "https://www.amazon.com/dp/B0BXJCYZZR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Deep Olive Velvet Pillow — MIULEE olive green velvet throw pillow covers, 22x22 in",
+    "url": "https://www.amazon.com/dp/B0CVVM7VZL?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "not-your-mothers-floral",
   "title": "Not Your Mother's Floral",
   "image": "/boards/not-your-mothers-floral.png",

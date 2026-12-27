@@ -697,6 +697,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-collected-living-room", "The Collected Living Room"))
 
+    # Gina approved The Jewel-Box Powder Room v2 (The Moody Home Collection 05/06, borderless) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-jewel-box-powder-room", "title": "The Jewel-Box Powder Room",
+                        "feed": "/ready/the-jewel-box-powder-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-jewel-box-powder-room-caption.txt"),
+                        "postedKey": "fph-posted-the-jewel-box-powder-room", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-jewel-box-powder-room", "The Jewel-Box Powder Room"))
+
+    # Gina approved The Sunday Reading Room v2 (The Moody Home Collection 06/06, borderless) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-sunday-reading-room", "title": "The Sunday Reading Room",
+                        "feed": "/ready/the-sunday-reading-room-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-sunday-reading-room-caption.txt"),
+                        "postedKey": "fph-posted-the-sunday-reading-room", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-sunday-reading-room", "The Sunday Reading Room"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -714,6 +730,7 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Reel #2 v2 — The Everyday Tray (Matte Black vase), Dec 27, 2026.
+    # Dec 27, 2026: Reel #2 video swapped to the approved v3 reel.mp4 (16.9s). Cover, caption, links and shop page unchanged.
     unscheduled.append({"n": None, "slug": "the-everyday-tray", "title": "The Everyday Tray Reel",
                         "feed": "/ready/the-everyday-tray-cover.png", "story": None,
                         "reel": "/ready/the-everyday-tray-reel.mp4", "poster": "/ready/the-everyday-tray-cover.png", "kind": "reel",
@@ -756,8 +773,10 @@ def main() -> int:
         "rich-aunt-aesthetic", "espresso-martini", "house-of-stripes",
         "coastal-after-dark", "smells-like-money",
         "glossed-over", "not-your-mothers-floral",
-        # The Moody Home Collection: 01/06
+        # The Moody Home Collection: 01/06, 05/06, 06/06
         "the-collected-living-room",
+        "the-jewel-box-powder-room",
+        "the-sunday-reading-room",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04

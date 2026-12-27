@@ -25,6 +25,8 @@ const ROOM:Record<Room,RegExp>={
 const OVERRIDES:Record<string,Category[]>={
  // Not Your Mother's Floral v2 (The Moody Lifestyle Edit, Collection III, 09/09): a dark floral decor and style board (ottoman, wallpaper, art, pillow, jewelry box, candle); kept with the other Moody Lifestyle Edit boards under Living Room and Entryway & Styling.
  "not-your-mothers-floral":["Living Room","Entryway & Styling"],
+ // The Sunday Reading Room v2 (The Moody Home Collection 06/06): a reading-room board (club chair, bookcase, floor lamp, tartan throw, rug, books, art, bookends, pillow); "throw" would otherwise file it under Bedroom & Bath and "chair"/"bookends"/"pillow" under Entryway & Styling. Kept with The Collected Living Room under Living Room, like The Reading Corner.
+ "the-sunday-reading-room":["Living Room"],
  // Reel #2: The Everyday Tray is a coffee table styling reel (walnut tray, vase, olive branches, books, candle, brass bird); "tray" in the title would otherwise file it under Entryway & Styling only.
  "the-everyday-tray":["Living Room","Entryway & Styling"],
  // Espresso Martini v2 (Moody Lifestyle Edit II, 04/06): a chocolate-brown decor and style board (glasses, ottoman, tray, art, candle); "martini" in the title would otherwise file it under Hosting & Tablescapes.
