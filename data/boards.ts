@@ -1,6 +1,92 @@
 export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];retailer?:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
+ {
+  "slug": "rich-aunt-aesthetic",
+  "title": "Rich Aunt Aesthetic",
+  "image": "/boards/rich-aunt-aesthetic.png",
+  "items": [
+   {
+    "name": "Sculptural table lamp — Henn&Hart 26-inch modern table lamp, Flat Black with brass base and white drum shade",
+    "url": "https://www.amazon.com/dp/B0CMRMMTM6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Tom Ford 002 — Rizzoli hardcover coffee table book",
+    "url": "https://www.amazon.com/dp/0847864375?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Marble chain sculpture — black and white, five links, 12 inches",
+    "url": "https://www.amazon.com/dp/B0HP1JLV4M?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Chrome pedestal decorative bowl with brass band",
+    "url": "https://www.amazon.com/dp/B0HFQ32HM5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped throw — Horaldaily braided striped throw, black and ivory with tassels",
+    "url": "https://www.amazon.com/dp/B0H1G9WMRZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black reed diffuser — Aroma Loft, gold cap, black reeds, Cashmere Vanilla",
+    "url": "https://www.amazon.com/dp/B0D77SPYPC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black oversized square sunglasses — GQUEEN",
+    "url": "https://www.amazon.com/dp/B07C3PCPCR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black woven tote handbag with matching pouch",
+    "url": "https://www.amazon.com/dp/B0CR6CC34M?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Wide brushed gold cuff bracelet",
+    "url": "https://www.amazon.com/dp/B0CF8HVCX1?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "house-of-stripes",
+  "title": "House of Stripes",
+  "image": "/boards/house-of-stripes.png",
+  "items": [
+   {
+    "name": "Striped Pouf Ottoman — MHG black and white wide-striped square pouf ottoman, 17 in",
+    "url": "https://www.amazon.com/dp/B0FBWYFDCH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Ceramic Vase — Torre & Tagus abstract glossy black and white striped ceramic vase",
+    "url": "https://www.amazon.com/dp/B07JKS1TGQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Lampshade — Modern black and warm tan striped drum lampshade, 11.8 x 9 in",
+    "url": "https://www.amazon.com/dp/B0FGW2X64G?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Storage Box — Bloomingville black and white striped storage box with gold knob",
+    "url": "https://www.amazon.com/dp/B0BV46MQ45?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Marble Coasters — Black and white striped round marble coasters, set of 4 with holder",
+    "url": "https://www.amazon.com/dp/B0GYNJM15N?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Olive Velvet Pillow — Olive pleated velvet round throw pillow",
+    "url": "https://www.amazon.com/dp/B0FS7CZVLZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Cardigan — ANRABESS black and cream striped button-down cropped knit cardigan with gold buttons",
+    "url": "https://www.amazon.com/dp/B0CJRRXW91?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Striped Canvas Tote — Black and ivory striped canvas tote bag",
+    "url": "https://www.amazon.com/dp/B0HPJS3817?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black and Gold Earrings — Black dangle statement earrings with gold trim",
+    "url": "https://www.amazon.com/dp/B0HNN92QDJ?tag=feelingpret0e-20"
+   }
+  ]
+ },
 {
   "slug": "5pm-lighting-rule",
   "title": "The 5 PM Lighting Rule",

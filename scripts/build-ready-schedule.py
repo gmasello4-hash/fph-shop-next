@@ -641,6 +641,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("into-the-woods", "Into the Woods"))
 
+    # Gina approved Rich Aunt Aesthetic v1 (batch 243, Home Meets Style Collection II; grouped with The Moody Lifestyle Edit) + its 1000x1500 Pinterest pin v1, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "rich-aunt-aesthetic", "title": "Rich Aunt Aesthetic",
+                        "feed": "/ready/rich-aunt-aesthetic-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "rich-aunt-aesthetic-caption.txt"),
+                        "postedKey": "fph-posted-rich-aunt-aesthetic", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("rich-aunt-aesthetic", "Rich Aunt Aesthetic"))
+
+    # Gina approved House of Stripes v1 (The Moody Lifestyle Edit, Collection II, 05/06) + its 1000x1500 Pinterest pin v1, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "house-of-stripes", "title": "House of Stripes",
+                        "feed": "/ready/house-of-stripes-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "house-of-stripes-caption.txt"),
+                        "postedKey": "fph-posted-house-of-stripes", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("house-of-stripes", "House of Stripes"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -687,6 +703,8 @@ def main() -> int:
         "the-arhaus-edit", "the-rh-edit", "the-cb2-edit", "the-anthropologie-edit", "the-soho-home-edit", "the-ralph-lauren-edit",
         # The Little Upgrades Edit: 01/04 -> 04/04
         "pretty-little-vanity-upgrades", "the-car-essentials-edit", "the-little-goodnight-things", "the-just-in-case-bag",
+        # The Moody Lifestyle Edit: Rich Aunt Aesthetic (batch 243) and House of Stripes (Collection II, 05/06), then Glossed Over (Collection V) Pinterest pin
+        "rich-aunt-aesthetic", "house-of-stripes",
         "glossed-over",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",

@@ -23,6 +23,10 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Rich Aunt Aesthetic (batch 243, Home Meets Style Collection II): a decor and accessories board (lamp, coffee table book, sculpture, bowl, diffuser); "throw" in Striped throw would otherwise add Bedroom & Bath, and "bowl" files it under Entryway & Styling.
+ "rich-aunt-aesthetic":["Living Room","Entryway & Styling"],
+ // House of Stripes (The Moody Lifestyle Edit, Collection II, 05/06): a striped decor and style board (pouf, vase, lampshade, storage box, coasters); "pillow" in Olive Velvet Pillow would otherwise be the only room signal.
+ "house-of-stripes":["Living Room","Entryway & Styling"],
  // Pilot Reel #1: The 5 PM Lighting Rule is an evening lighting board (table lamps, candle warmer, picture light, sconce); item names give no room signal, so file it with the other lighting boards.
  "5pm-lighting-rule":["Living Room","Entryway & Styling"],
  // Pretty Little Corners: The Coffee Corner is a coffee-station board; keep it in Kitchen only.
