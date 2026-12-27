@@ -469,6 +469,14 @@ def main() -> int:
     # Dec 27, 2026: Glossed Over Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("glossed-over", "Glossed Over"))
 
+    # Gina approved Not Your Mother's Floral v2 (The Moody Lifestyle Edit, Collection III, 09/09) + its 1000x1500 Pinterest pin, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "not-your-mothers-floral", "title": "Not Your Mother's Floral",
+                        "feed": "/ready/not-your-mothers-floral-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "not-your-mothers-floral-caption.txt"),
+                        "postedKey": "fph-posted-not-your-mothers-floral", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("not-your-mothers-floral", "Not Your Mother's Floral"))
+
     # Gina approved 01/03 First Class Energy v2 (The Pretty Passport Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
     # Dec 27, 2026: First Class Energy Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("first-class-energy", "First Class Energy"))
@@ -747,7 +755,7 @@ def main() -> int:
         # then Coastal After Dark (Home Meets Style, Collection III) and Smells Like Money, then Glossed Over (Collection V) Pinterest pin
         "rich-aunt-aesthetic", "espresso-martini", "house-of-stripes",
         "coastal-after-dark", "smells-like-money",
-        "glossed-over",
+        "glossed-over", "not-your-mothers-floral",
         # The Moody Home Collection: 01/06
         "the-collected-living-room",
         # The Pretty Passport Collection: 01/03

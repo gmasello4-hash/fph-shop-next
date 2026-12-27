@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "not-your-mothers-floral",
+  "title": "Not Your Mother's Floral",
+  "image": "/boards/not-your-mothers-floral.png",
+  "items": [
+   {
+    "name": "Tov Furniture Opal floral velvet ottoman with gold base",
+    "url": "https://www.amazon.com/dp/B082N48L5B?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dark burgundy peony floral peel and stick wallpaper, 17.5 x 118 in",
+    "url": "https://www.amazon.com/dp/B0H2CKVKN4?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage still life gold framed moody floral wall art, 16x24 in",
+    "url": "https://www.amazon.com/dp/B0GTTNZYXK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "KULEDM 10 in black ceramic scalloped ruffle bowl",
+    "url": "https://www.amazon.com/dp/B0F2921CXJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Burgundy velvet botanical throw pillow cover, 18x18 in",
+    "url": "https://www.amazon.com/dp/B0H72LZ2BT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Korean mother-of-pearl red floral peony jewelry box with butterfly clasp",
+    "url": "https://www.amazon.com/dp/B08PZD7M21?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Michel Design Works Midnight Rose floral candle jar with lid",
+    "url": "https://www.amazon.com/dp/B0FQYG8MDV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black velvet floral embroidered jacket with striped lining",
+    "url": "https://www.amazon.com/dp/B0GCX4G7KW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Gold and silver filigree floral dangle earrings",
+    "url": "https://www.amazon.com/dp/B0FLXM3X4L?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "the-everyday-tray",
   "title": "The Everyday Tray",
   "image": "/boards/the-everyday-tray.png",

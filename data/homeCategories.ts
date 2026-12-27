@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Not Your Mother's Floral v2 (The Moody Lifestyle Edit, Collection III, 09/09): a dark floral decor and style board (ottoman, wallpaper, art, pillow, jewelry box, candle); kept with the other Moody Lifestyle Edit boards under Living Room and Entryway & Styling.
+ "not-your-mothers-floral":["Living Room","Entryway & Styling"],
  // Reel #2: The Everyday Tray is a coffee table styling reel (walnut tray, vase, olive branches, books, candle, brass bird); "tray" in the title would otherwise file it under Entryway & Styling only.
  "the-everyday-tray":["Living Room","Entryway & Styling"],
  // Espresso Martini v2 (Moody Lifestyle Edit II, 04/06): a chocolate-brown decor and style board (glasses, ottoman, tray, art, candle); "martini" in the title would otherwise file it under Hosting & Tablescapes.
