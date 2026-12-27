@@ -60,7 +60,7 @@ export default function ReadyPosts({sections,unscheduled,posted}:{sections:Filte
   },[sections,unscheduled]);
 
   const platformCount=(p:Platform)=>every.filter(m=>base(m)&&(p==="all"||m.platform===p)&&(series==="all"||m.series===series)).length;
-  const seriesCount=(id:string)=>every.filter(m=>base(m)&&plat(m)&&(id==="all"||m.series===id)).length+posted.filter(p=>base(p.meta)&&plat(p.meta)&&(id==="all"||p.meta.series===id)).length;
+  const seriesCount=(id:string)=>every.filter(m=>base(m)&&plat(m)&&(id==="all"||m.series===id)).length;
   const chips=READY_SERIES.filter(s=>seriesCount(s.id)>0||((series===s.id)&&(every.some(m=>m.series===s.id)||posted.some(p=>p.meta.series===s.id))));
 
   const shownCount=every.filter(show).length;
@@ -89,27 +89,27 @@ export default function ReadyPosts({sections,unscheduled,posted}:{sections:Filte
 
   return(<>
     <div className="rd-tools" role="search" aria-label="Find boards and pins">
-      <div className="rd-search">
-        <svg className="rd-search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M16.5 16.5 21 21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
-        <input type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search boards, series, pins…" aria-label="Search boards, series and pins" autoComplete="off" enterKeyHint="search"/>
-        {q&&<button type="button" className="rd-search-clear" onClick={()=>setQ("")} aria-label="Clear search">×</button>}
+      <div className="rd-tools-row">
+        <div className="rd-search">
+          <svg className="rd-search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M16.5 16.5 21 21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
+          <input type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search boards, series, pins…" aria-label="Search boards, series and pins" autoComplete="off" enterKeyHint="search"/>
+          {q&&<button type="button" className="rd-search-clear" onClick={()=>setQ("")} aria-label="Clear search">×</button>}
+        </div>
+        <select className="rd-select" value={series} onChange={e=>setSeries(e.target.value)} aria-label="Filter by series or collection">
+          <option value="all">All series ({seriesCount("all")})</option>
+          {chips.map(s=>(
+            <option key={s.id} value={s.id}>{s.short} ({seriesCount(s.id)})</option>
+          ))}
+        </select>
       </div>
       <div className="rd-pills" role="group" aria-label="Filter by platform">
         {([["all","All"],["instagram","Instagram"],["pinterest","Pinterest"]] as [Platform,string][]).map(([p,label])=>(
           <button key={p} type="button" className="rd-pill" aria-pressed={platform===p} onClick={()=>setPlatform(p)}>{label} ({platformCount(p)})</button>
         ))}
         <label className="rd-hide"><input type="checkbox" checked={hideDone} onChange={e=>setHideDone(e.target.checked)}/> Hide done</label>
+        {active?<button type="button" className="rd-reset" onClick={clear}>Clear</button>:null}
       </div>
-      <div className="rd-chips" role="group" aria-label="Filter by series or collection">
-        <button type="button" className="rd-chip" aria-pressed={series==="all"} onClick={()=>setSeries("all")}>All series ({seriesCount("all")})</button>
-        {chips.map(s=>(
-          <button key={s.id} type="button" className="rd-chip" aria-pressed={series===s.id} onClick={()=>setSeries(series===s.id?"all":s.id)}>{s.short} ({seriesCount(s.id)})</button>
-        ))}
-      </div>
-      <div className="rd-summary">
-        <p className="rd-count" aria-live="polite">{summary}</p>
-        {active?<button type="button" className="rd-reset" onClick={clear}>Clear filters</button>:null}
-      </div>
+      <p className="rd-count" aria-live="polite">{summary}</p>
     </div>
 
     {nothing?(
