@@ -175,6 +175,13 @@ def main() -> int:
         "hardware": lambda: dict(post_card("the-hardware-edit", "The Hardware Edit", "/ready/the-hardware-edit-post.png", read(ROOT / "scripts" / "the-hardware-edit-caption.txt")), notice="Item 3 is sold by Amazon and the other 8 are third-party sellers — check stock on items 1, 4, 8, and 9 before posting. Item 6 is a 10-pack; item 5 is a walnut shelf with 9 hooks."),
         "softglow": lambda: dict(post_card("the-soft-glow-edit", "The Soft Glow Edit", "/ready/the-soft-glow-edit-post.png", read(ROOT / "scripts" / "the-soft-glow-edit-caption.txt")), notice="Items 1, 6, 8, and 9 are 2-pack listings (single fixture shown on board). Check stock on third-party listings (items 1, 2, 4, 5, 6, and 9) before posting."),
         "kathykuo": lambda: dict(post_card("the-kathy-kuo-edit", "The Kathy Kuo Edit", "/ready/the-kathy-kuo-edit-post.png", read(ROOT / "scripts" / "the-kathy-kuo-edit-caption.txt"))),
+        "caressentials": lambda: post_card("the-car-essentials-edit", "The Car Essentials Edit", "/ready/the-car-essentials-edit-post.png", read(ROOT / "scripts" / "the-car-essentials-edit-caption.txt")),
+        "goodnight": lambda: post_card("the-little-goodnight-things", "The Little Goodnight Things", "/ready/the-little-goodnight-things-post.png", read(ROOT / "scripts" / "the-little-goodnight-things-caption.txt")),
+        "justincase": lambda: post_card("the-just-in-case-bag", "The Just-In-Case Bag", "/ready/the-just-in-case-bag-post.png", read(ROOT / "scripts" / "the-just-in-case-bag-caption.txt")),
+        "glossed": lambda: post_card("glossed-over", "Glossed Over", "/ready/glossed-over-post.png", read(ROOT / "scripts" / "glossed-over-caption.txt")),
+        "firstclass": lambda: post_card("first-class-energy", "First Class Energy", "/ready/first-class-energy-post.png", read(ROOT / "scripts" / "first-class-energy-caption.txt")),
+        "simplysolid": lambda: post_card("simply-solid", "Simply Solid", "/ready/simply-solid-post.png", read(ROOT / "scripts" / "simply-solid-caption.txt")),
+        "betweenthelines": lambda: post_card("between-the-lines", "Between the Lines", "/ready/between-the-lines-post.png", read(ROOT / "scripts" / "between-the-lines-caption.txt")),
     }
 
     confirmed = [
@@ -198,6 +205,9 @@ def main() -> int:
         ("Sun Jan 3", [("11am", "fireplace"), ("3pm", "rustic")], None),
         # Dec 23, 2026 6:42 AM CT (Gina): The Kathy Kuo Edit Mon Jan 4 7am.
         ("Mon Jan 4", [("7am", "kathykuo")], None),
+        # Dec 27, 2026 (Gina via Side Hustle): newly scheduled Instagram slots Thu Jan 7 and Fri Jan 8; matching Pinterest pins stay in Not scheduled yet.
+        ("Thu Jan 7", [("7am", "caressentials"), ("11am", "goodnight"), ("3pm", "justincase"), ("7pm", "glossed")], None),
+        ("Fri Jan 8", [("7am", "firstclass"), ("11am", "simplysolid"), ("3pm", "betweenthelines")], None),
     ]
     waiting = [
         # Dec 22, 2026 7:19 PM CT (Gina): final scheduling retry. Seven items moved to Confirmed; the uncertain items stay here with their times.
@@ -444,59 +454,31 @@ def main() -> int:
     unscheduled.append(pinterest_pin("pretty-little-vanity-upgrades", "Pretty Little Vanity Upgrades"))
 
     # Gina approved 02/04 The Car Essentials Edit v2 (The Little Upgrades Edit, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "the-car-essentials-edit", "title": "The Car Essentials Edit",
-                        "feed": "/ready/the-car-essentials-edit-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-car-essentials-edit-caption.txt"),
-                        "postedKey": "fph-posted-the-car-essentials-edit", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: The Car Essentials Edit Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("the-car-essentials-edit", "The Car Essentials Edit"))
 
     # Gina approved 03/04 The Little Goodnight Things v2 (The Little Upgrades Edit, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "the-little-goodnight-things", "title": "The Little Goodnight Things",
-                        "feed": "/ready/the-little-goodnight-things-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-little-goodnight-things-caption.txt"),
-                        "postedKey": "fph-posted-the-little-goodnight-things", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: The Little Goodnight Things Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("the-little-goodnight-things", "The Little Goodnight Things"))
 
     # Gina approved 04/04 The Just-In-Case Bag v2 (The Little Upgrades Edit finale, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "the-just-in-case-bag", "title": "The Just-In-Case Bag",
-                        "feed": "/ready/the-just-in-case-bag-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "the-just-in-case-bag-caption.txt"),
-                        "postedKey": "fph-posted-the-just-in-case-bag", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: The Just-In-Case Bag Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("the-just-in-case-bag", "The Just-In-Case Bag"))
 
     # Gina approved Glossed Over v3 (The Moody Lifestyle Edit, Collection V, 4:5) + its 1000x1500 Pinterest pin v3, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "glossed-over", "title": "Glossed Over",
-                        "feed": "/ready/glossed-over-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "glossed-over-caption.txt"),
-                        "postedKey": "fph-posted-glossed-over", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: Glossed Over Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("glossed-over", "Glossed Over"))
 
     # Gina approved 01/03 First Class Energy v2 (The Pretty Passport Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "first-class-energy", "title": "First Class Energy",
-                        "feed": "/ready/first-class-energy-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "first-class-energy-caption.txt"),
-                        "postedKey": "fph-posted-first-class-energy", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: First Class Energy Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("first-class-energy", "First Class Energy"))
 
     # Gina approved 01/04 Simply Solid v2 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v2, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "simply-solid", "title": "Simply Solid",
-                        "feed": "/ready/simply-solid-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "simply-solid-caption.txt"),
-                        "postedKey": "fph-posted-simply-solid", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: Simply Solid Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("simply-solid", "Simply Solid"))
 
     # Gina approved 02/04 Between the Lines v4 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v4, Dec 25, 2026.
-    unscheduled.append({"n": None, "slug": "between-the-lines", "title": "Between the Lines",
-                        "feed": "/ready/between-the-lines-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "between-the-lines-caption.txt"),
-                        "postedKey": "fph-posted-between-the-lines", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    # Dec 27, 2026: Between the Lines Instagram card moved to Scheduled (Thu Jan 7 / Fri Jan 8); its Pinterest pin stays below.
     unscheduled.append(pinterest_pin("between-the-lines", "Between the Lines"))
 
     # Gina approved 03/04 Spot On v3 (Pattern Play — The Collection, 4:5) + its 1000x1500 Pinterest pin v3, Dec 25, 2026.
