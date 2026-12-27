@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Reel #2: The Everyday Tray is a coffee table styling reel (walnut tray, vase, olive branches, books, candle, brass bird); "tray" in the title would otherwise file it under Entryway & Styling only.
+ "the-everyday-tray":["Living Room","Entryway & Styling"],
  // Espresso Martini v2 (Moody Lifestyle Edit II, 04/06): a chocolate-brown decor and style board (glasses, ottoman, tray, art, candle); "martini" in the title would otherwise file it under Hosting & Tablescapes.
  "espresso-martini":["Living Room","Entryway & Styling"],
  // Coastal After Dark v2 (Home Meets Style, Collection III): a moody navy coastal decor and style board (striped chair, ocean art, lamp, sea-glass vase); "throw" in Striped Throw would otherwise add Bedroom & Bath.

@@ -2562,6 +2562,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-everyday-tray",
+   "title": "The Everyday Tray Reel",
+   "feed": "/ready/the-everyday-tray-cover.png",
+   "story": null,
+   "reel": "/ready/the-everyday-tray-reel.mp4",
+   "poster": "/ready/the-everyday-tray-cover.png",
+   "kind": "reel",
+   "caption": "The coffee table tray you never have to redo.\n\nStart with a deep walnut tray, then build the arrangement in layers: something tall and leafy, a stack of books, a warm candlelit glow, and one sculptural finishing touch. Light the candle when the evening settles in, and the whole room feels like a boutique hotel.\n\nShop this board: https://fph-shop-next.vercel.app/b/the-everyday-tray\n\n1. Dark walnut round tray with gold handles — Kate and Laurel\n2. Matte black ribbed ceramic vase — GUKJOB\n3. Muted faux olive branches — Heleze\n4. Black and gold Paris Édition and New York hardcover books — ZICOTO\n5. Smoky amber Sahara Amber two-wick candle — La Jolie Muse\n6. Vintage antique brass bird — SUJUN\n\nSave this for later · links in bio.\n\n#feelingprettyhome #coffeetablestyling #moodyinteriors #boutiquehotelstyle #homedecorfinds\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-everyday-tray-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

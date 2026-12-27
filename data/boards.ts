@@ -2,6 +2,39 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-everyday-tray",
+  "title": "The Everyday Tray",
+  "image": "/boards/the-everyday-tray.png",
+  "items": [
+   {
+    "name": "Dark walnut round tray with gold handles — Kate and Laurel",
+    "url": "https://www.amazon.com/dp/B0877BBK96?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Matte black ribbed ceramic vase — GUKJOB",
+    "url": "https://www.amazon.com/dp/B0CNVRPRZS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Muted faux olive branches — Heleze",
+    "url": "https://www.amazon.com/dp/B0CZ9GSVB9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black and gold Paris Édition and New York hardcover books — ZICOTO",
+    "url": "https://www.amazon.com/dp/B0GTQXWCPN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Smoky amber Sahara Amber two-wick candle — La Jolie Muse",
+    "url": "https://www.amazon.com/dp/B0CFXW6M7V?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage antique brass bird — SUJUN",
+    "url": "https://www.amazon.com/dp/B0DR4WDRX1?tag=feelingpret0e-20"
+   }
+  ],
+  "reel": "/ready/the-everyday-tray-reel.mp4",
+  "reelPoster": "/ready/the-everyday-tray-cover.png"
+ },
+ {
   "slug": "espresso-martini",
   "title": "Espresso Martini",
   "image": "/boards/espresso-martini.png",

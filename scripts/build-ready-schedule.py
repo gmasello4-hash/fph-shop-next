@@ -705,6 +705,14 @@ def main() -> int:
                         "postedKey": "fph-posted-5pm-lighting-rule-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Reel #2 v2 — The Everyday Tray (Matte Black vase), Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-everyday-tray", "title": "The Everyday Tray Reel",
+                        "feed": "/ready/the-everyday-tray-cover.png", "story": None,
+                        "reel": "/ready/the-everyday-tray-reel.mp4", "poster": "/ready/the-everyday-tray-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "the-everyday-tray-reel-caption.txt"),
+                        "postedKey": "fph-posted-the-everyday-tray-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -756,6 +764,7 @@ def main() -> int:
         "into-the-woods",
         "the-warm-color-edit",
         "5pm-lighting-rule",
+        "the-everyday-tray",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))
