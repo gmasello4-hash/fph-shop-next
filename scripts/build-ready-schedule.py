@@ -649,6 +649,14 @@ def main() -> int:
                         "postedKey": "fph-posted-the-warm-color-edit-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Pilot Reel #1 — The 5 PM Lighting Rule, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "5pm-lighting-rule", "title": "The 5 PM Lighting Rule Reel",
+                        "feed": "/ready/5pm-lighting-rule-cover.png", "story": None,
+                        "reel": "/ready/5pm-lighting-rule-reel.mp4", "poster": "/ready/5pm-lighting-rule-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "5pm-lighting-rule-reel-caption.txt"),
+                        "postedKey": "fph-posted-5pm-lighting-rule-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -693,6 +701,7 @@ def main() -> int:
         # The Material Girls: 04/06 (Glossed Over is The Moody Lifestyle Edit, not part of this collection)
         "into-the-woods",
         "the-warm-color-edit",
+        "5pm-lighting-rule",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))

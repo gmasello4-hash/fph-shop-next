@@ -1,6 +1,39 @@
 export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];retailer?:string};
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
+{
+  "slug": "5pm-lighting-rule",
+  "title": "The 5 PM Lighting Rule",
+  "image": "/boards/5pm-lighting-rule.png",
+  "items": [
+    {
+      "name": "Pleated Brass Table Lamp",
+      "url": "https://www.amazon.com/dp/B0GGM2FCHV?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Cordless Mini Brass Lamp",
+      "url": "https://www.amazon.com/dp/B0GF7F6QCG?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Amber Glass Candle Warmer",
+      "url": "https://www.amazon.com/dp/B0DZCFP556?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Smoked Glass Table Lamp",
+      "url": "https://www.amazon.com/dp/B0DDKFLVW6?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Antique Brass Picture Light",
+      "url": "https://www.amazon.com/dp/B0009J4DM8?tag=feelingpret0e-20"
+    },
+    {
+      "name": "Warm Brass Wall Sconce",
+      "url": "https://www.amazon.com/dp/B07YTP9XLN?tag=feelingpret0e-20"
+    }
+  ],
+  "reel": "/ready/5pm-lighting-rule-reel.mp4",
+  "reelPoster": "/ready/5pm-lighting-rule-cover.png"
+},
   {
     "slug": "the-suite",
     "title": "The Suite",

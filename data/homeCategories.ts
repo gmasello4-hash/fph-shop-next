@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Pilot Reel #1: The 5 PM Lighting Rule is an evening lighting board (table lamps, candle warmer, picture light, sconce); item names give no room signal, so file it with the other lighting boards.
+ "5pm-lighting-rule":["Living Room","Entryway & Styling"],
  // Pretty Little Corners: The Coffee Corner is a coffee-station board; keep it in Kitchen only.
  "the-coffee-corner":["Kitchen"],
  // The Bedside Corner is a nightstand board; "gratitude" in Gratitude Journal would otherwise add Hosting & Tablescapes.

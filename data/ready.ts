@@ -2348,6 +2348,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "5pm-lighting-rule",
+   "title": "The 5 PM Lighting Rule Reel",
+   "feed": "/ready/5pm-lighting-rule-cover.png",
+   "story": null,
+   "reel": "/ready/5pm-lighting-rule-reel.mp4",
+   "poster": "/ready/5pm-lighting-rule-cover.png",
+   "kind": "reel",
+   "caption": "The 5 PM lighting rule: big overheads off, warm lamps on.\n\nThat one swap is what turns a flat room into a boutique-hotel evening. Layer a few low, warm sources and the whole space starts to glow.\n\nShop this board: https://fph-shop-next.vercel.app/b/5pm-lighting-rule\n\nSix lighting finds for the ritual:\n1. Pleated Brass Table Lamp\n2. Cordless Mini Brass Lamp\n3. Amber Glass Candle Warmer\n4. Smoked Glass Table Lamp\n5. Antique Brass Picture Light\n6. Warm Brass Wall Sconce\n\nSave this for later · links in bio.\n\n#feelingprettyhome #eveninglighting #boutiquehotelstyle #cozyhome #lightingideas\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-5pm-lighting-rule-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };
