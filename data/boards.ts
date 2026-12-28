@@ -2,6 +2,135 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-classic-girl",
+  "title": "The Classic Girl",
+  "image": "/boards/the-classic-girl.png",
+  "items": [
+   {
+    "name": "BLACK AND IVORY TWEED DECORATIVE PILLOWS — Homie Living Luxury Tweed & Chenille Throw Pillow Covers, Black and Ivory, 18x18, Set of 2",
+    "url": "https://www.amazon.com/dp/B0F4KLRKK8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK JEWELRY BOX WITH GOLD HANDLE — Sagala Black Decorative Shagreen Box With Gold Handle, Keepsake Box Jewelry Organizer Box, Faux Leather Storage Box For Modern Home Decor (Black-Gold, 1pack)",
+    "url": "https://www.amazon.com/dp/B0CWZ5VL6D?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND CREAM STRIPED DECORATIVE TRAYS — MacKenzie-Childs Courtly Stripe Metal Serving Trays, Black and White, Set of 2",
+    "url": "https://www.amazon.com/dp/B0FY2PCWZG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ANTIQUE GOLD FRAMED FASHION ARTWORK — Framed Vintage Lady in Black Dress Wall Art, Gold Frame",
+    "url": "https://www.amazon.com/dp/B0GWLR93LC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM PLEATED TABLE LAMP — Table Lamp with Pleated Shade, Black Base and Cream Fabric",
+    "url": "https://www.amazon.com/dp/B0HGRN9G1N?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND IVORY TWEED JACKET — Hobemty Women's Tweed Houndstooth Collarless Cropped Jacket, Black and White",
+    "url": "https://www.amazon.com/dp/B0D7PD71VC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK QUILTED SHOULDER HANDBAG — DORIS&JACKY Black Quilted Leather Shoulder Bag with Antique Gold Chain",
+    "url": "https://www.amazon.com/dp/B0GJ431HRD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "PEARL STATEMENT EARRINGS — Dckazz Baroque Pearl Statement Stud Earrings, Gold Plated",
+    "url": "https://www.amazon.com/dp/B0GQMFWLKW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK CAP-TOE BALLET FLATS — Oexuios Knit Pointed-Toe Ballet Flats, Black and Beige",
+    "url": "https://www.amazon.com/dp/B0FFGK419B?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-heritage-girl",
+  "title": "The Heritage Girl",
+  "image": "/boards/the-heritage-girl.png",
+  "items": [
+   {
+    "name": "HERITAGE TARTAN PLAID THROW BLANKET — Hofdeco Premium Merino Wool Tartan Plaid Throw Blanket, 50x70, Hunter Green",
+    "url": "https://www.amazon.com/dp/B0H8CQQ8HS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE EQUESTRIAN FRAMED ARTWORK — XFZHVN Vintage Gold Framed Black Horse Oil Painting, Equestrian Landscape",
+    "url": "https://www.amazon.com/dp/B0H55QD4P5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ESPRESSO FAUX LEATHER DECORATIVE TRAY — Mayfair Decorative Tray, 12.75 in Square Faux Leather, Espresso with Gold Handles",
+    "url": "https://www.amazon.com/dp/B0FBBV27FC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ANTIQUE BRASS LIBRARY LAMP — Vintage Banker Lamp, Antique Brass, Adjustable Green Shade, Touch Control",
+    "url": "https://www.amazon.com/dp/B0F88F8XL8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ANTIQUE BRASS HORSE-HEAD BOOKENDS — INDIAART12 Metal Horse Head Bookend Statue Pair, Set of 2, Antique Brass Finish",
+    "url": "https://www.amazon.com/dp/B09TGVLTST?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAVY CABLE-KNIT SWEATER — Ralph Lauren Women's Crewneck Cable Knit Sweater, RL Navy",
+    "url": "https://www.amazon.com/dp/B0G48WSJYH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "COGNAC RIDING BOOTS — ITOZER Women's Knee-High Riding Boots, A Brown, Faux Leather",
+    "url": "https://www.amazon.com/dp/B0D941Y3GX?tag=feelingpret0e-20"
+   },
+   {
+    "name": "PLAID WOOL SCARF — Redacali 100% Wool Plaid Scarf, Dark Green Plaid",
+    "url": "https://www.amazon.com/dp/B0DJMVNRNR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "STRUCTURED BURGUNDY HANDBAG — Mulian LilY Structured Burgundy Patent Top-Handle Handbag, Burgundy",
+    "url": "https://www.amazon.com/dp/B0HHR946GJ?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "plum-perfect",
+  "title": "Plum Perfect",
+  "image": "/boards/plum-perfect.png",
+  "items": [
+   {
+    "name": "PLUM TUFTED VELVET OTTOMAN — 19.7 in round velvet upholstered ottoman, gold-finished base, button tufted footstool",
+    "url": "https://www.amazon.com/dp/B0HN1Z2RMV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SMOKY LAVENDER RIBBED VASE — Ribbed glass vase, purple pink, 12 in",
+    "url": "https://www.amazon.com/dp/B0CD5BSR5R?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK PLUM BOTANICAL ART — Xiuumcakee moody floral framed wall art, dark botanical, 9x11 in, antique gold frame",
+    "url": "https://www.amazon.com/dp/B0GVDXG4D9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "AMETHYST MARBLE TRAY — Natural Calacatta Viola marble tray, scalloped edge, 12.8 x 8.9 in",
+    "url": "https://www.amazon.com/dp/B0HMD3WWYT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "PLUM FLORAL VELVET PILLOW — Vintage floral pillow cover, Purple&Golden",
+    "url": "https://www.amazon.com/dp/B0GKNL3ZSB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SMOKED PURPLE GLASS LAMP — Striped purple translucent Murano-style glass mushroom table lamp",
+    "url": "https://www.amazon.com/dp/B09KHGV4PZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "PLUM SCENTED CANDLE — Colonial Candle Smoked Plum Brandy 3-wick jar candle, Purple",
+    "url": "https://www.amazon.com/dp/B0DF555MTP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DEEP PLUM TURTLENECK — Women's premium long-sleeve turtleneck lightweight pullover top sweater (S-3X, Made in USA), deep plum",
+    "url": "https://www.amazon.com/dp/B07KBZYDNV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK PLUM SUEDE HANDBAG — Suede slouchy hobo shoulder bag, dark plum",
+    "url": "https://www.amazon.com/dp/B0DHGSQPT3?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "the-effortless-girl",
   "title": "The Effortless Girl",
   "image": "/boards/the-effortless-girl.png",

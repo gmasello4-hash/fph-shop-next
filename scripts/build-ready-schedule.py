@@ -753,6 +753,30 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-effortless-girl", "The Effortless Girl"))
 
+    # Gina approved Plum Perfect v4 (Moody Lifestyle Edit II 06/06, Batch 252) + its 1000x1500 Pinterest pin v4, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "plum-perfect", "title": "Plum Perfect",
+                        "feed": "/ready/plum-perfect-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "plum-perfect-caption.txt"),
+                        "postedKey": "fph-posted-plum-perfect", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("plum-perfect", "Plum Perfect"))
+
+    # Gina approved The Classic Girl v2 (The Signature Style Collection 01/06, Batch 322) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-classic-girl", "title": "The Classic Girl",
+                        "feed": "/ready/the-classic-girl-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-classic-girl-caption.txt"),
+                        "postedKey": "fph-posted-the-classic-girl", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-classic-girl", "The Classic Girl"))
+
+    # Gina approved The Heritage Girl v2 (The Signature Style Collection 02/06, Batch 323) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-heritage-girl", "title": "The Heritage Girl",
+                        "feed": "/ready/the-heritage-girl-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-heritage-girl-caption.txt"),
+                        "postedKey": "fph-posted-the-heritage-girl", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-heritage-girl", "The Heritage Girl"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -811,6 +835,8 @@ def main() -> int:
         # The Moody Lifestyle Edit: Rich Aunt Aesthetic (batch 243), Espresso Martini (Collection II, 04/06) and House of Stripes (Collection II, 05/06),
         # then Coastal After Dark (Home Meets Style, Collection III) and Smells Like Money, then Glossed Over (Collection V) Pinterest pin
         "rich-aunt-aesthetic", "espresso-martini", "house-of-stripes",
+        # Moody Lifestyle Edit II: 06/06
+        "plum-perfect",
         "coastal-after-dark", "smells-like-money",
         "glossed-over", "not-your-mothers-floral",
         # The Moody Home Collection: 01/06, 05/06, 06/06
@@ -825,7 +851,9 @@ def main() -> int:
         "behind-closed-doors",
         # The Moody Kitchen Club: 01/06
         "the-italian-kitchen",
-        # The Signature Style Collection: 06/06
+        # The Signature Style Collection: 01/06, 02/06, 06/06
+        "the-classic-girl",
+        "the-heritage-girl",
         "the-effortless-girl",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",

@@ -19,7 +19,7 @@ export const READY_SERIES:ReadySeries[]=[
  {id:"house-of-patterns",label:"The House of Patterns",short:"The House of Patterns",aliases:"house of patterns houndstooth"},
  {id:"expensive-looking-essentials",label:"The Expensive-Looking Essentials",short:"The Expensive-Looking Essentials",aliases:"expensive looking essentials expensive-looking essentials behind closed doors"},
  {id:"moody-kitchen",label:"The Moody Kitchen Club",short:"The Moody Kitchen Club",aliases:"moody kitchen club moody kitchen italian kitchen"},
- {id:"signature-style",label:"The Signature Style Collection",short:"The Signature Style Collection",aliases:"signature style collection signature style effortless girl"},
+ {id:"signature-style",label:"The Signature Style Collection",short:"The Signature Style Collection",aliases:"signature style collection signature style classic girl heritage girl effortless girl"},
  {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
 ];
 
@@ -43,7 +43,7 @@ const SLUG_SERIES:Record<string,string>={
  // The Pretty Passport (01/03-03/03)
  "first-class-energy":"pretty-passport","boarding-pretty":"pretty-passport","little-jetsetters":"pretty-passport",
  // The Moody Lifestyle Edit
- "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","smells-like-money":"moody-lifestyle","not-your-mothers-floral":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
+ "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","plum-perfect":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","smells-like-money":"moody-lifestyle","not-your-mothers-floral":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
  // The Moody Home Collection (01/06-06/06)
  "the-collected-living-room":"moody-home","the-jewel-box-powder-room":"moody-home","the-sunday-reading-room":"moody-home",
  // The Good Life Collection (01/06)
@@ -57,7 +57,7 @@ const SLUG_SERIES:Record<string,string>={
  // The Moody Kitchen Club (01/06)
  "the-italian-kitchen":"moody-kitchen",
  // The Signature Style Collection (06/06)
- "the-effortless-girl":"signature-style",
+ "the-classic-girl":"signature-style","the-heritage-girl":"signature-style","the-effortless-girl":"signature-style",
 };
 
 export function seriesIdForSlug(slug:string):string{
