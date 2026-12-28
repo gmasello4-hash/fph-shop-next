@@ -713,6 +713,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-sunday-reading-room", "The Sunday Reading Room"))
 
+    # Gina approved The Country Club v1 (The Good Life Collection 01/06, Batch 337) + its 1000x1500 Pinterest pin v1, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-country-club", "title": "The Country Club",
+                        "feed": "/ready/the-country-club-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-country-club-caption.txt"),
+                        "postedKey": "fph-posted-the-country-club", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-country-club", "The Country Club"))
+
+    # Gina approved Houndstooth & Heels v2 (The House of Patterns 01/06, Batch 336) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "houndstooth-and-heels", "title": "Houndstooth & Heels",
+                        "feed": "/ready/houndstooth-and-heels-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "houndstooth-and-heels-caption.txt"),
+                        "postedKey": "fph-posted-houndstooth-and-heels", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("houndstooth-and-heels", "Houndstooth & Heels"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -777,6 +793,10 @@ def main() -> int:
         "the-collected-living-room",
         "the-jewel-box-powder-room",
         "the-sunday-reading-room",
+        # The Good Life Collection: 01/06
+        "the-country-club",
+        # The House of Patterns: 01/06
+        "houndstooth-and-heels",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04

@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-country-club",
+  "title": "The Country Club",
+  "image": "/boards/the-country-club.png",
+  "items": [
+   {
+    "name": "VINTAGE TENNIS FRAMED ARTWORK — XYHYRA Framed Tennis Cocktail Canvas Wall Art, Black Frame, 10x8",
+    "url": "https://www.amazon.com/dp/B0GV7XCNNW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GREEN AND CREAM STRIPED DECORATIVE PILLOW — Hckot Striped Linen Throw Pillow Covers, Dark Green, 20x20, Set of 2",
+    "url": "https://www.amazon.com/dp/B0GC5492SL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GOLF-INSPIRED DECORATIVE COFFEE TABLE BOOK — Frank Hopkinson, Golf: The Iconic Courses, Hardcover",
+    "url": "https://www.amazon.com/dp/0711298505?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GOLD-TONE GOLF-INSPIRED DECOR — HAUCOZE Golfer Figurine Statue, Black and Gold, 9.4 Inch",
+    "url": "https://www.amazon.com/dp/B07JKHG2MY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAVY CABLE-KNIT SWEATER — Ralph Lauren Women's Crewneck Cable Knit Pony Logo Sweater, Navy",
+    "url": "https://www.amazon.com/dp/B0G48WSJYH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM PLEATED TENNIS SKIRT — GOLD HINGE Women's Pleated Tennis Skirt, Sweet Cream",
+    "url": "https://www.amazon.com/dp/B0HN335VGT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GREEN STRIPED CANVAS TOTE — Paterr Striped Canvas Tote Bags, Forest Green",
+    "url": "https://www.amazon.com/dp/B0HMWJ2M64?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE-STYLE TENNIS CAP — InnoBeta Embroidered Tennis Baseball Cap, Green",
+    "url": "https://www.amazon.com/dp/B0GSZCQ9GV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OFF-WHITE AND GREEN RETRO SNEAKERS — adidas Women's Barreda Low, Off White/Tent Green/Warm Vanilla",
+    "url": "https://www.amazon.com/dp/B0F2B89HWP?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "houndstooth-and-heels",
+  "title": "Houndstooth & Heels",
+  "image": "/boards/houndstooth-and-heels.png",
+  "items": [
+   {
+    "name": "HOUNDSTOOTH DECORATIVE LUMBAR PILLOW — rkouqak Monochrome Houndstooth Lumbar Pillow Cover, Black and Ivory, 12x20 (cover only)",
+    "url": "https://www.amazon.com/dp/B0CM99275K?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH UPHOLSTERED BENCH — Forteek 47-Inch Houndstooth Upholstered Bench, Black and Ivory, with Dark Wood Legs",
+    "url": "https://www.amazon.com/dp/B0H3587RFC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH THROW BLANKET — SARO LIFESTYLE Houndstooth Woven Cotton Throw Blanket with Fringe, Black and Ivory, 50x60",
+    "url": "https://www.amazon.com/dp/B07H19T25D?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH DECORATIVE STORAGE BOX — Sarah's Hat Boxes Classic Houndstooth Hat Box with Black Lid",
+    "url": "https://www.amazon.com/dp/B073QCLBDR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK MARBLE DECORATIVE TRAY — YMXYJM Natural Black Marble Rectangular Tray, 12x8",
+    "url": "https://www.amazon.com/dp/B0D12PLJCQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH TWEED JACKET — Hobemty Women's Tweed Houndstooth Collarless Cropped Jacket, Black and White",
+    "url": "https://www.amazon.com/dp/B0D7PD71VC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH SHOULDER HANDBAG — TAILORMAP Harris Tweed Large Tote Bag, Black and White Houndstooth",
+    "url": "https://www.amazon.com/dp/B0CKVNR5YR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK POINTED-TOE HEELS — Rilista Women's Pointed-Toe Slingback Kitten Heels, Black Faux Suede, Gold Buckle",
+    "url": "https://www.amazon.com/dp/B0BF4L2256?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HOUNDSTOOTH CASHMERE SCARF — Fishers Finery Women's 100% Pure Cashmere Scarf, Houndstooth",
+    "url": "https://www.amazon.com/dp/B00MOHW956?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "the-jewel-box-powder-room",
   "title": "The Jewel-Box Powder Room",
   "image": "/boards/the-jewel-box-powder-room.png",

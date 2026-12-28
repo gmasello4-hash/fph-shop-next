@@ -15,6 +15,8 @@ export const READY_SERIES:ReadySeries[]=[
  {id:"moody-lifestyle",label:"The Moody Lifestyle Edit",short:"The Moody Lifestyle Edit",aliases:"moody lifestyle collection v"},
  {id:"moody-home",label:"The Moody Home Collection",short:"The Moody Home Collection",aliases:"moody home collection"},
  {id:"leopard-diaries",label:"The Leopard Diaries",short:"The Leopard Diaries",aliases:"leopard diaries leopard"},
+ {id:"good-life",label:"The Good Life Collection",short:"The Good Life Collection",aliases:"good life collection good life"},
+ {id:"house-of-patterns",label:"The House of Patterns",short:"The House of Patterns",aliases:"house of patterns houndstooth"},
  {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
 ];
 
@@ -41,6 +43,10 @@ const SLUG_SERIES:Record<string,string>={
  "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","smells-like-money":"moody-lifestyle","not-your-mothers-floral":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
  // The Moody Home Collection (01/06-06/06)
  "the-collected-living-room":"moody-home","the-jewel-box-powder-room":"moody-home","the-sunday-reading-room":"moody-home",
+ // The Good Life Collection (01/06)
+ "the-country-club":"good-life",
+ // The House of Patterns (01/06)
+ "houndstooth-and-heels":"house-of-patterns",
  // The Leopard Diaries (01/04-04/04)
  "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
 };

@@ -23,6 +23,10 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // The Country Club v1 (The Good Life Collection 01/06): a heritage tennis and golf decor and style board (framed art, striped pillow, golf book, golfer statue, sweater, skirt, tote, cap, sneakers); kept with the other decor and style boards under Living Room and Entryway & Styling.
+ "the-country-club":["Living Room","Entryway & Styling"],
+ // Houndstooth & Heels v2 (The House of Patterns 01/06): a houndstooth decor and style board (pillow, bench, throw, hat box, marble tray, jacket, bag, heels, scarf); "throw" in Houndstooth Throw Blanket would otherwise file it under Bedroom & Bath.
+ "houndstooth-and-heels":["Living Room","Entryway & Styling"],
  // Not Your Mother's Floral v2 (The Moody Lifestyle Edit, Collection III, 09/09): a dark floral decor and style board (ottoman, wallpaper, art, pillow, jewelry box, candle); kept with the other Moody Lifestyle Edit boards under Living Room and Entryway & Styling.
  "not-your-mothers-floral":["Living Room","Entryway & Styling"],
  // The Sunday Reading Room v2 (The Moody Home Collection 06/06): a reading-room board (club chair, bookcase, floor lamp, tartan throw, rug, books, art, bookends, pillow); "throw" would otherwise file it under Bedroom & Bath and "chair"/"bookends"/"pillow" under Entryway & Styling. Kept with The Collected Living Room under Living Room, like The Reading Corner.
