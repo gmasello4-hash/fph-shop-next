@@ -43,21 +43,21 @@ const SLUG_SERIES:Record<string,string>={
  // The Pretty Passport (01/03-03/03)
  "first-class-energy":"pretty-passport","boarding-pretty":"pretty-passport","little-jetsetters":"pretty-passport",
  // The Moody Lifestyle Edit
- "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","plum-perfect":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","smells-like-money":"moody-lifestyle","not-your-mothers-floral":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
+ "rich-aunt-aesthetic":"moody-lifestyle","espresso-martini":"moody-lifestyle","house-of-stripes":"moody-lifestyle","plum-perfect":"moody-lifestyle","coastal-after-dark":"moody-lifestyle","dirty-martini":"moody-lifestyle","smells-like-money":"moody-lifestyle","not-your-mothers-floral":"moody-lifestyle","glossed-over":"moody-lifestyle","mad-about-plaid":"moody-lifestyle","soft-to-the-touch":"moody-lifestyle",
  // The Moody Home Collection (01/06-06/06)
  "the-collected-living-room":"moody-home","the-jewel-box-powder-room":"moody-home","the-sunday-reading-room":"moody-home",
  // The Good Life Collection (01/06)
  "the-country-club":"good-life",
  // The House of Patterns (01/06)
  "houndstooth-and-heels":"house-of-patterns",
- // The Expensive-Looking Essentials (04/06)
- "behind-closed-doors":"expensive-looking-essentials",
+ // The Expensive-Looking Essentials (01/06, 04/06)
+ "clean-with-class":"expensive-looking-essentials","behind-closed-doors":"expensive-looking-essentials",
  // The Leopard Diaries (01/04-04/04)
  "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
- // The Moody Kitchen Club (01/06)
- "the-italian-kitchen":"moody-kitchen",
- // The Signature Style Collection (06/06)
- "the-classic-girl":"signature-style","the-heritage-girl":"signature-style","the-effortless-girl":"signature-style",
+ // The Moody Kitchen Club (01/06, 04/06, 05/06)
+ "the-italian-kitchen":"moody-kitchen","the-pretty-pantry":"moody-kitchen","the-french-bistro":"moody-kitchen",
+ // The Signature Style Collection (01/06, 02/06, 04/06, 06/06)
+ "the-classic-girl":"signature-style","the-heritage-girl":"signature-style","the-modern-minimalist":"signature-style","the-effortless-girl":"signature-style",
 };
 
 export function seriesIdForSlug(slug:string):string{

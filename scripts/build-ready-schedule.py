@@ -777,6 +777,54 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-heritage-girl", "The Heritage Girl"))
 
+    # Gina approved The Pretty Pantry v2 (The Moody Kitchen Club 04/06, Batch 319) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-pretty-pantry", "title": "The Pretty Pantry",
+                        "feed": "/ready/the-pretty-pantry-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-pretty-pantry-caption.txt"),
+                        "postedKey": "fph-posted-the-pretty-pantry", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-pretty-pantry", "The Pretty Pantry"))
+
+    # Gina approved The French Bistro v3 (The Moody Kitchen Club 05/06, Batch 320) + its 1000x1500 Pinterest pin v3, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-french-bistro", "title": "The French Bistro",
+                        "feed": "/ready/the-french-bistro-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-french-bistro-caption.txt"),
+                        "postedKey": "fph-posted-the-french-bistro", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-french-bistro", "The French Bistro"))
+
+    # Gina approved Clean with Class v2 (The Expensive-Looking Essentials 01/06, Batch 332) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "clean-with-class", "title": "Clean with Class",
+                        "feed": "/ready/clean-with-class-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "clean-with-class-caption.txt"),
+                        "postedKey": "fph-posted-clean-with-class", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("clean-with-class", "Clean with Class"))
+
+    # Gina approved The Modern Minimalist v2 (The Signature Style Collection 04/06, Batch 325) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-modern-minimalist", "title": "The Modern Minimalist",
+                        "feed": "/ready/the-modern-minimalist-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-modern-minimalist-caption.txt"),
+                        "postedKey": "fph-posted-the-modern-minimalist", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-modern-minimalist", "The Modern Minimalist"))
+
+    # Gina approved Dirty Martini v5 (Moody Lifestyle Edit 01/03, Batch 247) + its 1000x1500 Pinterest pin v5, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "dirty-martini", "title": "Dirty Martini",
+                        "feed": "/ready/dirty-martini-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "dirty-martini-caption.txt"),
+                        "postedKey": "fph-posted-dirty-martini", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("dirty-martini", "Dirty Martini"))
+
+    # Gina approved Soho House Girl v4 (Batch 244, standalone Home Meets Style) + its 1000x1500 Pinterest pin v4, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "soho-house-girl", "title": "Soho House Girl",
+                        "feed": "/ready/soho-house-girl-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "soho-house-girl-caption.txt"),
+                        "postedKey": "fph-posted-soho-house-girl", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("soho-house-girl", "Soho House Girl"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -825,6 +873,8 @@ def main() -> int:
     SERIES_ORDER = [
         "happy-new-year-2027",
         "fall-neutral-decor", "sunday-reset",
+        # Standalone Home Meets Style
+        "soho-house-girl",
         "last-minute-small-gifts-reel-01", "little-things-that-make-sense-reel", "the-kitchen-little-luxuries-reel",
         # The Expensive Details Series: 03/06, 04/06, 05/06, 06/06
         "art-of-the-frame", "the-texture-edit", "the-beautifully-set-table", "the-finishing-touch",
@@ -837,7 +887,9 @@ def main() -> int:
         "rich-aunt-aesthetic", "espresso-martini", "house-of-stripes",
         # Moody Lifestyle Edit II: 06/06
         "plum-perfect",
-        "coastal-after-dark", "smells-like-money",
+        "coastal-after-dark",
+        # Moody Lifestyle Edit: Dirty Martini 01/03, Smells Like Money 02/03
+        "dirty-martini", "smells-like-money",
         "glossed-over", "not-your-mothers-floral",
         # The Moody Home Collection: 01/06, 05/06, 06/06
         "the-collected-living-room",
@@ -847,13 +899,17 @@ def main() -> int:
         "the-country-club",
         # The House of Patterns: 01/06
         "houndstooth-and-heels",
-        # The Expensive-Looking Essentials: 04/06
+        # The Expensive-Looking Essentials: 01/06, 04/06
+        "clean-with-class",
         "behind-closed-doors",
-        # The Moody Kitchen Club: 01/06
+        # The Moody Kitchen Club: 01/06, 04/06, 05/06
         "the-italian-kitchen",
-        # The Signature Style Collection: 01/06, 02/06, 06/06
+        "the-pretty-pantry",
+        "the-french-bistro",
+        # The Signature Style Collection: 01/06, 02/06, 04/06, 06/06
         "the-classic-girl",
         "the-heritage-girl",
+        "the-modern-minimalist",
         "the-effortless-girl",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",

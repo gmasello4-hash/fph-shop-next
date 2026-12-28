@@ -23,6 +23,18 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // The Pretty Pantry v2 (The Moody Kitchen Club 04/06): pantry storage and organization; kept in Kitchen.
+ "the-pretty-pantry":["Kitchen"],
+ // The French Bistro v3 (The Moody Kitchen Club 05/06): French-inspired kitchen and tableware; kept in Kitchen.
+ "the-french-bistro":["Kitchen"],
+ // Clean with Class v2 (The Expensive-Looking Essentials 01/06): kitchen and home cleaning essentials (spray bottles, brushes, caddy, kitchen towels, dishwashing gloves, sink sponge holder); kept in Kitchen.
+ "clean-with-class":["Kitchen"],
+ // The Modern Minimalist v2 (The Signature Style Collection 04/06): home-meets-fashion decor and style; kept with the other Signature Style Collection boards.
+ "the-modern-minimalist":["Living Room", "Entryway & Styling"],
+ // Dirty Martini v5 (Moody Lifestyle Edit 01/03): olive decor and style; kept with the other Moody Lifestyle Edit boards. "martini" in the title would otherwise file it under Hosting & Tablescapes.
+ "dirty-martini":["Living Room", "Entryway & Styling"],
+ // Soho House Girl v4 (Batch 244, standalone Home Meets Style): home-meets-fashion decor and style. "girl" in the title would otherwise file it under Gifts & Seasonal.
+ "soho-house-girl":["Living Room", "Entryway & Styling"],
  // The Effortless Girl v2 (The Signature Style Collection 06/06): a home-meets-fashion decor and style board (olive pillow, cream tumbler, wood bowl, ceramic lamp, seagrass basket, cream cardigan, suede bag, wide-leg denim, suede clogs); kept with the other decor and style boards (The Country Club, Houndstooth & Heels) under Living Room and Entryway & Styling. "girl" in the title would otherwise file it under Gifts & Seasonal, and "basket" would add it there too.
  "the-effortless-girl":["Living Room","Entryway & Styling"],
  // The Classic Girl v2 (The Signature Style Collection 01/06): a home-meets-fashion decor and style board (tweed pillows, jewelry box, striped trays, framed art, pleated lamp, tweed jacket, quilted bag, pearl earrings, ballet flats); kept with The Effortless Girl under Living Room and Entryway & Styling. "girl" in the title would otherwise file it under Gifts & Seasonal.

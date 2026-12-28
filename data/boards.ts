@@ -2,6 +2,264 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-pretty-pantry",
+  "title": "The Pretty Pantry",
+  "image": "/boards/the-pretty-pantry.png",
+  "items": [
+   {
+    "name": "RIBBED GLASS PANTRY STORAGE JARS — Mason & Fable Ribbed Glass Jars with Wooden Lids, 70 fl oz, Set of 2",
+    "url": "https://www.amazon.com/dp/B0DZ2MSSP7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK MINIMALIST PANTRY LABELS — SAVVY & SORTED Black Kitchen Labels, 180 Count, Black",
+    "url": "https://www.amazon.com/dp/B09SKQ3BG9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK WOVEN SCALLOPED STORAGE BASKETS — UBBCARE Scalloped Edge Wicker Storage Baskets, Set of 2",
+    "url": "https://www.amazon.com/dp/B0GDXWK7ZQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WALNUT TIERED SPICE ORGANIZER — Zri Bamboo 3-Tier Expandable Spice Rack, Walnut Color",
+    "url": "https://www.amazon.com/dp/B08CK38NRG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GLASS SPICE JARS WITH WOODEN LIDS — Glass Spice Jars with Acacia Wood Lids, 8 oz, 4 Pack",
+    "url": "https://www.amazon.com/dp/B0GSZC9K73?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE-STYLE WOOD AND BRASS SCOOP — Loose Leaf Tea and Spice Scoop with Wooden Handle",
+    "url": "https://www.amazon.com/dp/B0HRYC2Z5P?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK LAZY SUSAN — Black Bamboo Lazy Susan Turntable Organizer, 14 in",
+    "url": "https://www.amazon.com/dp/B0F6BGFQP8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM METAL PANTRY BIN — happimess Sutton 6-Piece Nesting Mild Steel Storage Baskets 16\", Almond",
+    "url": "https://www.amazon.com/dp/B0FDRY64M2?tag=feelingpret0e-20"
+   },
+   {
+    "name": "MATTE BLACK METAL BAG CLIPS — WUDIME 12 Pack Stainless Steel Chip Clips, Bag Clips for Food, 3 Inches (Black)",
+    "url": "https://www.amazon.com/dp/B0D73J9HD1?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-french-bistro",
+  "title": "The French Bistro",
+  "image": "/boards/the-french-bistro.png",
+  "items": [
+   {
+    "name": "SILVER DEMITASSE SPOONS — KEAWELL Luxurious 6-Piece 5.1-Inch Espresso Spoon Set, Silver",
+    "url": "https://www.amazon.com/dp/B0BZCRXGF3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAVY FRENCH LINEN KITCHEN TOWELS — 100% French Linen Tea Towels, 14 x 28 Inch, Set of 4, Navy",
+    "url": "https://www.amazon.com/dp/B0D23V1SVB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE SILVER FRENCH PRESS — Francois et Mimi Retro Double Wall French Coffee Press, 34 oz, Stainless Steel",
+    "url": "https://www.amazon.com/dp/B0BQP765RL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAVY EMBOSSED FRENCH BUTTER CROCK — Sweese French Butter Crock with Lid, 4 oz Ceramic Butter Keeper, Embossed Floral, Navy Blue",
+    "url": "https://www.amazon.com/dp/B0HD7QTWX6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "FRENCH BISTRO-STYLE DINNER PLATES — 10 Strawberry Street Café Stripe 16-Piece Coupe Dinnerware Set, Blue",
+    "url": "https://www.amazon.com/dp/B098GJFKHT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE SILVER SUGAR BOWL — carrina Embossed Metal Sugar Bowl with Lid and Spoon, Silver",
+    "url": "https://www.amazon.com/dp/B0DZTQD3YT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WALNUT FRAMED FRENCH CAFÉ ARTWORK — Art Remedy Couture Cafe I Framed Canvas Print Glam Wall Decor, Walnut Frame, 24 x 16",
+    "url": "https://www.amazon.com/dp/B0HMJKYN9W?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK WICKER BREAD BASKET — Wicker Bread Basket, Black Oval, 10-1/8 x 7-7/8 x 3-1/8 in",
+    "url": "https://www.amazon.com/dp/B01FY24RZM?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY LINEN DINNER NAPKINS — Solino Home 100% Linen Cloth Dinner Napkins, Set of 4, Burgundy, 20 x 20 in",
+    "url": "https://www.amazon.com/dp/B0CG5RLBV4?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "clean-with-class",
+  "title": "Clean with Class",
+  "image": "/boards/clean-with-class.png",
+  "items": [
+   {
+    "name": "LABELED AMBER GLASS CLEANING SPRAY BOTTLES — Vine Creations Amber Glass Spray Bottles with Waterproof Labels, 16 oz, 2 Pack",
+    "url": "https://www.amazon.com/dp/B09P8BPV4J?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WOODEN NATURAL-BRISTLE CLEANING BRUSHES — Naturolic Wooden Scrub Brush Set with Palmyra Bristles, Set of 2",
+    "url": "https://www.amazon.com/dp/B0B5S42TDZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK METAL CLEANING CADDY — Mind Reader Black Metal Mesh 4-Compartment Caddy with Handle, Set of 2",
+    "url": "https://www.amazon.com/dp/B07FYZ9HNG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE STRIPED CLEANING CLOTHS — Serafina Home Tinsley Olive Cotton Kitchen Towels, Set of 3",
+    "url": "https://www.amazon.com/dp/B0HJMGX86N?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WOODEN DUSTPAN AND BRUSH — RYFCRRZ Oiled Beech Desktop Dustpan and Horsehair Brush Set",
+    "url": "https://www.amazon.com/dp/B0C1JPCFMG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LUXURY MULTIPURPOSE CLEANER — The Laundress All Purpose Surface Cleaner, No.247 Fragrance, 15.5 fl oz",
+    "url": "https://www.amazon.com/dp/B0D73X8S3Z?tag=feelingpret0e-20"
+   },
+   {
+    "name": "IVORY RUBBER CLEANING GLOVES — Mamison Rubber Dishwashing Gloves, Non-Slip Kitchen, Ivory Medium, 2 Pairs",
+    "url": "https://www.amazon.com/dp/B0F893QDJQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NATURAL LAMBSWOOL DUSTER — Redecker Lambswool Duster with Beechwood Handle, 27-1/2 Inch",
+    "url": "https://www.amazon.com/dp/B00NAT67MS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NATURAL TRAVERTINE SPONGE HOLDER — Natural Travertine Sponge Holder for Kitchen Sink with A Loofah Sponge",
+    "url": "https://www.amazon.com/dp/B0HN5L72ZR?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-modern-minimalist",
+  "title": "The Modern Minimalist",
+  "image": "/boards/the-modern-minimalist.png",
+  "items": [
+   {
+    "name": "BLACK SCULPTURAL CERAMIC VASES — DecoVlog Matte Black Ribbed Ceramic Vases, Set of 3, Black",
+    "url": "https://www.amazon.com/dp/B0FMK2KDWK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SILVER MUSHROOM TABLE LAMP — Nourison Home 16-inch Silver Metal Mushroom Table Lamp",
+    "url": "https://www.amazon.com/dp/B09B5JTRS8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TRAVERTINE DECORATIVE BOWL — Natural Travertine Decorative Bowl, 7.4-inch, Beige",
+    "url": "https://www.amazon.com/dp/B0H1QQW6Y5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM AND BLACK COFFEE TABLE BOOK — Live Beautiful by Athena Calderone, Hardcover",
+    "url": "https://www.amazon.com/dp/1419742809?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK GRAY LINEN DECORATIVE PILLOWS — MIULEE Decorative Linen Pillow Covers, Dark Gray, 20x20, Pack of 2",
+    "url": "https://www.amazon.com/dp/B0DCFGSKQB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK TAILORED WIDE-LEG TROUSERS — BTFBM Women's High Waisted Pleated Wide Leg Palazzo Pants, Black",
+    "url": "https://www.amazon.com/dp/B0CP74L73D?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHARCOAL STRUCTURED BLAZER — Allegra K Women Casual Single Breasted Lapel Long Sleeve Business Blazer, Dark Gray",
+    "url": "https://www.amazon.com/dp/B0HD61XX4F?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SCULPTURAL SILVER CUFF BRACELET — COUYA Wide Polished Silver-Tone Stainless Steel Cuff Bracelet",
+    "url": "https://www.amazon.com/dp/B01GOEATBA?tag=feelingpret0e-20"
+   },
+   {
+    "name": "STRUCTURED BLACK LEATHER TOTE — Morriloom Genuine Leather Minimalist Shoulder Tote, Black",
+    "url": "https://www.amazon.com/dp/B0GYTGX675?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "dirty-martini",
+  "title": "Dirty Martini",
+  "image": "/boards/dirty-martini.png",
+  "items": [
+   {
+    "name": "OLIVE SCALLOPED CHAIR — Velvet petal/scalloped-back accent chair with gold legs, Olive",
+    "url": "https://www.amazon.com/dp/B0B7L5MJJG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TORTOISESHELL MARTINI GLASSES — Amber tortoiseshell martini glasses, set of 4",
+    "url": "https://www.amazon.com/dp/B0HMHJVKPG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GREEN MARBLE SCALLOPED TRAY — Genuine Indian green scalloped marble tray, 10.6 in",
+    "url": "https://www.amazon.com/dp/B0D91WXS1N?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BRASS OLIVE BRANCH SCULPTURE — Gold olive branch wreath sculpture on white marble base, 16.5 in",
+    "url": "https://www.amazon.com/dp/B0HTPRQKJG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TORTOISESHELL MUSHROOM LAMP — Tortoiseshell glass mushroom lamp with stepless dimming",
+    "url": "https://www.amazon.com/dp/B0HGPV81CV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE STRIPED VELVET PILLOW — Olive green velvet stripe throw pillow covers, 20x12 in, set of 2",
+    "url": "https://www.amazon.com/dp/B0D59C167M?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BRASS OLIVE COCKTAIL PICKS — 12-piece gold cocktail picks set with holder",
+    "url": "https://www.amazon.com/dp/B0D54H3YHS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK OLIVE SUEDE BAG — DONNAIN premium suede leather shoulder bag, dark olive",
+    "url": "https://www.amazon.com/dp/B0FWBYH2N7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LEOPARD MARY JANE FLATS — Leopard suede Mary Jane ballet flats",
+    "url": "https://www.amazon.com/dp/B0GX5SF625?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "soho-house-girl",
+  "title": "Soho House Girl",
+  "image": "/boards/soho-house-girl.png",
+  "items": [
+   {
+    "name": "OLIVE VELVET CHAIR — COLAMY velvet barrel accent chair, Green, set of 1",
+    "url": "https://www.amazon.com/dp/B0FCFBHB7K?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY PLEATED LAMP — OK Lighting touch table lamp, burgundy pleated fabric shade with brass and burgundy porcelain base",
+    "url": "https://www.amazon.com/dp/B0CDJ7N68L?tag=feelingpret0e-20"
+   },
+   {
+    "name": "STILL-LIFE PAINTING — Gold framed vintage classical still life canvas wall art, 16x24 in",
+    "url": "https://www.amazon.com/dp/B0H2HS1SBB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE VELVET PILLOW — UGASA velvet corduroy-striped lumbar pillow cover, Olive Green, 12x20 in",
+    "url": "https://www.amazon.com/dp/B0D5QZ18Y9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BRASS PEDESTAL BOWL — Accent Decor distressed gold metal compote bowl",
+    "url": "https://www.amazon.com/dp/B09Z7CWJCJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "AMBER COUPES — Totomogug amber ribbed coupe glasses, set of 6",
+    "url": "https://www.amazon.com/dp/B0GJ59VN46?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE BLAZER — TruClothing women's wool blend tweed herringbone blazer, Olive",
+    "url": "https://www.amazon.com/dp/B0DR93JLLM?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OXBLOOD SHOULDER BAG — BOSTANTEN vegan leather structured shoulder bag, burgundy (listed as Red)",
+    "url": "https://www.amazon.com/dp/B0DN14RSPB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GEMSTONE EARRINGS — Vintage dark green dangle earrings, antique gold Victorian style",
+    "url": "https://www.amazon.com/dp/B0GH58X9CR?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "the-classic-girl",
   "title": "The Classic Girl",
   "image": "/boards/the-classic-girl.png",
