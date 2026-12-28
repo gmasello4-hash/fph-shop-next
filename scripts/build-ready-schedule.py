@@ -897,6 +897,78 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("the-boutique-bedroom", "The Boutique Bedroom"))
 
+    # Gina approved Silver Lining v4 (standalone Home Meets Style, Batch 246) + its 1000x1500 Pinterest pin v4, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "silver-lining", "title": "Silver Lining",
+                        "feed": "/ready/silver-lining-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "silver-lining-caption.txt"),
+                        "postedKey": "fph-posted-silver-lining", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("silver-lining", "Silver Lining"))
+
+    # Gina approved The No-Beige Club v4 (Moody Lifestyle Edit 03/03, Batch 249) + its 1000x1500 Pinterest pin v4, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "the-no-beige-club", "title": "The No-Beige Club",
+                        "feed": "/ready/the-no-beige-club-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-no-beige-club-caption.txt"),
+                        "postedKey": "fph-posted-the-no-beige-club", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-no-beige-club", "The No-Beige Club"))
+
+    # Gina approved Into the Blue v3 (Moody Lifestyle Edit III 08/09, Batch 254) + its 1000x1500 Pinterest pin v3, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "into-the-blue", "title": "Into the Blue",
+                        "feed": "/ready/into-the-blue-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "into-the-blue-caption.txt"),
+                        "postedKey": "fph-posted-into-the-blue", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("into-the-blue", "Into the Blue"))
+
+    # Gina approved The Dinner Club v3 (The Moody Home Collection 03/06, Batch 258) + its 1000x1500 Pinterest pin v3, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "the-dinner-club", "title": "The Dinner Club",
+                        "feed": "/ready/the-dinner-club-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-dinner-club-caption.txt"),
+                        "postedKey": "fph-posted-the-dinner-club", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-dinner-club", "The Dinner Club"))
+
+    # Gina approved The Baker's Edit v2 (The Moody Kitchen Club 02/06, Batch 317) + its 1000x1500 Pinterest pin v2, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "the-bakers-edit", "title": "The Baker's Edit",
+                        "feed": "/ready/the-bakers-edit-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-bakers-edit-caption.txt"),
+                        "postedKey": "fph-posted-the-bakers-edit", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-bakers-edit", "The Baker's Edit"))
+
+    # Gina approved Counter Culture v2 (The Moody Kitchen Club 03/06, Batch 318) + its 1000x1500 Pinterest pin v2, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "counter-culture", "title": "Counter Culture",
+                        "feed": "/ready/counter-culture-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "counter-culture-caption.txt"),
+                        "postedKey": "fph-posted-counter-culture", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("counter-culture", "Counter Culture"))
+
+    # Gina approved Dirty Laundry v2 (The Expensive-Looking Essentials 02/06, Batch 333) + its 1000x1500 Pinterest pin v2, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "dirty-laundry", "title": "Dirty Laundry",
+                        "feed": "/ready/dirty-laundry-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "dirty-laundry-caption.txt"),
+                        "postedKey": "fph-posted-dirty-laundry", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("dirty-laundry", "Dirty Laundry"))
+
+    # Gina approved Pretty Paperwork v2 (The Expensive-Looking Essentials 03/06, Batch 334) + its 1000x1500 Pinterest pin v2, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "pretty-paperwork", "title": "Pretty Paperwork",
+                        "feed": "/ready/pretty-paperwork-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "pretty-paperwork-caption.txt"),
+                        "postedKey": "fph-posted-pretty-paperwork", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("pretty-paperwork", "Pretty Paperwork"))
+
+    # Gina approved The Statement Girl v1 (The Signature Style Collection 05/06, Batch 326) + its 1000x1500 Pinterest pin v1, Dec 28, 2026.
+    unscheduled.append({"n": None, "slug": "the-statement-girl", "title": "The Statement Girl",
+                        "feed": "/ready/the-statement-girl-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-statement-girl-caption.txt"),
+                        "postedKey": "fph-posted-the-statement-girl", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-statement-girl", "The Statement Girl"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -920,6 +992,22 @@ def main() -> int:
                         "reel": "/ready/the-everyday-tray-reel.mp4", "poster": "/ready/the-everyday-tray-cover.png", "kind": "reel",
                         "caption": read(ROOT / "scripts" / "the-everyday-tray-reel-caption.txt"),
                         "postedKey": "fph-posted-the-everyday-tray-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
+    # Gina approved Chance of Rain v3 Reel (The Weather Report 01/06), Dec 28, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "chance-of-rain", "title": "Chance of Rain Reel",
+                        "feed": "/ready/chance-of-rain-cover.png", "story": None,
+                        "reel": "/ready/chance-of-rain-reel.mp4", "poster": "/ready/chance-of-rain-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "chance-of-rain-reel-caption.txt"),
+                        "postedKey": "fph-posted-chance-of-rain-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
+    # Gina approved Snow Advisory Reel (The Weather Report 02/06), Dec 28, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "snow-advisory", "title": "Snow Advisory Reel",
+                        "feed": "/ready/snow-advisory-cover.png", "story": None,
+                        "reel": "/ready/snow-advisory-reel.mp4", "poster": "/ready/snow-advisory-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "snow-advisory-reel-caption.txt"),
+                        "postedKey": "fph-posted-snow-advisory-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
@@ -946,7 +1034,7 @@ def main() -> int:
         "happy-new-year-2027",
         "fall-neutral-decor", "sunday-reset",
         # Standalone Home Meets Style
-        "soho-house-girl",
+        "soho-house-girl", "silver-lining",
         "last-minute-small-gifts-reel-01", "little-things-that-make-sense-reel", "the-kitchen-little-luxuries-reel",
         # The Expensive Details Series: 03/06, 04/06, 05/06, 06/06
         "art-of-the-frame", "the-texture-edit", "the-beautifully-set-table", "the-finishing-touch",
@@ -960,14 +1048,14 @@ def main() -> int:
         # Moody Lifestyle Edit II: 06/06
         "plum-perfect",
         "coastal-after-dark",
-        # Moody Lifestyle Edit: Dirty Martini 01/03, Smells Like Money 02/03
-        "dirty-martini", "smells-like-money",
+        # Moody Lifestyle Edit: Dirty Martini 01/03, Smells Like Money 02/03, The No-Beige Club 03/03
+        "dirty-martini", "smells-like-money", "the-no-beige-club",
         "glossed-over",
-        # Moody Lifestyle Edit III: 07/09, 09/09
-        "moody-mustard", "not-your-mothers-floral",
-        # The Moody Home Collection: 01/06, 02/06, 04/06, 05/06, 06/06
+        # Moody Lifestyle Edit III: 07/09, 08/09, 09/09
+        "moody-mustard", "into-the-blue", "not-your-mothers-floral",
+        # The Moody Home Collection: 01/06 -> 06/06
         "the-collected-living-room",
-        "the-boutique-bedroom",
+        "the-boutique-bedroom", "the-dinner-club",
         "the-european-kitchen",
         "the-jewel-box-powder-room",
         "the-sunday-reading-room",
@@ -975,19 +1063,19 @@ def main() -> int:
         "the-country-club",
         # The House of Patterns: 01/06
         "houndstooth-and-heels",
-        # The Expensive-Looking Essentials: 01/06, 04/06
-        "clean-with-class",
+        # The Expensive-Looking Essentials: 01/06 -> 04/06
+        "clean-with-class", "dirty-laundry", "pretty-paperwork",
         "behind-closed-doors",
-        # The Moody Kitchen Club: 01/06, 04/06, 05/06, 06/06
-        "the-italian-kitchen",
+        # The Moody Kitchen Club: 01/06 -> 06/06
+        "the-italian-kitchen", "the-bakers-edit", "counter-culture",
         "the-pretty-pantry",
         "the-french-bistro",
         "the-sunday-supper",
-        # The Signature Style Collection: 01/06, 02/06, 03/06, 04/06, 06/06
+        # The Signature Style Collection: 01/06 -> 06/06
         "the-classic-girl",
         "the-heritage-girl",
         "the-romantic-girl",
-        "the-modern-minimalist",
+        "the-modern-minimalist", "the-statement-girl",
         "the-effortless-girl",
         # The Weather Report: 01/06 -> 04/06
         "chance-of-rain", "snow-advisory", "cloud-nine", "golden-hour",

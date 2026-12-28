@@ -2,6 +2,399 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "silver-lining",
+  "title": "Silver Lining",
+  "image": "/boards/silver-lining.png",
+  "items": [
+   {
+    "name": "CHROME MUSHROOM LAMP — Lucido NordGlow cordless rechargeable mushroom dome table lamp, Chrome",
+    "url": "https://www.amazon.com/dp/B0G7251HYR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WAVY STEEL BOWL — Pumtus 7 in silver decorative wave bowl, mirror-polished 304 stainless steel",
+    "url": "https://www.amazon.com/dp/B0G5XYHMRF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHROME KNOT — DOVDOV silver three-loop knot sculpture, silver resin finish",
+    "url": "https://www.amazon.com/dp/B0F2MY5CC5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK MARBLE TRAY — Natural black marble round decorative tray, 8 in",
+    "url": "https://www.amazon.com/dp/B09ZYQ5NRR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SMOKED GLASS CANDLESTICKS — Smytle smoke-gray glass candlestick holders, set of 3, black metal stems",
+    "url": "https://www.amazon.com/dp/B0F5Q795CY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "STEEL ICE BUCKET — Tiken 3L double-wall insulated stainless steel ice bucket with lid and tongs",
+    "url": "https://www.amazon.com/dp/B0B9QZ4B5X?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHUNKY SILVER CUFF — WOWORAMA wide chunky hammered cuff bracelet, Silver",
+    "url": "https://www.amazon.com/dp/B0CH9V9SXZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK SHOULDER BAG — Genuine leather shoulder purse with top handle and silver-tone turn-lock, Black",
+    "url": "https://www.amazon.com/dp/B0G195J72B?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SILVER RECTANGLE WATCH — Casio LTP-V007D-7B women's rectangular stainless steel watch, white Roman dial",
+    "url": "https://www.amazon.com/dp/B0DJ1QCX59?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-no-beige-club",
+  "title": "The No-Beige Club",
+  "image": "/boards/the-no-beige-club.png",
+  "items": [
+   {
+    "name": "Modway Compose barrel chair, performance velvet, Mulberry",
+    "url": "https://www.amazon.com/dp/B0DJPQ31MF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Hug donut ceramic vase set, deep blue (listed as Navy); larger vase shown",
+    "url": "https://www.amazon.com/dp/B0DHG87SG9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAORI burgundy mushroom table lamp",
+    "url": "https://www.amazon.com/dp/B0HLPRFKSQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black and white striped chenille lumbar pillow cover, 14x36 in",
+    "url": "https://www.amazon.com/dp/B0FWQBTHVS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Bloomingville marble footed pedestal bowl, Green",
+    "url": "https://www.amazon.com/dp/B0CVLHYGFQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Cobalt Abstract I white framed wall art print",
+    "url": "https://www.amazon.com/dp/B098MVPLNF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Kotobuki red lacquer serving tray, 13.5 in",
+    "url": "https://www.amazon.com/dp/B00CJV9RTS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Women's tailored velvet blazer with structured shoulders and peak lapels, cobalt blue",
+    "url": "https://www.amazon.com/dp/B0FWCGDGTL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Oxblood crocodile-embossed shoulder bag",
+    "url": "https://www.amazon.com/dp/B0F2H3QGSX?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "into-the-blue",
+  "title": "Into the Blue",
+  "image": "/boards/into-the-blue.png",
+  "items": [
+   {
+    "name": "Lexicon velvet swivel barrel chair, Dark Teal",
+    "url": "https://www.amazon.com/dp/B0DWM91JYB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Blue and white striped ceramic bowls, set of 6",
+    "url": "https://www.amazon.com/dp/B0GYWBQG3C?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Midnight blue ribbed highball glasses, set of 6",
+    "url": "https://www.amazon.com/dp/B0G246D4DT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Danya B. silver hands sculpture bookends, set of 2",
+    "url": "https://www.amazon.com/dp/B01M1T2OFP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Dusty blue chenille throw blanket with fringe, 50x60 in",
+    "url": "https://www.amazon.com/dp/B0F1FG51XC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Framed blue-gray abstract wall art, black frame, horizontal 60x40 in",
+    "url": "https://www.amazon.com/dp/B0H2D5293R?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Slate blue ceramic coasters with brass-tone rims, set of 6",
+    "url": "https://www.amazon.com/dp/B0H49FKGJW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Ferand deep navy open-front knit poncho shawl with fringe",
+    "url": "https://www.amazon.com/dp/B0CHMG6GN7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Silver woven vegan leather hobo shoulder bag",
+    "url": "https://www.amazon.com/dp/B0H8W7QFFK?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-dinner-club",
+  "title": "The Dinner Club",
+  "image": "/boards/the-dinner-club.png",
+  "items": [
+   {
+    "name": "East West Furniture Lismore rectangular wood dining table, walnut, 40x72 in",
+    "url": "https://www.amazon.com/dp/B08MWS5WHC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Meridian Furniture Barrel Collection mid-century modern dining chair, rich black bouclé, solid wood black finish, 27.5 in W x 28 in H",
+    "url": "https://www.amazon.com/dp/B0BMCWT41D?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage antique brass candle chandelier",
+    "url": "https://www.amazon.com/dp/B0GYF57BN2?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Oversized weathered terracotta ceramic floor vase with handles, 20.5 in",
+    "url": "https://www.amazon.com/dp/B0H1M25W5Z?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SHACOS faux olive tree branches, 39 in, set of 3",
+    "url": "https://www.amazon.com/dp/B09P8CNBJ3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "KBKBART vintage European village framed canvas art, gold frame",
+    "url": "https://www.amazon.com/dp/B0CQJSLDHB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique gold brass taper candle holders, set of 6 (styled with ivory taper candles)",
+    "url": "https://www.amazon.com/dp/B0G523PCMB?tag=feelingpret0e-20",
+    "moreUrls": [
+     {
+      "label": "Ivory taper candles",
+      "url": "https://www.amazon.com/dp/B0DC15914F?tag=feelingpret0e-20"
+     }
+    ]
+   },
+   {
+    "name": "Textured oatmeal linen table runner",
+    "url": "https://www.amazon.com/dp/B0H3Z1PSM1?tag=feelingpret0e-20"
+   },
+   {
+    "name": "E-far matte black stoneware dinnerware set, plates and bowls, 6-piece",
+    "url": "https://www.amazon.com/dp/B0FZBWVFR9?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-bakers-edit",
+  "title": "The Baker's Edit",
+  "image": "/boards/the-bakers-edit.png",
+  "items": [
+   {
+    "name": "BURGUNDY KITCHENAID STAND MIXER — KitchenAid Artisan 5-Qt Tilt-Head Stand Mixer, KSM150PS, Beetroot",
+    "url": "https://www.amazon.com/dp/B0H1XHSHY3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE CREAM CERAMIC MIXING BOWLS — MIKIGEY Embossed Ceramic Nesting Mixing Bowls, Set of 4, Cream",
+    "url": "https://www.amazon.com/dp/B0G6Y9G79H?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NATURAL OATMEAL LINEN APRON — Jeelow Linen Bib Apron with Pockets for Women Men Cooking Kitchen",
+    "url": "https://www.amazon.com/dp/B0CDRG9RWF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "MARBLE ROLLING PIN — Fox Run Polished White Marble Rolling Pin with Wooden Handles and Cradle",
+    "url": "https://www.amazon.com/dp/B0000VLPAS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GOLD MEASURING CUPS AND SPOONS — Kaloo Gold-Finish Stainless Steel Measuring Cups and Spoons, 8 Pieces",
+    "url": "https://www.amazon.com/dp/B0FLJVJZN7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SCALLOPED CERAMIC PIE DISH — Sweejar Fluted Porcelain Pie Dish, 11.5 in, Beige",
+    "url": "https://www.amazon.com/dp/B0FF8PJCQ8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE GLASS CAKE STAND — Fitz & Floyd Beaded Clear Glass Pedestal Cake Stand, 10.75 in",
+    "url": "https://www.amazon.com/dp/B0CT69Y2VV?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WOODEN RECIPE BOX — ZICOTO Wooden Recipe Box with Brass-Tone Recipe Plate, Chocolate Brown",
+    "url": "https://www.amazon.com/dp/B0H942RBFM?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY SILICONE BAKING UTENSILS — Coukre Silicone Spatula Set of 5, Pure Wine",
+    "url": "https://www.amazon.com/dp/B0F8VDTD4T?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "counter-culture",
+  "title": "Counter Culture",
+  "image": "/boards/counter-culture.png",
+  "items": [
+   {
+    "name": "BLACK MARBLE UTENSIL CROCK — Radicaln Natural Black Marble Utensil Holder, 6.5\"",
+    "url": "https://www.amazon.com/dp/B0DGQLG9BP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ANTIQUE BRASS CORDLESS COUNTERTOP LAMP — Litluzecozy Rechargeable Cordless Table Lamp, Antique Brass with Cream Linen Shade, 16\"",
+    "url": "https://www.amazon.com/dp/B0H2ZFS9C6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK WALNUT CUTTING BOARD — BABILONIA End-Grain Walnut Cutting Board, 17\" x 13\"",
+    "url": "https://www.amazon.com/dp/B0GL8G3QGJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TRAVERTINE COUNTERTOP TRAY — Koville Italian Travertine Oval Tray, 12\" x 6\"",
+    "url": "https://www.amazon.com/dp/B0C4KQF1V8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK FLUTED CERAMIC FRUIT BOWL — Kultilanda Black Fluted Ceramic Fruit Bowl, 9.5\"",
+    "url": "https://www.amazon.com/dp/B0FCSGX8NZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BROWN MARBLE SALT CELLAR — Brown Marble Salt Cellar with Acacia Wood Lid & Spoon, 4\"",
+    "url": "https://www.amazon.com/dp/B0GYPDVQK5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND BRASS-TONE GRINDER SET — Styled Settings Manual Salt and Pepper Grinder Set, Black with Gold-Tone Accents",
+    "url": "https://www.amazon.com/dp/B0G6KFDXS9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK MARBLE COOKBOOK STAND — Marble Cookbook Stand, Heavy Cook Book Stand for Kitchen Counter",
+    "url": "https://www.amazon.com/dp/B0HKCTCZRD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "SPECKLED STONEWARE BUTTER DISH — Yundu Ceramic Butter Dish with Lid, Matte Sand-Speckled, Brown",
+    "url": "https://www.amazon.com/dp/B0GTMGV8Z9?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "dirty-laundry",
+  "title": "Dirty Laundry",
+  "image": "/boards/dirty-laundry.png",
+  "items": [
+   {
+    "name": "BLACK AND CREAM STRIPED LAUNDRY HAMPER — Cotton Rope Laundry Basket Hamper, Black and White Stripes, 75L",
+    "url": "https://www.amazon.com/dp/B0GXRP26ZZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GLASS LAUNDRY DETERGENT DISPENSER — kitchentoolz Amber Glass Pump Dispenser, Half Gallon, 64 oz",
+    "url": "https://www.amazon.com/dp/B0B47V6DCG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DRYER BALL STORAGE JAR — Decorative Grey Embossed Glass Jar with Airtight Wooden Lid, 25.4 fl. oz",
+    "url": "https://www.amazon.com/dp/B0GYLBX93S?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LUXURY SCENTED LAUNDRY DETERGENT — The Laundress Signature Luxury Laundry Detergent, Classic Scent, 126 Loads",
+    "url": "https://www.amazon.com/dp/B0CLMCG7P3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WALNUT WOODEN CLOTHES HANGERS — TOPIA HANGER Walnut Wooden Clothes Hangers, 30 Pack",
+    "url": "https://www.amazon.com/dp/B0FMRH7NCB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "MUSHROOM COTTON LAUNDRY BAGS — Luxury Organic Cotton Travel Laundry Bags, Small & Large 2 Pack",
+    "url": "https://www.amazon.com/dp/B0GYCMML28?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK HANDHELD GARMENT STEAMER — Steamery Travel Steamer Cirrus Lite, Black",
+    "url": "https://www.amazon.com/dp/B0FPD77YFZ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WOODEN CLOTHES BRUSH — KENT CP6 Clothes Brush, Dark Wood with Black & White Boar Bristle",
+    "url": "https://www.amazon.com/dp/B00H9SJXY0?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GRAY WOOL DRYER BALLS — ELYN Wool Dryer Balls 6-Pack, XL, 100% New Zealand Wool, Grey",
+    "url": "https://www.amazon.com/dp/B0CP8W1HS5?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "pretty-paperwork",
+  "title": "Pretty Paperwork",
+  "image": "/boards/pretty-paperwork.png",
+  "items": [
+   {
+    "name": "BURGUNDY LEATHER DESK PAD — DACASSO Bonded Leather Desk Pad with Side Rails, Burgundy, 30 x 18 inch",
+    "url": "https://www.amazon.com/dp/B07WV5SXWN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND GOLD LUXURY PEN SET — Parker IM Duo Gift Set, Ballpoint Pen and Fountain Pen, Gloss Black with Gold Trim",
+    "url": "https://www.amazon.com/dp/B07TSPB7F7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TORTOISESHELL ACRYLIC STAPLER — Sabary Tortoiseshell Acrylic Stapler and Tape Dispenser Set with Gold Metal Hardware",
+    "url": "https://www.amazon.com/dp/B0GWZMZK94?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK LINEN HARDCOVER NOTEBOOK — ZICOTO Black Linen Hardcover Spiral Notebook with Gold Corners, B5",
+    "url": "https://www.amazon.com/dp/B0CZTP2JCP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ANTIQUE GOLD DECORATIVE SCISSORS — BIHRTC Vintage European Plum Blossom Scissors, Antique Gold-Tone, 4.5 inch",
+    "url": "https://www.amazon.com/dp/B01N9E18UC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK MARBLE PEN HOLDER — StonePlus Natural Marble Square Holder, Black Brown",
+    "url": "https://www.amazon.com/dp/B0DRS4GP3B?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY LEATHER DOCUMENT ORGANIZER — UnionBasic 3-Drawer Document Organizer, Burgundy",
+    "url": "https://www.amazon.com/dp/B0H3TT9YNF?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM MINIMALIST WEEKLY PLANNER — LONLAT Undated Weekly and Monthly Planner, Cream",
+    "url": "https://www.amazon.com/dp/B0D58LGXNB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GOLD METAL PAPER CLIPS — ADULLPONY Gold Metal Heart Paper Clips, 100 Pieces",
+    "url": "https://www.amazon.com/dp/B0DSL9F9HB?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-statement-girl",
+  "title": "The Statement Girl",
+  "image": "/boards/the-statement-girl.png",
+  "items": [
+   {
+    "name": "LEOPARD VELVET LUMBAR PILLOW — Yangest Black and Gold Cut Velvet Leopard Lumbar Pillow Cover, 20x12",
+    "url": "https://www.amazon.com/dp/B097Y4C636?tag=feelingpret0e-20"
+   },
+   {
+    "name": "POLISHED SILVER SCULPTURAL DECORATIVE BOWL — Yiyiring Mirror-Polished Silver Stainless Steel Scalloped Bowls, Set of 2",
+    "url": "https://www.amazon.com/dp/B0GS918ML2?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY MARBLE DECORATIVE TRAY — Rosso Lepanto Marble Scalloped Tray, 13.8 x 9.8 inch",
+    "url": "https://www.amazon.com/dp/B0H3D6FHZJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND WHITE ABSTRACT ARTWORK — SIGNFORD Framed Canvas Bold Black and White Brushstroke Art",
+    "url": "https://www.amazon.com/dp/B092MCKN7W?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ZEBRA PRINT DECORATIVE BOX — Jonathan Adler Zebra Lacquer Jewelry Box, Brown & Black Stripe",
+    "url": "https://www.amazon.com/dp/B0FNQ7H52T?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LEOPARD PRINT FAUX FUR JACKET — Women's Leopard Print Faux Fur Crop Jacket",
+    "url": "https://www.amazon.com/dp/B0FTX4TGC5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY PATENT SHOULDER BAG — JQWSVE Wine Red Patent Shoulder Bag",
+    "url": "https://www.amazon.com/dp/B0DY4HDS2W?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OVERSIZED SILVER STATEMENT EARRINGS — Kyerlyn Chunky Silver-Plated Sculptural Statement Earrings, Silver",
+    "url": "https://www.amazon.com/dp/B0D5CR7TYJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK OVERSIZED SUNGLASSES — JUSLINK Oversized Square Flat Top Sunglasses, Black",
+    "url": "https://www.amazon.com/dp/B07SK9L2MR?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "chance-of-rain",
   "title": "Chance of Rain",
   "image": "/boards/chance-of-rain.png",

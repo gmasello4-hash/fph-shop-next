@@ -23,6 +23,24 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Silver Lining v4 (standalone Home Meets Style, Batch 246)
+ "silver-lining":["Living Room", "Entryway & Styling"],
+ // The No-Beige Club v4 (Moody Lifestyle Edit 03/03, Batch 249)
+ "the-no-beige-club":["Living Room", "Entryway & Styling"],
+ // Into the Blue v3 (Moody Lifestyle Edit III 08/09, Batch 254)
+ "into-the-blue":["Living Room", "Entryway & Styling"],
+ // The Dinner Club v3 (The Moody Home Collection 03/06, Batch 258)
+ "the-dinner-club":["Kitchen", "Hosting & Tablescapes"],
+ // The Baker's Edit v2 (The Moody Kitchen Club 02/06, Batch 317)
+ "the-bakers-edit":["Kitchen"],
+ // Counter Culture v2 (The Moody Kitchen Club 03/06, Batch 318)
+ "counter-culture":["Kitchen"],
+ // Dirty Laundry v2 (The Expensive-Looking Essentials 02/06, Batch 333)
+ "dirty-laundry":["Bedroom & Bath"],
+ // Pretty Paperwork v2 (The Expensive-Looking Essentials 03/06, Batch 334)
+ "pretty-paperwork":["Living Room", "Entryway & Styling"],
+ // The Statement Girl v1 (The Signature Style Collection 05/06, Batch 326)
+ "the-statement-girl":["Living Room", "Entryway & Styling"],
  // Chance of Rain v2 (The Weather Report 01/06)
  "chance-of-rain":["Living Room", "Entryway & Styling"],
  // Snow Advisory v3 (The Weather Report 02/06)
