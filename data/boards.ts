@@ -2,6 +2,92 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-effortless-girl",
+  "title": "The Effortless Girl",
+  "image": "/boards/the-effortless-girl.png",
+  "items": [
+   {
+    "name": "OLIVE LINEN DECORATIVE PILLOW — Jeanerlor Olive Green Cotton Linen Pillow Cover, 18x18",
+    "url": "https://www.amazon.com/dp/B07BVRBCC7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM INSULATED TUMBLER — HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
+    "url": "https://www.amazon.com/dp/B0CQVWW5QK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK WOOD DECORATIVE BOWL — Samhita Mango Wood Decorative Long Wooden Bowl, 10 x 6 x 2 in",
+    "url": "https://www.amazon.com/dp/B0C6FBWRQB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "MUSHROOM CERAMIC TABLE LAMP — AIEAMPDO Taupe Ceramic Table Lamps with Linen Shades, Set of 2",
+    "url": "https://www.amazon.com/dp/B0FS5XSHJ4?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NATURAL SEAGRASS STORAGE BASKET — Woven Seagrass Belly Basket for Storage, Plant Pot, Laundry, Picnic and Grocery Basket with Handle (Large, Original)",
+    "url": "https://www.amazon.com/dp/B07GWNB3NP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM CABLE-KNIT CARDIGAN — Fall Women's Button Chunky Knit Crop Cardigan Sweater, Cream",
+    "url": "https://www.amazon.com/dp/B0H7J63WR4?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHOCOLATE SUEDE SHOULDER BAG — EMGILL Suede Shoulder Bag, Coffee",
+    "url": "https://www.amazon.com/dp/B0DJNY252V?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE WASH WIDE-LEG DENIM — CIDER Baggy Wide Leg Jeans Women Middle Waisted Denim Pants",
+    "url": "https://www.amazon.com/dp/B0HHS6KCBX?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TAUPE SUEDE CLOGS — AUGCY Women's Suede Clogs with Cork Footbed, Taupe",
+    "url": "https://www.amazon.com/dp/B0HHDPK75L?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
+  "slug": "the-italian-kitchen",
+  "title": "The Italian Kitchen",
+  "image": "/boards/the-italian-kitchen.png",
+  "items": [
+   {
+    "name": "OLIVE GREEN CERAMIC OLIVE OIL DISPENSER — MIKIGEY 18 oz Ceramic Olive Oil Dispenser, Jade Green",
+    "url": "https://www.amazon.com/dp/B0FCCYW7C6?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ITALIAN-STYLE CERAMIC PASTA BOWLS — Certified International Olive d'Italia 5-Piece Ceramic Pasta Set",
+    "url": "https://www.amazon.com/dp/B0927BMVRL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GREEN MARBLE MORTAR AND PESTLE — Fox Run Marble Mortar and Pestle, Green, 3 in",
+    "url": "https://www.amazon.com/dp/B00HDGAYJQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BURGUNDY ENAMELED DUTCH OVEN — La Cuisine Enameled Cast Iron Dutch Oven, 6.5 QT, Cranberry",
+    "url": "https://www.amazon.com/dp/B0CFX9CRY4?tag=feelingpret0e-20"
+   },
+   {
+    "name": "VINTAGE ITALIAN PASTA WALL ART — BGWEUH Framed Vintage Italian Spaghetti Canvas, \"Molto Buono Pasta Club\", 24 x 16 in",
+    "url": "https://www.amazon.com/dp/B0HFHCWM65?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TAUPE FLAX LINEN KITCHEN TOWELS — 100% Pure Flax Linen Kitchen Towels, Stonewashed, Taupe, 20 x 27 in",
+    "url": "https://www.amazon.com/dp/B0BGFTWWYT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WALNUT GNOCCHI BOARD — Crafted Home Goods Solid Walnut Gnocchi Board with Garganelli Stick",
+    "url": "https://www.amazon.com/dp/B08NC4N4FD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE WOOD PARMESAN GRATER — Berard Handmade French Parmesan Grater, Vintage Olive Wood",
+    "url": "https://www.amazon.com/dp/B07VWWL5S9?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ITALIAN CERAMIC GARLIC KEEPER — Ceramiche d'Arte Parrini Hand-Painted Italian Ceramic Garlic Jar, Olive Design",
+    "url": "https://www.amazon.com/dp/B079G13N3L?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "behind-closed-doors",
   "title": "Behind Closed Doors",
   "image": "/boards/behind-closed-doors.png",

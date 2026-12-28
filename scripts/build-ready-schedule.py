@@ -737,6 +737,22 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("behind-closed-doors", "Behind Closed Doors"))
 
+    # Gina approved The Italian Kitchen v1 (The Moody Kitchen Club 01/06, Batch 316) + its 1000x1500 Pinterest pin v1, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-italian-kitchen", "title": "The Italian Kitchen",
+                        "feed": "/ready/the-italian-kitchen-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-italian-kitchen-caption.txt"),
+                        "postedKey": "fph-posted-the-italian-kitchen", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-italian-kitchen", "The Italian Kitchen"))
+
+    # Gina approved The Effortless Girl v2 (The Signature Style Collection 06/06, Batch 327) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "the-effortless-girl", "title": "The Effortless Girl",
+                        "feed": "/ready/the-effortless-girl-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "the-effortless-girl-caption.txt"),
+                        "postedKey": "fph-posted-the-effortless-girl", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("the-effortless-girl", "The Effortless Girl"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -807,6 +823,10 @@ def main() -> int:
         "houndstooth-and-heels",
         # The Expensive-Looking Essentials: 04/06
         "behind-closed-doors",
+        # The Moody Kitchen Club: 01/06
+        "the-italian-kitchen",
+        # The Signature Style Collection: 06/06
+        "the-effortless-girl",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04

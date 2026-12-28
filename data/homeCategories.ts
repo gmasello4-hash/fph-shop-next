@@ -23,6 +23,10 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // The Effortless Girl v2 (The Signature Style Collection 06/06): a home-meets-fashion decor and style board (olive pillow, cream tumbler, wood bowl, ceramic lamp, seagrass basket, cream cardigan, suede bag, wide-leg denim, suede clogs); kept with the other decor and style boards (The Country Club, Houndstooth & Heels) under Living Room and Entryway & Styling. "girl" in the title would otherwise file it under Gifts & Seasonal, and "basket" would add it there too.
+ "the-effortless-girl":["Living Room","Entryway & Styling"],
+ // The Italian Kitchen v1 (The Moody Kitchen Club 01/06): an Italian-inspired kitchen board (olive oil dispenser, pasta bowls, mortar and pestle, Dutch oven, pasta art, linen towels, gnocchi board, Parmesan grater, garlic keeper); kept in Kitchen.
+ "the-italian-kitchen":["Kitchen"],
  // Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06): a closet and drawer organization board (drawer dividers, jewelry trays, closet boxes, hangers, under-sink baskets, cedar fresheners); kept with the other closet boards (Closet After Dark, Linen Closet Reset, Moody Master Closet Edit) under Bedroom & Bath. "baskets" in the item names would otherwise also file it under Gifts & Seasonal.
  "behind-closed-doors":["Bedroom & Bath"],
  // The Country Club v1 (The Good Life Collection 01/06): a heritage tennis and golf decor and style board (framed art, striped pillow, golf book, golfer statue, sweater, skirt, tote, cap, sneakers); kept with the other decor and style boards under Living Room and Entryway & Styling.

@@ -18,6 +18,8 @@ export const READY_SERIES:ReadySeries[]=[
  {id:"good-life",label:"The Good Life Collection",short:"The Good Life Collection",aliases:"good life collection good life"},
  {id:"house-of-patterns",label:"The House of Patterns",short:"The House of Patterns",aliases:"house of patterns houndstooth"},
  {id:"expensive-looking-essentials",label:"The Expensive-Looking Essentials",short:"The Expensive-Looking Essentials",aliases:"expensive looking essentials expensive-looking essentials behind closed doors"},
+ {id:"moody-kitchen",label:"The Moody Kitchen Club",short:"The Moody Kitchen Club",aliases:"moody kitchen club moody kitchen italian kitchen"},
+ {id:"signature-style",label:"The Signature Style Collection",short:"The Signature Style Collection",aliases:"signature style collection signature style effortless girl"},
  {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
 ];
 
@@ -52,6 +54,10 @@ const SLUG_SERIES:Record<string,string>={
  "behind-closed-doors":"expensive-looking-essentials",
  // The Leopard Diaries (01/04-04/04)
  "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
+ // The Moody Kitchen Club (01/06)
+ "the-italian-kitchen":"moody-kitchen",
+ // The Signature Style Collection (06/06)
+ "the-effortless-girl":"signature-style",
 };
 
 export function seriesIdForSlug(slug:string):string{
