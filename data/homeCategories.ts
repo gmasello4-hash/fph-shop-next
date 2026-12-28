@@ -23,6 +23,24 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Chance of Rain v2 (The Weather Report 01/06)
+ "chance-of-rain":["Living Room", "Entryway & Styling"],
+ // Snow Advisory v3 (The Weather Report 02/06)
+ "snow-advisory":["Living Room", "Entryway & Styling"],
+ // Cloud Nine v3 (The Weather Report 03/06)
+ "cloud-nine":["Living Room", "Bedroom & Bath"],
+ // Golden Hour v2 (The Weather Report 04/06)
+ "golden-hour":["Living Room", "Entryway & Styling"],
+ // The Sunday Supper v2 (The Moody Kitchen Club 06/06)
+ "the-sunday-supper":["Kitchen", "Hosting & Tablescapes"],
+ // The Romantic Girl v3 (The Signature Style Collection 03/06)
+ "the-romantic-girl":["Living Room", "Entryway & Styling"],
+ // The European Kitchen v4 (The Moody Home Collection 04/06)
+ "the-european-kitchen":["Kitchen"],
+ // Moody Mustard v4 (Moody Lifestyle Edit III 07/09)
+ "moody-mustard":["Living Room", "Entryway & Styling"],
+ // The Boutique Bedroom v4 (The Moody Home Collection 02/06)
+ "the-boutique-bedroom":["Bedroom & Bath"],
  // The Pretty Pantry v2 (The Moody Kitchen Club 04/06): pantry storage and organization; kept in Kitchen.
  "the-pretty-pantry":["Kitchen"],
  // The French Bistro v3 (The Moody Kitchen Club 05/06): French-inspired kitchen and tableware; kept in Kitchen.
