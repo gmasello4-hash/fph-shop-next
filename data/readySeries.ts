@@ -17,6 +17,7 @@ export const READY_SERIES:ReadySeries[]=[
  {id:"leopard-diaries",label:"The Leopard Diaries",short:"The Leopard Diaries",aliases:"leopard diaries leopard"},
  {id:"good-life",label:"The Good Life Collection",short:"The Good Life Collection",aliases:"good life collection good life"},
  {id:"house-of-patterns",label:"The House of Patterns",short:"The House of Patterns",aliases:"house of patterns houndstooth"},
+ {id:"expensive-looking-essentials",label:"The Expensive-Looking Essentials",short:"The Expensive-Looking Essentials",aliases:"expensive looking essentials expensive-looking essentials behind closed doors"},
  {id:"other",label:"Standalone / Other",short:"Standalone / Other",aliases:"standalone other"},
 ];
 
@@ -47,6 +48,8 @@ const SLUG_SERIES:Record<string,string>={
  "the-country-club":"good-life",
  // The House of Patterns (01/06)
  "houndstooth-and-heels":"house-of-patterns",
+ // The Expensive-Looking Essentials (04/06)
+ "behind-closed-doors":"expensive-looking-essentials",
  // The Leopard Diaries (01/04-04/04)
  "wild-at-home":"leopard-diaries","naturally-wild":"leopard-diaries","dressed-to-prowl":"leopard-diaries","wildest-wishes":"leopard-diaries",
 };

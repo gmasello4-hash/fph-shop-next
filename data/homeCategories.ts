@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06): a closet and drawer organization board (drawer dividers, jewelry trays, closet boxes, hangers, under-sink baskets, cedar fresheners); kept with the other closet boards (Closet After Dark, Linen Closet Reset, Moody Master Closet Edit) under Bedroom & Bath. "baskets" in the item names would otherwise also file it under Gifts & Seasonal.
+ "behind-closed-doors":["Bedroom & Bath"],
  // The Country Club v1 (The Good Life Collection 01/06): a heritage tennis and golf decor and style board (framed art, striped pillow, golf book, golfer statue, sweater, skirt, tote, cap, sneakers); kept with the other decor and style boards under Living Room and Entryway & Styling.
  "the-country-club":["Living Room","Entryway & Styling"],
  // Houndstooth & Heels v2 (The House of Patterns 01/06): a houndstooth decor and style board (pillow, bench, throw, hat box, marble tray, jacket, bag, heels, scarf); "throw" in Houndstooth Throw Blanket would otherwise file it under Bedroom & Bath.

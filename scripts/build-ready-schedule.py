@@ -729,6 +729,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("houndstooth-and-heels", "Houndstooth & Heels"))
 
+    # Gina approved Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06, Batch 335) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
+    unscheduled.append({"n": None, "slug": "behind-closed-doors", "title": "Behind Closed Doors",
+                        "feed": "/ready/behind-closed-doors-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "behind-closed-doors-caption.txt"),
+                        "postedKey": "fph-posted-behind-closed-doors", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("behind-closed-doors", "Behind Closed Doors"))
+
     # Gina approved The Warm Color Edit — Rust Velvet Bench Unboxing (Reel v1), Dec 23, 2026.
     unscheduled.append({"n": None, "slug": "the-warm-color-edit", "title": "The Warm Color Edit — Rust Velvet Bench Unboxing Reel",
                         "feed": "/ready/the-warm-color-edit-cover.png", "story": None,
@@ -797,6 +805,8 @@ def main() -> int:
         "the-country-club",
         # The House of Patterns: 01/06
         "houndstooth-and-heels",
+        # The Expensive-Looking Essentials: 04/06
+        "behind-closed-doors",
         # The Pretty Passport Collection: 01/03
         "first-class-energy",
         # Pattern Play — The Collection: 01/04 -> 04/04

@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "behind-closed-doors",
+  "title": "Behind Closed Doors",
+  "image": "/boards/behind-closed-doors.png",
+  "items": [
+   {
+    "name": "BAMBOO EXPANDABLE DRAWER DIVIDERS — Fyvva Spring-Loaded Expandable Bamboo Drawer Dividers, Natural Bamboo, 4 Pack",
+    "url": "https://www.amazon.com/dp/B0F9LG2GV7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK VELVET JEWELRY DRAWER ORGANIZERS — Frebeauty Black Velvet Jewelry Drawer Trays, Set of 9",
+    "url": "https://www.amazon.com/dp/B0B5GPTZCN?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BAMBOO MODULAR DRAWER ORGANIZERS — Bamboo Wood Modular Drawer Organizer Trays, Set of 9",
+    "url": "https://www.amazon.com/dp/B0CDWV39BT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CREAM FABRIC CLOSET STORAGE BOXES — Graciadeco Beige Linen Fabric Closet Storage Boxes with Lids, 3 Pack",
+    "url": "https://www.amazon.com/dp/B09N3QFYHD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "DARK WOOD SPICE DRAWER ORGANIZER — Tinamo Acacia Spice Drawer Organizer, Walnut Color, 8 Pieces",
+    "url": "https://www.amazon.com/dp/B0F29HL5VT?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK VELVET SLIM HANGERS — Amazon Basics Slim Velvet Clothes Hangers, Black",
+    "url": "https://www.amazon.com/dp/B00FXNABPI?tag=feelingpret0e-20"
+   },
+   {
+    "name": "WOVEN UNDER-SINK STORAGE BASKETS — Vagusicc Black Woven Storage Baskets, Set of 2, 13.2 x 8 x 6.5 Inch",
+    "url": "https://www.amazon.com/dp/B0CS2VSXJY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CEDAR CLOSET FRESHENERS — Ceddera Natural Cedar Hang Ups, 14 Pack",
+    "url": "https://www.amazon.com/dp/B0CLKTW1JR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK METAL CLIP-ON BIN LABEL HOLDERS — Talented Kitchen Bin Labels Clip-On Metal Basket Holders, Black, 8-Pack, 3.5 x 2.5 in",
+    "url": "https://www.amazon.com/dp/B08FCVL174?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "the-country-club",
   "title": "The Country Club",
   "image": "/boards/the-country-club.png",
