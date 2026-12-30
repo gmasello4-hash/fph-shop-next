@@ -3593,6 +3593,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-big-light-is-banned",
+   "title": "The Big Light Is Banned Reel",
+   "feed": "/ready/the-big-light-is-banned-cover.png",
+   "story": null,
+   "reel": "/ready/the-big-light-is-banned-reel.mp4",
+   "poster": "/ready/the-big-light-is-banned-cover.png",
+   "kind": "reel",
+   "caption": "The overhead lights? Absolutely not.\n\nGive me glowing lamps, candle warmers, beautiful shadows and a house that feels like a boutique hotel after dark.\n\nGood lighting is everything.\n\nComment GLOW for the links.\n\nThe Big Light Is Banned\nShop this board: https://fph-shop-next.vercel.app/b/the-big-light-is-banned\n\n1. Amber glass candle warmer lamp\n2. Burgundy marble cordless table lamp\n3. Antique brass cordless picture light\n4. Smoked glass mushroom table lamp\n5. Black marble candle warmer lamp\n6. Brass floor lamp with pleated shade\n\n#feelingprettyhome #thebiglightisbanned #ambientlighting #moodyhome #candlewarmer\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-big-light-is-banned-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

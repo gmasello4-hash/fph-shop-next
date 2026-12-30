@@ -1034,6 +1034,14 @@ def main() -> int:
                         "postedKey": "fph-posted-things-i-make-pretty-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Reel 01 — The Big Light Is Banned, Dec 30, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "the-big-light-is-banned", "title": "The Big Light Is Banned Reel",
+                        "feed": "/ready/the-big-light-is-banned-cover.png", "story": None,
+                        "reel": "/ready/the-big-light-is-banned-reel.mp4", "poster": "/ready/the-big-light-is-banned-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "the-big-light-is-banned-reel-caption.txt"),
+                        "postedKey": "fph-posted-the-big-light-is-banned-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -1121,6 +1129,7 @@ def main() -> int:
         "the-rich-aunt-starter-pack",
         "one-room-three-personalities",
         "things-i-make-pretty",
+        "the-big-light-is-banned",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))

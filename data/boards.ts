@@ -2,6 +2,39 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+   "slug": "the-big-light-is-banned",
+   "title": "The Big Light Is Banned",
+   "image": "/boards/the-big-light-is-banned.png",
+   "items": [
+     {
+       "name": "Amber glass candle warmer lamp",
+       "url": "https://www.amazon.com/dp/B0GWDBBZP9?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Burgundy marble cordless table lamp",
+       "url": "https://www.amazon.com/dp/B0HF42YYBS?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Antique brass cordless picture light",
+       "url": "https://www.amazon.com/dp/B0CB7XHW6Q?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Smoked glass mushroom table lamp",
+       "url": "https://www.amazon.com/dp/B0GT279LJH?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Black marble candle warmer lamp",
+       "url": "https://www.amazon.com/dp/B0HG8L657C?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Brass floor lamp with pleated shade",
+       "url": "https://www.amazon.com/dp/B0FX5SK19Q?tag=feelingpret0e-20"
+     }
+   ],
+   "reel": "/ready/the-big-light-is-banned-reel.mp4",
+   "reelPoster": "/ready/the-big-light-is-banned-cover.png"
+ },
+ {
   "slug": "things-i-make-pretty",
   "title": "Things I Make Pretty for Absolutely No Reason",
   "image": "/boards/things-i-make-pretty.png",
