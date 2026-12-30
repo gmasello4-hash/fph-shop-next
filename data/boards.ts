@@ -2,6 +2,51 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "the-rich-aunt-starter-pack",
+  "title": "The Rich Aunt Starter Pack",
+  "image": "/boards/the-rich-aunt-starter-pack.png",
+  "items": [
+   {
+    "name": "Coach Chelsea Shoulder Bag 30, Dark Chocolate Suede",
+    "url": "https://www.amazon.com/dp/B0GTX4FGLC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Michael Kors MK2206 Albany square sunglasses, Dark Tortoise/Brown Gradient",
+    "url": "https://www.amazon.com/dp/B0F4QXT9YY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Gold sculptural statement drop earrings",
+    "url": "https://www.amazon.com/dp/B0CP8XT8J5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Yves Saint Laurent Libre Eau de Parfum, 150 ml",
+    "url": "https://www.amazon.com/dp/B08JHPMMXK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Mantle & Mason leopard lumbar pillow cover, 12x20",
+    "url": "https://www.amazon.com/dp/B0FR4GGMF1?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Solid marble cloud tray, Maroon",
+    "url": "https://www.amazon.com/dp/B0HJY3NC15?tag=feelingpret0e-20"
+   },
+   {
+    "name": "PRODESIGN long black satin kimono robe with ostrich feather trim",
+    "url": "https://www.amazon.com/dp/B08RRLMDJ7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Vintage gold table lamp with pleated linen shade and bow",
+    "url": "https://www.amazon.com/dp/B0HG585ZCL?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Unittype tortoise shell glass coffee mug",
+    "url": "https://www.amazon.com/dp/B0GXKJK18G?tag=feelingpret0e-20"
+   }
+  ],
+  "reel": "/ready/the-rich-aunt-starter-pack-reel.mp4",
+  "reelPoster": "/ready/the-rich-aunt-starter-pack-cover.png"
+ },
+ {
   "slug": "silver-lining",
   "title": "Silver Lining",
   "image": "/boards/silver-lining.png",

@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Reel #8: The Rich Aunt Starter Pack is a standalone home-meets-style reel (handbag, accessories, perfume, pillow, tray, robe, table lamp, mug).
+ "the-rich-aunt-starter-pack":["Living Room","Entryway & Styling"],
  // Silver Lining v4 (standalone Home Meets Style, Batch 246)
  "silver-lining":["Living Room", "Entryway & Styling"],
  // The No-Beige Club v4 (Moody Lifestyle Edit 03/03, Batch 249)

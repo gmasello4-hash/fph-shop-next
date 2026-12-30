@@ -3545,6 +3545,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "the-rich-aunt-starter-pack",
+   "title": "The Rich Aunt Starter Pack Reel",
+   "feed": "/ready/the-rich-aunt-starter-pack-cover.png",
+   "story": null,
+   "reel": "/ready/the-rich-aunt-starter-pack-reel.mp4",
+   "poster": "/ready/the-rich-aunt-starter-pack-cover.png",
+   "kind": "reel",
+   "caption": "She has excellent taste, a signature scent, beautiful handbags and a house that always smells amazing.\n\nShe's overdressed for coffee and never apologizes for buying herself flowers.\n\nRich aunt energy is a lifestyle.\n\nComment AUNT for the links.\n\nThe Rich Aunt Starter Pack\nShop this board: https://fph-shop-next.vercel.app/b/the-rich-aunt-starter-pack\n\n1. Coach Chelsea Shoulder Bag 30, Dark Chocolate Suede\n2. Michael Kors MK2206 Albany square sunglasses, Dark Tortoise/Brown Gradient\n3. Gold sculptural statement drop earrings\n4. Yves Saint Laurent Libre Eau de Parfum, 150 ml\n5. Mantle & Mason leopard lumbar pillow cover, 12x20\n6. Solid marble cloud tray, Maroon\n7. PRODESIGN long black satin kimono robe with ostrich feather trim\n8. Vintage gold table lamp with pleated linen shade and bow\n9. Unittype tortoise shell glass coffee mug\n\n#feelingprettyhome #richauntenergy #richauntaesthetic #homemeetsfashion #quietluxury\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-the-rich-aunt-starter-pack-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };
