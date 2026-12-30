@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Reel #6: Things I Make Pretty for Absolutely No Reason styles everyday essentials (hand soap, tissue box cover, laundry basket, spray bottles, scrub brushes, vanity tray, sponge holder).
+ "things-i-make-pretty":["Kitchen","Bedroom & Bath"],
  // Reel #11: One Room, Three Personalities is a living room styled three ways (pillows, artwork, lamps, tray, bowls).
  "one-room-three-personalities":["Living Room","Entryway & Styling"],
  // Reel #8: The Rich Aunt Starter Pack is a standalone home-meets-style reel (handbag, accessories, perfume, pillow, tray, robe, table lamp, mug).

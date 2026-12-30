@@ -2,6 +2,43 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "things-i-make-pretty",
+  "title": "Things I Make Pretty for Absolutely No Reason",
+  "image": "/boards/things-i-make-pretty.png",
+  "items": [
+   {
+    "name": "A LA MAISON French Liquid Hand Soap, Jasmine & Santal, amber glass bottle with pump, 16.5 fl oz",
+    "url": "https://www.amazon.com/dp/B0FC3VQSHH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Smooth tortoiseshell brown resin square tissue box cover",
+    "url": "https://www.amazon.com/dp/B0DY6CJRG5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Large woven cotton rope laundry basket, black and cream horizontal stripes, faux leather handles, 19.2 gal",
+    "url": "https://www.amazon.com/dp/B0GY5M3RJ8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "MaisoNovo amber glass spray bottles for cleaning, 16.9 oz, pack of 2, black trigger sprayers",
+    "url": "https://www.amazon.com/dp/B0GVL7QSW7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "All-natural wooden scrub brush set, natural Tampico bristles, pack of 2",
+    "url": "https://www.amazon.com/dp/B0B5S67TNR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "HeShiBi marble vanity tray, Rosso Lepanto burgundy marble, 12\" x 8\"",
+    "url": "https://www.amazon.com/dp/B0G7X1WPMP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Mud Pie Bistro ceramic sponge holder, black",
+    "url": "https://www.amazon.com/dp/B094MND6ZW?tag=feelingpret0e-20"
+   }
+  ],
+  "reel": "/ready/things-i-make-pretty-reel.mp4",
+  "reelPoster": "/ready/things-i-make-pretty-cover.png"
+ },
+ {
   "slug": "one-room-three-personalities",
   "title": "One Room, Three Personalities",
   "image": "/boards/one-room-three-personalities.png",

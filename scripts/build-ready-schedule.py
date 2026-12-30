@@ -1026,6 +1026,14 @@ def main() -> int:
                         "postedKey": "fph-posted-one-room-three-personalities-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Reel 06 — Things I Make Pretty for Absolutely No Reason, Dec 30, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "things-i-make-pretty", "title": "Things I Make Pretty for Absolutely No Reason Reel",
+                        "feed": "/ready/things-i-make-pretty-cover.png", "story": None,
+                        "reel": "/ready/things-i-make-pretty-reel.mp4", "poster": "/ready/things-i-make-pretty-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "things-i-make-pretty-reel-caption.txt"),
+                        "postedKey": "fph-posted-things-i-make-pretty-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -1112,6 +1120,7 @@ def main() -> int:
         "the-everyday-tray",
         "the-rich-aunt-starter-pack",
         "one-room-three-personalities",
+        "things-i-make-pretty",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))
