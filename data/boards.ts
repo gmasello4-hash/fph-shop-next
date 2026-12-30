@@ -2,6 +2,63 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "one-room-three-personalities",
+  "title": "One Room, Three Personalities",
+  "image": "/boards/one-room-three-personalities.png",
+  "items": [
+   {
+    "name": "Look A — Heritage Luxury: Hunter green and navy Blackwatch tartan throw pillow, 18x18 in",
+    "url": "https://www.amazon.com/dp/B0G3WH7KVW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look A — Heritage Luxury: ARPEOTCY vintage gold framed classic horse artwork, 13x16 in",
+    "url": "https://www.amazon.com/dp/B0CZNTGZQY?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look A — Heritage Luxury: Round cognac-brown crocodile-texture faux leather decorative tray with gold handles (larger tray from the set)",
+    "url": "https://www.amazon.com/dp/B0DPW3XTZG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look A — Heritage Luxury: Adjustable antique brass piano library table lamp, 14 in",
+    "url": "https://www.amazon.com/dp/B08CJFH5K7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look B — Dark Romance: HWY 50 burgundy velvet throw pillow cover, 20x20 in",
+    "url": "https://www.amazon.com/dp/B07JBJ8H2J?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look B — Dark Romance: Moody dark floral artwork in antique gold frame, 12x16 in",
+    "url": "https://www.amazon.com/dp/B0FTVQMYM4?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look B — Dark Romance: VEINOVA Rosso Levanto burgundy marble decorative bowl, 8 in",
+    "url": "https://www.amazon.com/dp/B0HP8LGV24?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look B — Dark Romance: Ribbed amber glass table lamp with antique brass base",
+    "url": "https://www.amazon.com/dp/B0FH6STRXD?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look C — Modern Drama: Charcoal boucle throw pillow cover, 24x24 in",
+    "url": "https://www.amazon.com/dp/B0DBQ33K35?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look C — Modern Drama: Black and ivory-beige abstract geometric framed canvas artwork, 12x16 in",
+    "url": "https://www.amazon.com/dp/B0G6JSQ3P3?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look C — Modern Drama: Silver chrome-look metal mushroom table lamp",
+    "url": "https://www.amazon.com/dp/B0H4Z57ZTP?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Look C — Modern Drama: Novabright natural travertine pedestal bowl, 10 in",
+    "url": "https://www.amazon.com/dp/B0GLN6K7MZ?tag=feelingpret0e-20"
+   }
+  ],
+  "reel": "/ready/one-room-three-personalities-reel.mp4",
+  "reelPoster": "/ready/one-room-three-personalities-cover.png"
+ },
+ {
   "slug": "the-rich-aunt-starter-pack",
   "title": "The Rich Aunt Starter Pack",
   "image": "/boards/the-rich-aunt-starter-pack.png",

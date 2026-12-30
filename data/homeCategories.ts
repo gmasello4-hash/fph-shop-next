@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Reel #11: One Room, Three Personalities is a living room styled three ways (pillows, artwork, lamps, tray, bowls).
+ "one-room-three-personalities":["Living Room","Entryway & Styling"],
  // Reel #8: The Rich Aunt Starter Pack is a standalone home-meets-style reel (handbag, accessories, perfume, pillow, tray, robe, table lamp, mug).
  "the-rich-aunt-starter-pack":["Living Room","Entryway & Styling"],
  // Silver Lining v4 (standalone Home Meets Style, Batch 246)
