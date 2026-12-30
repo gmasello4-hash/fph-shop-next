@@ -3609,6 +3609,38 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "a-very-pretty-sunday",
+   "title": "A Very Pretty Sunday Reel",
+   "feed": "/ready/a-very-pretty-sunday-cover.png",
+   "story": null,
+   "reel": "/ready/a-very-pretty-sunday-reel.mp4",
+   "poster": "/ready/a-very-pretty-sunday-cover.png",
+   "kind": "reel",
+   "caption": "Fresh sheets. A clean kitchen. Something pretty on the counter. Coffee that hasn't gone cold yet.\n\nA little Sunday reset for the house, the mind and the week ahead.\n\nAnd absolutely no rushing.\n\nSave this for your next Sunday reset.\n\nComment SUNDAY for the links.\n\nA Very Pretty Sunday\nShop this board: https://fph-shop-next.vercel.app/b/a-very-pretty-sunday\n\n1. Dneuoir ceramic coffee mugs set of 4, olive and cream vertical stripes\n2. California Design Den Luxury Queen Duvet Cover Set, Ivory\n3. Laundry Evangelist Detergent, French Rose, Maison France Luxe\n4. Wedama amber glass spray bottles, 2 pack, 16 oz\n5. Matte Black Round Textured Ceramic Vase (7.1 in)\n6. Full Focus Latte Linen Planner\n7. Cross Classic Century brushed chrome ballpoint\n8. Cream cable knit sherpa throw, 50 x 63 inches\n9. Candle warmer lamp, Vintage Amber scalloped shade\n\n#feelingprettyhome #averyprettysunday #sundayreset #slowmorning #cozyhome\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-a-very-pretty-sunday-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "amazon-finds-that-just-make-sense",
+   "title": "Amazon Finds That Just Make Sense Reel",
+   "feed": "/ready/amazon-finds-that-just-make-sense-cover.png",
+   "story": null,
+   "reel": "/ready/amazon-finds-that-just-make-sense-reel.mp4",
+   "poster": "/ready/amazon-finds-that-just-make-sense-cover.png",
+   "kind": "reel",
+   "caption": "Amazon finds that just make sense.\n\nThe clever little upgrades that make everyday moments feel like a stay at a beautiful hotel. A tap for warm light, a tilt to pour, a lid that closes without a sound.\n\nComment SHOP for the links.\n\nAmazon Finds That Just Make Sense\nShop this board: https://fph-shop-next.vercel.app/b/amazon-finds-that-just-make-sense\n\n1. Dark Walnut Cordless Touch-Dimming Table Lamp, linen shade\n2. Champagne Gold Touchless Automatic Soap Dispenser\n3. CCKO Glass Olive Oil Dispenser with Auto-Open & Close Cap, black\n4. MIULEE Velvet Pinch-Pleated Curtains, Olive Green\n5. PHF 100% Cotton Waffle Weave Blanket, Dark Grey\n6. Cesun Small Bathroom Trash Can with Soft-Close Lid, Matte Black\n7. YAMAZAKI Home Rin Magnetic Key Cabinet, Walnut + Black Steel\n\n#feelingprettyhome #amazonfinds #moodyhome #amazonhomefinds #boutiquehotelstyle\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-amazon-finds-that-just-make-sense-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

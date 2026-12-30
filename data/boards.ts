@@ -2,6 +2,88 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+   "slug": "amazon-finds-that-just-make-sense",
+   "title": "Amazon Finds That Just Make Sense",
+   "image": "/boards/amazon-finds-that-just-make-sense.png",
+   "items": [
+     {
+       "name": "Dark Walnut Cordless Touch-Dimming Table Lamp, linen shade",
+       "url": "https://www.amazon.com/dp/B0H4D2SDTR?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Champagne Gold Touchless Automatic Soap Dispenser",
+       "url": "https://www.amazon.com/dp/B0H69CXG4S?tag=feelingpret0e-20"
+     },
+     {
+       "name": "CCKO Glass Olive Oil Dispenser with Auto-Open & Close Cap, black",
+       "url": "https://www.amazon.com/dp/B0F6SZHJCS?tag=feelingpret0e-20"
+     },
+     {
+       "name": "MIULEE Velvet Pinch-Pleated Curtains, Olive Green",
+       "url": "https://www.amazon.com/dp/B0DRJCNQWG?tag=feelingpret0e-20"
+     },
+     {
+       "name": "PHF 100% Cotton Waffle Weave Blanket, Dark Grey",
+       "url": "https://www.amazon.com/dp/B07D3N1KPV?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Cesun Small Bathroom Trash Can with Soft-Close Lid, Matte Black",
+       "url": "https://www.amazon.com/dp/B08Q7MMJHH?tag=feelingpret0e-20"
+     },
+     {
+       "name": "YAMAZAKI Home Rin Magnetic Key Cabinet, Walnut + Black Steel",
+       "url": "https://www.amazon.com/dp/B07VYKBKV9?tag=feelingpret0e-20"
+     }
+   ],
+   "reel": "/ready/amazon-finds-that-just-make-sense-reel.mp4",
+   "reelPoster": "/ready/amazon-finds-that-just-make-sense-cover.png"
+ },
+ {
+   "slug": "a-very-pretty-sunday",
+   "title": "A Very Pretty Sunday",
+   "image": "/boards/a-very-pretty-sunday.png",
+   "items": [
+     {
+       "name": "Dneuoir ceramic coffee mugs set of 4, olive and cream vertical stripes",
+       "url": "https://www.amazon.com/dp/B0GW86JBNJ?tag=feelingpret0e-20"
+     },
+     {
+       "name": "California Design Den Luxury Queen Duvet Cover Set, Ivory",
+       "url": "https://www.amazon.com/dp/B07JPXB3PT?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Laundry Evangelist Detergent, French Rose, Maison France Luxe",
+       "url": "https://www.amazon.com/dp/B0FTFWNVKT?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Wedama amber glass spray bottles, 2 pack, 16 oz",
+       "url": "https://www.amazon.com/dp/B07TKJWC91?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Matte Black Round Textured Ceramic Vase (7.1 in)",
+       "url": "https://www.amazon.com/dp/B0F32G5RW9?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Full Focus Latte Linen Planner",
+       "url": "https://www.amazon.com/dp/B0DVJ14KSJ?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Cross Classic Century brushed chrome ballpoint",
+       "url": "https://www.amazon.com/dp/B000IGMB5I?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Cream cable knit sherpa throw, 50 x 63 inches",
+       "url": "https://www.amazon.com/dp/B09BDWMP3J?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Candle warmer lamp, Vintage Amber scalloped shade",
+       "url": "https://www.amazon.com/dp/B0HQ6KCDSF?tag=feelingpret0e-20"
+     }
+   ],
+   "reel": "/ready/a-very-pretty-sunday-reel.mp4",
+   "reelPoster": "/ready/a-very-pretty-sunday-cover.png"
+ },
+ {
    "slug": "the-big-light-is-banned",
    "title": "The Big Light Is Banned",
    "image": "/boards/the-big-light-is-banned.png",

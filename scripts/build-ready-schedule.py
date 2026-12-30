@@ -1042,6 +1042,22 @@ def main() -> int:
                         "postedKey": "fph-posted-the-big-light-is-banned-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved A Very Pretty Sunday, Dec 30, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "a-very-pretty-sunday", "title": "A Very Pretty Sunday Reel",
+                        "feed": "/ready/a-very-pretty-sunday-cover.png", "story": None,
+                        "reel": "/ready/a-very-pretty-sunday-reel.mp4", "poster": "/ready/a-very-pretty-sunday-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "a-very-pretty-sunday-reel-caption.txt"),
+                        "postedKey": "fph-posted-a-very-pretty-sunday-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
+    # Gina approved Amazon Finds That Just Make Sense, Dec 30, 2026. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "amazon-finds-that-just-make-sense", "title": "Amazon Finds That Just Make Sense Reel",
+                        "feed": "/ready/amazon-finds-that-just-make-sense-cover.png", "story": None,
+                        "reel": "/ready/amazon-finds-that-just-make-sense-reel.mp4", "poster": "/ready/amazon-finds-that-just-make-sense-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "amazon-finds-that-just-make-sense-reel-caption.txt"),
+                        "postedKey": "fph-posted-amazon-finds-that-just-make-sense-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -1130,6 +1146,8 @@ def main() -> int:
         "one-room-three-personalities",
         "things-i-make-pretty",
         "the-big-light-is-banned",
+        "a-very-pretty-sunday",
+        "amazon-finds-that-just-make-sense",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))

@@ -23,6 +23,10 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Amazon Finds That Just Make Sense styles clever everyday upgrades (cordless table lamp, velvet curtains, blanket, key cabinet).
+ "amazon-finds-that-just-make-sense":["Living Room","Entryway & Styling"],
+ // Reel #10: A Very Pretty Sunday styles a Sunday home reset (coffee mugs, bedding, vases, candle warmer, throw blanket).
+ "a-very-pretty-sunday":["Living Room","Bedroom & Bath"],
  // Reel #1: The Big Light Is Banned styles ambient lighting (candle warmer lamps, cordless table lamps, picture light, floor lamp).
  "the-big-light-is-banned":["Living Room","Entryway & Styling"],
  // Reel #6: Things I Make Pretty for Absolutely No Reason styles everyday essentials (hand soap, tissue box cover, laundry basket, spray bottles, scrub brushes, vanity tray, sponge holder).
