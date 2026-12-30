@@ -1101,6 +1101,15 @@ def main() -> int:
         problems.append(f"Not scheduled yet cards missing from SERIES_ORDER: {unknown}")
     unscheduled = sorted(unscheduled, key=lambda c: rank.get(c["slug"], len(rank)))
 
+    # Dec 29, 2026 (Gina): every Pinterest pin in The Five Senses Collection and The Five-Star
+    # Collection is pinned. Their Pinterest pin cards come off /ready; the Instagram cards, /b/ shop
+    # pages and image files stay.
+    pinned_pinterest = {
+        "the-art-of-seeing", "the-art-of-touch", "the-art-of-scent", "the-art-of-sound", "the-art-of-taste",
+        "the-suite", "the-lobby", "the-spa", "the-minibar", "the-dressing-room", "turndown-service",
+    }
+    unscheduled = [c for c in unscheduled if not (c.get("kind") == "pinterest" and c["slug"] in pinned_pinterest)]
+
     data = {"sections": out_sections, "posted": posted, "unscheduled": unscheduled}
     type_src = (
         "export type ReadyCard={slug:string;title:string;feed:string|null;story:string|null;"
