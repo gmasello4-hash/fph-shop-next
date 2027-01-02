@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Check, Please v2.4 (The House of Patterns 05/06)
+ "check-please":["Living Room","Entryway & Styling"],
  // Wild Things v3 (The House of Patterns 03/06)
  "wild-things":["Living Room","Entryway & Styling"],
  // Toile Story v2 (The House of Patterns 02/06)

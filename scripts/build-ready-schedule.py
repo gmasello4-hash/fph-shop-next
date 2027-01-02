@@ -757,6 +757,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("wild-things", "Wild Things"))
 
+    # Gina approved Check, Please v2.4 (The House of Patterns 05/06, Batch 346) + its 1000x1500 Pinterest pin v2.4, Jan 2, 2027.
+    unscheduled.append({"n": None, "slug": "check-please", "title": "Check, Please",
+                        "feed": "/ready/check-please-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "check-please-caption.txt"),
+                        "postedKey": "fph-posted-check-please", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("check-please", "Check, Please"))
+
     # Gina approved Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06, Batch 335) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
     unscheduled.append({"n": None, "slug": "behind-closed-doors", "title": "Behind Closed Doors",
                         "feed": "/ready/behind-closed-doors-post.png", "story": None,
@@ -1111,10 +1119,11 @@ def main() -> int:
         "the-sunday-reading-room",
         # The Good Life Collection: 01/06
         "the-country-club",
-        # The House of Patterns: 01/06 -> 03/06
+        # The House of Patterns: 01/06 -> 03/06 -> 05/06
         "houndstooth-and-heels",
         "toile-story",
         "wild-things",
+        "check-please",
         # The Expensive-Looking Essentials: 01/06 -> 04/06
         "clean-with-class", "dirty-laundry", "pretty-paperwork",
         "behind-closed-doors",

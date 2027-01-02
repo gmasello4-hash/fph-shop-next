@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "check-please",
+  "title": "Check, Please",
+  "image": "/boards/check-please.png",
+  "items": [
+   {
+    "name": "BROWN AND CREAM CHESSBOARD PILLOW — Brown and Cream Checkered Pillow Covers 18x18 Pack of 2, Classic Plaid Chessboard Design",
+    "url": "https://www.amazon.com/dp/B0DBV3MG5Q?tag=feelingpret0e-20"
+   },
+   {
+    "name": "OLIVE GINGHAM THROW — EverGrace Olive Green Gingham Chenille Knit Throw Blanket, 60x80",
+    "url": "https://www.amazon.com/dp/B0HFHGLXGK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BUFF AND CREAM MARBLE CHECKERBOARD TRAY — Bloomingville Round Marble Checkered Cheese and Serving Tray, Buff Color and White",
+    "url": "https://www.amazon.com/dp/B0DVHYCTKG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHOCOLATE WINDOWPANE PLAID PILLOW — ZeeMart Grid Pillow Covers, Chocolate, 22x22, Set of 2",
+    "url": "https://www.amazon.com/dp/B0GTVMXHSX?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BROWN AND CREAM CHECKERED MUGS — Checkerboard Coffee Mug, Brown Checkered Cup, 2PCS",
+    "url": "https://www.amazon.com/dp/B0DCZGMNSS?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BROWN AND CREAM GINGHAM PAJAMA SET — Tanming Women's Gingham Pajama Set, Brown",
+    "url": "https://www.amazon.com/dp/B0GSZWBJZ7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHOCOLATE AND TAN CHECKERED POUCH — Checkered Makeup Bag Corduroy Portable Cosmetic Pouch Large Purse, Brown",
+    "url": "https://www.amazon.com/dp/B09QKSB33N?tag=feelingpret0e-20"
+   },
+   {
+    "name": "CHOCOLATE PLAID SCARF — Wander Agio Long Lattice Grid Shawl Scarf, Coffee",
+    "url": "https://www.amazon.com/dp/B09HBYG8RR?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TAN AND BLACK HOUNDSTOOTH MULE SLIPPERS — Vionic Women's Gemma II Slippers, Slippers with Arch Support",
+    "url": "https://www.amazon.com/dp/B0F9XHPSPS?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "wild-things",
   "title": "Wild Things",
   "image": "/boards/wild-things.png",
