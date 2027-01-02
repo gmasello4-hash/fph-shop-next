@@ -49,8 +49,8 @@ const SLUG_SERIES:Record<string,string>={
  "the-collected-living-room":"moody-home","the-boutique-bedroom":"moody-home","the-european-kitchen":"moody-home","the-jewel-box-powder-room":"moody-home","the-sunday-reading-room":"moody-home","the-dinner-club":"moody-home",
  // The Good Life Collection (01/06)
  "the-country-club":"good-life",
- // The House of Patterns (01/06)
- "houndstooth-and-heels":"house-of-patterns",
+ // The House of Patterns (01/06-02/06)
+ "houndstooth-and-heels":"house-of-patterns","toile-story":"house-of-patterns",
  // The Expensive-Looking Essentials (01/06-04/06)
  "clean-with-class":"expensive-looking-essentials","behind-closed-doors":"expensive-looking-essentials","dirty-laundry":"expensive-looking-essentials","pretty-paperwork":"expensive-looking-essentials",
  // The Leopard Diaries (01/04-04/04)

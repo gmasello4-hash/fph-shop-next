@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "toile-story",
+  "title": "Toile Story",
+  "image": "/boards/toile-story.png",
+  "items": [
+   {
+    "name": "BLUE AND IVORY TOILE PILLOW — Tebjh French Country Toile Pillow Covers, Vintage Toile Blue, 18x18, Set of 2 (covers only)",
+    "url": "https://www.amazon.com/dp/B0FKGTCVDM?tag=feelingpret0e-20"
+   },
+   {
+    "name": "FRENCH BLUE FLORAL CERAMIC LAMP — JONATHAN Y Grace 24-Inch Floral Urn Ceramic Table Lamp, Blue/White",
+    "url": "https://www.amazon.com/dp/B08P27XFBX?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLUE SCENIC DECORATIVE TRAY — Pimpernel Blue Italian Large Handled Serving Tray, Melamine",
+    "url": "https://www.amazon.com/dp/B004RB4RHK?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLUE BOTANICAL FRAMED ARTWORK — FWIEXA Framed Navy Botanical Canvas Wall Art, Blue Floral, Set of 3",
+    "url": "https://www.amazon.com/dp/B0FDG7LRY7?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLUE ITALIAN TEA SET — Spode Blue Italian Teacup and Saucer, Set of 4",
+    "url": "https://www.amazon.com/dp/B0036MEC3U?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLUE TOILE PAJAMA SET — Laura Ashley Women's Cotton Blend Pajama Set, Stormy Toile",
+    "url": "https://www.amazon.com/dp/B0HHHFC7ZH?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TOILE COSMETIC BAG — Blue Chinoiserie Floral Bird Makeup Bag, Toile de Jouy Style",
+    "url": "https://www.amazon.com/dp/B0GSXZWH1G?tag=feelingpret0e-20"
+   },
+   {
+    "name": "NAVY BALLET FLATS — AFEETSING Women's Navy Bow Ballet Flats",
+    "url": "https://www.amazon.com/dp/B09H23XPG2?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLUE TOILE DECORATIVE SCARF — GoldenLife Satin Square Scarf, Blue White Botanical Bird, 27.5x27.5",
+    "url": "https://www.amazon.com/dp/B0H4Q62155?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
    "slug": "texture-secret",
    "title": "Texture Secret",
    "image": "/boards/texture-secret.png",

@@ -729,6 +729,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("houndstooth-and-heels", "Houndstooth & Heels"))
 
+    # Gina approved Toile Story v2 (The House of Patterns 02/06, Batch 343) + its 1000x1500 Pinterest pin v2, Jan 1, 2027.
+    unscheduled.append({"n": None, "slug": "toile-story", "title": "Toile Story",
+                        "feed": "/ready/toile-story-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "toile-story-caption.txt"),
+                        "postedKey": "fph-posted-toile-story", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("toile-story", "Toile Story"))
+
     # Gina approved Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06, Batch 335) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
     unscheduled.append({"n": None, "slug": "behind-closed-doors", "title": "Behind Closed Doors",
                         "feed": "/ready/behind-closed-doors-post.png", "story": None,
@@ -1117,8 +1125,9 @@ def main() -> int:
         "the-sunday-reading-room",
         # The Good Life Collection: 01/06
         "the-country-club",
-        # The House of Patterns: 01/06
+        # The House of Patterns: 01/06 -> 02/06
         "houndstooth-and-heels",
+        "toile-story",
         # The Expensive-Looking Essentials: 01/06 -> 04/06
         "clean-with-class", "dirty-laundry", "pretty-paperwork",
         "behind-closed-doors",
