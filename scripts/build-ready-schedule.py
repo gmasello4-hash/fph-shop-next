@@ -1058,6 +1058,14 @@ def main() -> int:
                         "postedKey": "fph-posted-amazon-finds-that-just-make-sense-reel", "group": "Approved, not scheduled yet",
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
+    # Gina approved Texture Secret, Jan 1, 2027. /ready-to-reel only.
+    unscheduled.append({"n": None, "slug": "texture-secret", "title": "Texture Secret Reel",
+                        "feed": "/ready/texture-secret-cover.png", "story": None,
+                        "reel": "/ready/texture-secret-reel.mp4", "poster": "/ready/texture-secret-cover.png", "kind": "reel",
+                        "caption": read(ROOT / "scripts" / "texture-secret-reel-caption.txt"),
+                        "postedKey": "fph-posted-texture-secret-reel", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+
     # Gina approved Happy New Year 2027 v3 (standalone greeting post, 4:5) + its 1000x1500 Pinterest pin, Dec 26, 2026.
     # No shop page, no product links, no #ad, no prices. Sits at the very top of Not scheduled yet
     # so Gina can grab it for New Year's, matching how Merry Christmas 2026 was placed.
@@ -1148,6 +1156,7 @@ def main() -> int:
         "the-big-light-is-banned",
         "a-very-pretty-sunday",
         "amazon-finds-that-just-make-sense",
+        "texture-secret",
     ]
     rank = {slug: i for i, slug in enumerate(SERIES_ORDER)}
     unknown = sorted({c["slug"] for c in unscheduled} - set(rank))

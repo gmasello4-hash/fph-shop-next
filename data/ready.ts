@@ -3641,6 +3641,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "texture-secret",
+   "title": "Texture Secret Reel",
+   "feed": "/ready/texture-secret-cover.png",
+   "story": null,
+   "reel": "/ready/texture-secret-reel.mp4",
+   "poster": "/ready/texture-secret-cover.png",
+   "kind": "reel",
+   "caption": "The secret to a home that feels expensive?\n\nTexture. Always texture.\n\nPleated linen, carved wood, blackened ceramic, antique brass, and olive branches — the quiet layers that make a console feel collected, not decorated.\n\nSave this for later.\nComment TEXTURE for the links.\n\nTexture Secret\nShop this board: https://fph-shop-next.vercel.app/b/texture-secret\n\n1. Pleated linen lamp\n2. Textured black vase\n3. Antique brass taper holders\n4. Footed mango wood bowl\n5. Faux olive branches\n6. Linen coffee table books\n\n#feelingprettyhome #moodyinteriors #consoletable #homedecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-texture-secret-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };

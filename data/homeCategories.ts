@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Texture Secret styles a living room or entryway console (pleated linen lamp, black vase, brass taper holders, mango wood bowl, olive branches, linen books).
+ "texture-secret":["Living Room","Entryway & Styling"],
  // Amazon Finds That Just Make Sense styles clever everyday upgrades (cordless table lamp, velvet curtains, blanket, key cabinet).
  "amazon-finds-that-just-make-sense":["Living Room","Entryway & Styling"],
  // Reel #10: A Very Pretty Sunday styles a Sunday home reset (coffee mugs, bedding, vases, candle warmer, throw blanket).

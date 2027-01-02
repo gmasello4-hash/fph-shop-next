@@ -2,6 +2,39 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+   "slug": "texture-secret",
+   "title": "Texture Secret",
+   "image": "/boards/texture-secret.png",
+   "items": [
+     {
+       "name": "Pleated linen lamp",
+       "url": "https://www.amazon.com/dp/B0GN9CWP8Z?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Textured black vase",
+       "url": "https://www.amazon.com/dp/B0FW4QKY72?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Antique brass taper holders",
+       "url": "https://www.amazon.com/dp/B0GVHD58Q4?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Footed mango wood bowl",
+       "url": "https://www.amazon.com/dp/B0DVG647C9?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Faux olive branches",
+       "url": "https://www.amazon.com/dp/B07R21HCMT?tag=feelingpret0e-20"
+     },
+     {
+       "name": "Linen coffee table books",
+       "url": "https://www.amazon.com/dp/B0C9LH6N7D?tag=feelingpret0e-20"
+     }
+   ],
+   "reel": "/ready/texture-secret-reel.mp4",
+   "reelPoster": "/ready/texture-secret-cover.png"
+ },
+ {
    "slug": "amazon-finds-that-just-make-sense",
    "title": "Amazon Finds That Just Make Sense",
    "image": "/boards/amazon-finds-that-just-make-sense.png",
