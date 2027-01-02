@@ -29,6 +29,8 @@ const OVERRIDES:Record<string,Category[]>={
  "wild-things":["Living Room","Entryway & Styling"],
  // Toile Story v2 (The House of Patterns 02/06)
  "toile-story":["Bedroom & Bath","Living Room"],
+ // Amazon Knows My Aesthetic styles a bedroom (burgundy and olive velvet pillows, smoked glass vase, black marble tray, brass box, hurricane holders).
+ "amazon-knows-my-aesthetic":["Bedroom & Bath"],
  // Texture Secret styles a living room or entryway console (pleated linen lamp, black vase, brass taper holders, mango wood bowl, olive branches, linen books).
  "texture-secret":["Living Room","Entryway & Styling"],
  // Amazon Finds That Just Make Sense styles clever everyday upgrades (cordless table lamp, velvet curtains, blanket, key cabinet).

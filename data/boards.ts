@@ -2,6 +2,39 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "amazon-knows-my-aesthetic",
+  "title": "Amazon Knows My Aesthetic",
+  "image": "/boards/amazon-knows-my-aesthetic.png",
+  "items": [
+   {
+    "name": "Burgundy velvet pillows",
+    "url": "https://www.amazon.com/dp/B07SB4QW37?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Olive velvet piped pillows",
+    "url": "https://www.amazon.com/dp/B0CVWVWFXQ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Smoked glass vase",
+    "url": "https://www.amazon.com/dp/B0C36W3P25?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Black marble tray",
+    "url": "https://www.amazon.com/dp/B0CF9852R8?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Antique brass scalloped glass box",
+    "url": "https://www.amazon.com/dp/B0BV3TYLJJ?tag=feelingpret0e-20"
+   },
+   {
+    "name": "Ribbed smoked glass hurricane holders",
+    "url": "https://www.amazon.com/dp/B0FN834LLV?tag=feelingpret0e-20"
+   }
+  ],
+  "reel": "/ready/amazon-knows-my-aesthetic-reel.mp4",
+  "reelPoster": "/ready/amazon-knows-my-aesthetic-cover.png"
+ },
+ {
   "slug": "check-please",
   "title": "Check, Please",
   "image": "/boards/check-please.png",

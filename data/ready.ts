@@ -3798,6 +3798,22 @@ export const readySchedule:{sections:ReadySection[];posted:PostedItem[];unschedu
    "when": null,
    "scheduled": false,
    "section": "Not scheduled yet"
+  },
+  {
+   "n": null,
+   "slug": "amazon-knows-my-aesthetic",
+   "title": "Amazon Knows My Aesthetic Reel",
+   "feed": "/ready/amazon-knows-my-aesthetic-cover.png",
+   "story": null,
+   "reel": "/ready/amazon-knows-my-aesthetic-reel.mp4",
+   "poster": "/ready/amazon-knows-my-aesthetic-cover.png",
+   "kind": "reel",
+   "caption": "Sometimes I think Amazon knows my aesthetic better than I do.\n\nBurgundy velvet, olive piping, smoked glass, black marble, and antique brass — the finds that already feel like home.\n\nSave this for later.\nComment AESTHETIC for the links.\n\nAmazon Knows My Aesthetic\nShop this board: https://fph-shop-next.vercel.app/b/amazon-knows-my-aesthetic\n\n1. Burgundy velvet pillows\n2. Olive velvet piped pillows\n3. Smoked glass vase\n4. Black marble tray\n5. Antique brass scalloped glass box\n6. Ribbed smoked glass hurricane holders\n\n#feelingprettyhome #moodyinteriors #amazonfinds #bedroomdecor\n\n#ad | As an Amazon Associate I earn from qualifying purchases.\n",
+   "postedKey": "fph-posted-amazon-knows-my-aesthetic-reel",
+   "group": "Approved, not scheduled yet",
+   "when": null,
+   "scheduled": false,
+   "section": "Not scheduled yet"
   }
  ]
 };
