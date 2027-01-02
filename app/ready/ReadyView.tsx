@@ -1,11 +1,14 @@
 import Link from "next/link";
-import {readySchedule,type ReadyCard as ReadyCardItem} from "@/data/ready";
+import {readySchedule as allReady,type ReadyCard as ReadyCardItem} from "@/data/ready";
 import ReadyCard from "./ReadyCard";
 import ReadyPosts,{type FilterMeta,type FilterEntry,type FilterSection,type FilterPosted} from "./ReadyPosts";
 import {seriesForSlug} from "@/data/readySeries";
+import {readyMonthly,monthlySlugs} from "@/data/readyMonthly";
 import "./ready.css";
 
 const SITE="https://fph-shop-next.vercel.app";
+
+const monthly=new Set(monthlySlugs);
 
 function isReelItem(item:ReadyCardItem){
   return item.kind==="reel"||Boolean(item.reel);
@@ -22,6 +25,11 @@ function metaFor(item:ReadyCardItem):FilterMeta{
 }
 
 export default function ReadyView({mode}:{mode:"posts"|"reels"}){
+  // Monthly Stories lives only on /ready-monthly.
+  const readySchedule={...allReady,
+    sections:allReady.sections.map(s=>({...s,days:s.days.map(d=>({...d,items:d.items.filter(i=>!monthly.has(i.slug))}))})),
+    unscheduled:allReady.unscheduled.filter(i=>!monthly.has(i.slug)),
+    posted:allReady.posted.filter(p=>!monthly.has(p.slug))};
   const wantReels=mode==="reels";
   const match=(item:ReadyCardItem)=>wantReels?isReelItem(item):!isReelItem(item);
 
@@ -60,6 +68,9 @@ export default function ReadyView({mode}:{mode:"posts"|"reels"}){
         <Link href="/ready-to-reel" className="rd-tab">
           Ready to Reel ({reelCount})
         </Link>
+        <Link href="/ready-monthly" className="rd-tab">
+          Monthly Stories ({readyMonthly.length})
+        </Link>
       </nav>
       <h1 className="rd-h">Ready to Post</h1>
       <p className="rd-shift">Times may shift: the queue sometimes publishes about 2 hours early and out of order.</p>
@@ -79,6 +90,9 @@ export default function ReadyView({mode}:{mode:"posts"|"reels"}){
         </Link>
         <Link href="/ready-to-reel" className={`rd-tab${wantReels?" rd-tab-active":""}`}>
           Ready to Reel ({reelCount})
+        </Link>
+        <Link href="/ready-monthly" className="rd-tab">
+          Monthly Stories ({readyMonthly.length})
         </Link>
       </nav>
       <h1 className="rd-h">{wantReels?"Ready to Reel":"Ready to Post"}</h1>
