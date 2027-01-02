@@ -23,6 +23,8 @@ const ROOM:Record<Room,RegExp>={
 
 // Hand-checked calls for boards whose titles are mood/lifestyle names.
 const OVERRIDES:Record<string,Category[]>={
+ // Wild Things v3 (The House of Patterns 03/06)
+ "wild-things":["Living Room","Entryway & Styling"],
  // Toile Story v2 (The House of Patterns 02/06)
  "toile-story":["Bedroom & Bath","Living Room"],
  // Texture Secret styles a living room or entryway console (pleated linen lamp, black vase, brass taper holders, mango wood bowl, olive branches, linen books).

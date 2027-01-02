@@ -749,6 +749,14 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("toile-story", "Toile Story"))
 
+    # Gina approved Wild Things v3 (The House of Patterns 03/06, Batch 344) + its 1000x1500 Pinterest pin v3, Jan 2, 2027.
+    unscheduled.append({"n": None, "slug": "wild-things", "title": "Wild Things",
+                        "feed": "/ready/wild-things-post.png", "story": None,
+                        "caption": read(ROOT / "scripts" / "wild-things-caption.txt"),
+                        "postedKey": "fph-posted-wild-things", "group": "Approved, not scheduled yet",
+                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
+    unscheduled.append(pinterest_pin("wild-things", "Wild Things"))
+
     # Gina approved Behind Closed Doors v2 (The Expensive-Looking Essentials 04/06, Batch 335) + its 1000x1500 Pinterest pin v2, Dec 27, 2026.
     unscheduled.append({"n": None, "slug": "behind-closed-doors", "title": "Behind Closed Doors",
                         "feed": "/ready/behind-closed-doors-post.png", "story": None,
@@ -1103,9 +1111,10 @@ def main() -> int:
         "the-sunday-reading-room",
         # The Good Life Collection: 01/06
         "the-country-club",
-        # The House of Patterns: 01/06 -> 02/06
+        # The House of Patterns: 01/06 -> 03/06
         "houndstooth-and-heels",
         "toile-story",
+        "wild-things",
         # The Expensive-Looking Essentials: 01/06 -> 04/06
         "clean-with-class", "dirty-laundry", "pretty-paperwork",
         "behind-closed-doors",

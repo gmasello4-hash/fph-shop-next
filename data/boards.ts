@@ -2,6 +2,49 @@ export type Item={name:string;url:string;moreUrls?:{label:string;url:string}[];r
 export type Board={slug:string;title:string;image:string;items:Item[];reel?:string;reelPoster?:string};
 export const boards:Board[]=[
  {
+  "slug": "wild-things",
+  "title": "Wild Things",
+  "image": "/boards/wild-things.png",
+  "items": [
+   {
+    "name": "CHOCOLATE LEOPARD VELVET PILLOW — Deep Brown Leopard Print Velvet Pillow Covers, 18x18, Set of 2",
+    "url": "https://www.amazon.com/dp/B0G2X7V3VG?tag=feelingpret0e-20"
+   },
+   {
+    "name": "BLACK AND CREAM ZEBRA DECORATIVE TRAY — Jonathan Adler The Zebra Dish, Black/White",
+    "url": "https://www.amazon.com/dp/B014IR5OO2?tag=feelingpret0e-20"
+   },
+   {
+    "name": "TIGER PRINT DECORATIVE LUMBAR PILLOW — Creative Co-Op Tibetan Tiger Print Cotton Velvet Lumbar Pillow",
+    "url": "https://www.amazon.com/dp/B0FN4TRKZB?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LEOPARD CERAMIC DECORATIVE BOWL — Spode Creatures of Curiosity Leopard Print Covered Sugar Bowl",
+    "url": "https://www.amazon.com/dp/B09691L9HC?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ZEBRA PRINT DECORATIVE STORAGE BOX — Zebra Figurine Hinged Trinket Box, Black and Ivory Enamel",
+    "url": "https://www.amazon.com/dp/B08TVMV4ZW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LEOPARD PRINT CARDIGAN — BEAUDRM Women's Bow Tie Front Leopard Print Crop Cardigan",
+    "url": "https://www.amazon.com/dp/B0DK32RCFW?tag=feelingpret0e-20"
+   },
+   {
+    "name": "ZEBRA PRINT SHOULDER BAG — Zebra Print Hobo Bag, Black and Cream",
+    "url": "https://www.amazon.com/dp/B0HT5XW7Z5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "LEOPARD BALLET FLATS — DREAM PAIRS Women's Pointed Toe Flats, Leopard",
+    "url": "https://www.amazon.com/dp/B0DM252WN5?tag=feelingpret0e-20"
+   },
+   {
+    "name": "GOLD SCULPTURAL STATEMENT EARRINGS — PAVOI Gold Plated Teardrop Statement Drop Earrings",
+    "url": "https://www.amazon.com/dp/B0CNTXJ8JW?tag=feelingpret0e-20"
+   }
+  ]
+ },
+ {
   "slug": "toile-story",
   "title": "Toile Story",
   "image": "/boards/toile-story.png",
