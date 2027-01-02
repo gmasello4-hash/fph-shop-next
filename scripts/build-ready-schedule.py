@@ -182,6 +182,14 @@ def main() -> int:
         "firstclass": lambda: post_card("first-class-energy", "First Class Energy", "/ready/first-class-energy-post.png", read(ROOT / "scripts" / "first-class-energy-caption.txt")),
         "simplysolid": lambda: post_card("simply-solid", "Simply Solid", "/ready/simply-solid-post.png", read(ROOT / "scripts" / "simply-solid-caption.txt")),
         "betweenthelines": lambda: post_card("between-the-lines", "Between the Lines", "/ready/between-the-lines-post.png", read(ROOT / "scripts" / "between-the-lines-caption.txt")),
+        # Jan 2, 2027 6:59 AM CT (Gina): three Instagram posts and four Reels moved into Confirmed.
+        "intothewoods": lambda: post_card("into-the-woods", "Into the Woods", "/ready/into-the-woods-post.png", read(ROOT / "scripts" / "into-the-woods-caption.txt")),
+        "sohohousegirl": lambda: post_card("soho-house-girl", "Soho House Girl", "/ready/soho-house-girl-post.png", read(ROOT / "scripts" / "soho-house-girl-caption.txt")),
+        "silverlining": lambda: post_card("silver-lining", "Silver Lining", "/ready/silver-lining-post.png", read(ROOT / "scripts" / "silver-lining-caption.txt")),
+        "everydaytrayreel": lambda: older_reel("the-everyday-tray", "The Everyday Tray Reel", ROOT / "scripts" / "the-everyday-tray-reel-caption.txt"),
+        "threepersonalitiesreel": lambda: older_reel("one-room-three-personalities", "One Room, Three Personalities Reel", ROOT / "scripts" / "one-room-three-personalities-reel-caption.txt"),
+        "makeprettyreel": lambda: older_reel("things-i-make-pretty", "Things I Make Pretty for Absolutely No Reason Reel", ROOT / "scripts" / "things-i-make-pretty-reel-caption.txt"),
+        "biglightreel": lambda: older_reel("the-big-light-is-banned", "The Big Light Is Banned Reel", ROOT / "scripts" / "the-big-light-is-banned-reel-caption.txt"),
     }
 
     confirmed = [
@@ -208,6 +216,15 @@ def main() -> int:
         # Dec 27, 2026 (Gina via Side Hustle): newly scheduled Instagram slots Thu Jan 7 and Fri Jan 8; matching Pinterest pins stay in Not scheduled yet.
         ("Thu Jan 7", [("7am", "caressentials"), ("11am", "goodnight"), ("3pm", "justincase"), ("7pm", "glossed")], None),
         ("Fri Jan 8", [("7am", "firstclass"), ("11am", "simplysolid"), ("3pm", "betweenthelines")], None),
+        # Jan 2, 2027 6:59 AM CT (Gina): "Collections update, line by line:
+        # Confirmed in: Everyday Tray Reel Jan 13 noon, One Room Three Personalities Jan 15 noon, Things I Make Pretty Jan 16 noon, Big Light Is Banned Jan 17 noon, Into the Woods Jan 18 7pm, Soho House Girl Jan 19 3pm, Silver Lining Jan 19 7pm."
+        # Instagram scheduling only; matching Pinterest pins stay in Not scheduled yet. Reels stay on /ready-to-reel only.
+        ("Wed Jan 13", [("12pm", "everydaytrayreel")], None),
+        ("Fri Jan 15", [("12pm", "threepersonalitiesreel")], None),
+        ("Sat Jan 16", [("12pm", "makeprettyreel")], None),
+        ("Sun Jan 17", [("12pm", "biglightreel")], None),
+        ("Mon Jan 18", [("7pm", "intothewoods")], None),
+        ("Tue Jan 19", [("3pm", "sohohousegirl"), ("7pm", "silverlining")], None),
     ]
     waiting = [
         # Dec 22, 2026 7:19 PM CT (Gina): final scheduling retry. Seven items moved to Confirmed; the uncertain items stay here with their times.
@@ -642,11 +659,6 @@ def main() -> int:
     unscheduled.append(pinterest_pin("the-art-of-seeing", "The Art of Seeing"))
 
     # Gina approved 04/06 Into the Woods v4 (The Material Girls, 4:5) + its 1000x1500 Pinterest pin v4, Dec 26, 2026.
-    unscheduled.append({"n": None, "slug": "into-the-woods", "title": "Into the Woods",
-                        "feed": "/ready/into-the-woods-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "into-the-woods-caption.txt"),
-                        "postedKey": "fph-posted-into-the-woods", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("into-the-woods", "Into the Woods"))
 
     # Gina approved Rich Aunt Aesthetic v1 (batch 243, Home Meets Style Collection II; grouped with The Moody Lifestyle Edit) + its 1000x1500 Pinterest pin v1, Dec 27, 2026.
@@ -826,11 +838,6 @@ def main() -> int:
     unscheduled.append(pinterest_pin("dirty-martini", "Dirty Martini"))
 
     # Gina approved Soho House Girl v4 (Batch 244, standalone Home Meets Style) + its 1000x1500 Pinterest pin v4, Dec 27, 2026.
-    unscheduled.append({"n": None, "slug": "soho-house-girl", "title": "Soho House Girl",
-                        "feed": "/ready/soho-house-girl-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "soho-house-girl-caption.txt"),
-                        "postedKey": "fph-posted-soho-house-girl", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("soho-house-girl", "Soho House Girl"))
 
     # Gina approved Chance of Rain v2 (The Weather Report 01/06, Batch 328) + its 1000x1500 Pinterest pin v2, Dec 28, 2026.
@@ -906,11 +913,6 @@ def main() -> int:
     unscheduled.append(pinterest_pin("the-boutique-bedroom", "The Boutique Bedroom"))
 
     # Gina approved Silver Lining v4 (standalone Home Meets Style, Batch 246) + its 1000x1500 Pinterest pin v4, Dec 28, 2026.
-    unscheduled.append({"n": None, "slug": "silver-lining", "title": "Silver Lining",
-                        "feed": "/ready/silver-lining-post.png", "story": None,
-                        "caption": read(ROOT / "scripts" / "silver-lining-caption.txt"),
-                        "postedKey": "fph-posted-silver-lining", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
     unscheduled.append(pinterest_pin("silver-lining", "Silver Lining"))
 
     # Gina approved The No-Beige Club v4 (Moody Lifestyle Edit 03/03, Batch 249) + its 1000x1500 Pinterest pin v4, Dec 28, 2026.
@@ -995,12 +997,6 @@ def main() -> int:
 
     # Gina approved Reel #2 v2 — The Everyday Tray (Matte Black vase), Dec 27, 2026.
     # Dec 27, 2026: Reel #2 video swapped to the approved v3 reel.mp4 (16.9s). Cover, caption, links and shop page unchanged.
-    unscheduled.append({"n": None, "slug": "the-everyday-tray", "title": "The Everyday Tray Reel",
-                        "feed": "/ready/the-everyday-tray-cover.png", "story": None,
-                        "reel": "/ready/the-everyday-tray-reel.mp4", "poster": "/ready/the-everyday-tray-cover.png", "kind": "reel",
-                        "caption": read(ROOT / "scripts" / "the-everyday-tray-reel-caption.txt"),
-                        "postedKey": "fph-posted-the-everyday-tray-reel", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Chance of Rain v3 Reel (The Weather Report 01/06), Dec 28, 2026. /ready-to-reel only.
     unscheduled.append({"n": None, "slug": "chance-of-rain", "title": "Chance of Rain Reel",
@@ -1027,28 +1023,10 @@ def main() -> int:
                         "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Reel 11 — One Room, Three Personalities, Dec 30, 2026. /ready-to-reel only.
-    unscheduled.append({"n": None, "slug": "one-room-three-personalities", "title": "One Room, Three Personalities Reel",
-                        "feed": "/ready/one-room-three-personalities-cover.png", "story": None,
-                        "reel": "/ready/one-room-three-personalities-reel.mp4", "poster": "/ready/one-room-three-personalities-cover.png", "kind": "reel",
-                        "caption": read(ROOT / "scripts" / "one-room-three-personalities-reel-caption.txt"),
-                        "postedKey": "fph-posted-one-room-three-personalities-reel", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Reel 06 — Things I Make Pretty for Absolutely No Reason, Dec 30, 2026. /ready-to-reel only.
-    unscheduled.append({"n": None, "slug": "things-i-make-pretty", "title": "Things I Make Pretty for Absolutely No Reason Reel",
-                        "feed": "/ready/things-i-make-pretty-cover.png", "story": None,
-                        "reel": "/ready/things-i-make-pretty-reel.mp4", "poster": "/ready/things-i-make-pretty-cover.png", "kind": "reel",
-                        "caption": read(ROOT / "scripts" / "things-i-make-pretty-reel-caption.txt"),
-                        "postedKey": "fph-posted-things-i-make-pretty-reel", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved Reel 01 — The Big Light Is Banned, Dec 30, 2026. /ready-to-reel only.
-    unscheduled.append({"n": None, "slug": "the-big-light-is-banned", "title": "The Big Light Is Banned Reel",
-                        "feed": "/ready/the-big-light-is-banned-cover.png", "story": None,
-                        "reel": "/ready/the-big-light-is-banned-reel.mp4", "poster": "/ready/the-big-light-is-banned-cover.png", "kind": "reel",
-                        "caption": read(ROOT / "scripts" / "the-big-light-is-banned-reel-caption.txt"),
-                        "postedKey": "fph-posted-the-big-light-is-banned-reel", "group": "Approved, not scheduled yet",
-                        "when": None, "scheduled": False, "section": "Not scheduled yet"})
 
     # Gina approved A Very Pretty Sunday, Dec 30, 2026. /ready-to-reel only.
     unscheduled.append({"n": None, "slug": "a-very-pretty-sunday", "title": "A Very Pretty Sunday Reel",
